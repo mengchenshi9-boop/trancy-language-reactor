@@ -265,17 +265,16 @@ export default function QuotaCalculator({ strings: t }: { strings: ToolStrings }
         </div>
         <div className="tool-actions capability-actions">
           <button
-            className="btn btn-primary"
+            className={ready ? "btn btn-primary" : "btn btn-primary is-notready"}
             type="submit"
             data-jtbd-action="calculate"
             aria-controls="res"
-            aria-disabled={ready ? undefined : "true"}
           >
             {ready ? t.readyLabel : t.notReadyLabel}
           </button>
         </div>
       </form>
-      <div id="res" className="tool-result" aria-live="polite">
+      <div id="res" className="tool-result" data-tool-output="" aria-live="polite">
         {error ? <p className="alert" role="alert">{error}</p> : null}
         {verdict ? (
           <>

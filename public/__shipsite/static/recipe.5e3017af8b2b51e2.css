@@ -53,8 +53,8 @@ input[type=range]:focus-visible{outline:2px solid var(--accent);outline-offset:3
 .btn-primary{background:var(--accent);color:#FFFFFF}
 .btn-primary:hover{background:#084E46}
 .btn-primary:active{background:#063C36}
-.btn-primary[aria-disabled='true']{background:#5E7F79;color:#EFF5F3;cursor:not-allowed}
-.btn-primary[aria-disabled='true']:hover{background:#5E7F79}
+.btn-primary.is-notready{background:#537570;color:#FFFFFF;cursor:not-allowed}
+.btn-primary.is-notready:hover{background:#537570}
 .btn-secondary{background:transparent;color:var(--accent);border:2px solid var(--accent)}
 .btn-secondary:hover{background:#DCEAE5}
 .btn-secondary:active{background:#C9DED8}

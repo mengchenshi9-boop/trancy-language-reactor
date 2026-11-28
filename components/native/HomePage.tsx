@@ -199,7 +199,7 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
                             </p>
                             <div>
                               <h3>{step.title}</h3>
-                              <p>{step.body}</p>
+                              <p>{renderInline(step.body)}</p>
                             </div>
                           </li>
                         ))}

@@ -1,5 +1,6 @@
 import type { NativeRouteProps } from "./registry";
 import { SiteHeader, SiteFooter } from "../site/SiteChrome";
+import { renderInline } from "../../lib/inline";
 
 // 隐私政策 — a legal document page: one quiet reading column, the page's
 // sections in the order the approved copy holds them, the last-modified date
@@ -20,7 +21,7 @@ export default function PrivacyPage({ route, content, config }: NativeRouteProps
             {(content.sections ?? []).map((section) => (
               <section key={section.id} id={section.id}>
                 <h2>{section.title}</h2>
-                <p>{section.body}</p>
+                <p>{renderInline(section.body)}</p>
               </section>
             ))}
           </article>
