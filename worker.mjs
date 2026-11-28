@@ -110,11 +110,11 @@ export function cacheControlFor(pathname, status) {
   return (status === 200 || status === 304) && (pathname.startsWith("/_next/static/") || pathname.startsWith("/__shipsite/static/")) ? "public, max-age=31536000, immutable" : null;
 }
 
-// The site's own API surface. A contact message is the only write path the
-// site has: it lands in D1 (env.DB, one database per environment), and the
-// status line on /contact/ says whether it was stored. A visitor who opens
-// the form endpoint in a browser follows a redirect to the page that
-// explains it, never a raw JSON answer.
+// The site's own API surface. Two write paths, both landing in D1 (env.DB,
+// one database per environment): the contact message (its status line on
+// /contact/ says whether it was stored) and the first-party measurement
+// events. A visitor who opens either endpoint in a browser follows a
+// redirect to the page that explains it, never a raw JSON answer.
 const JSON_HEADERS = { "Content-Type": "application/json; charset=utf-8", "X-Content-Type-Options": "nosniff" };
 
 function jsonResponse(body, status) {
@@ -145,6 +145,55 @@ async function storeContactMessage(request, env) {
   return jsonResponse({ ok: true }, 200);
 }
 
+// The site's own first-party measurement: in-page events POST here and land
+// in D1 next to the contact messages, one row per event, with the JSON body
+// kept verbatim beside the parsed name and page path. One event object or a
+// short batch both work; the answer says how many rows were stored.
+async function storeAnalyticsEvent(request, env) {
+  let payload = null;
+  try {
+    payload = await request.json();
+  } catch {
+    return jsonResponse({ ok: false, error: "invalid_json" }, 400);
+  }
+  const entries = Array.isArray(payload) ? payload : [payload];
+  if (entries.length > 20) {
+    return jsonResponse({ ok: false, error: "too_many_events" }, 400);
+  }
+  const rows = [];
+  for (const entry of entries) {
+    if (!entry || typeof entry !== "object" || Array.isArray(entry)) {
+      return jsonResponse({ ok: false, error: "invalid_event" }, 400);
+    }
+    const serialized = JSON.stringify(entry);
+    if (serialized.length > 2000) {
+      return jsonResponse({ ok: false, error: "event_too_large" }, 400);
+    }
+    const name = typeof entry.name === "string" ? entry.name.trim().slice(0, 120) : "";
+    const path = typeof entry.path === "string" ? entry.path.trim().slice(0, 500) : "";
+    rows.push({ name, path, serialized });
+  }
+  if (!rows.length) {
+    return jsonResponse({ ok: false, error: "no_event" }, 400);
+  }
+  if (!env.DB) {
+    return jsonResponse({ ok: false, error: "storage_unavailable" }, 503);
+  }
+  try {
+    await env.DB.batch(
+      rows.map((row) =>
+        env.DB.prepare(
+          "INSERT INTO analytics_events (name, path, payload) VALUES (?1, ?2, ?3)"
+        ).bind(row.name, row.path, row.serialized)
+      )
+    );
+  } catch (error) {
+    console.warn(`event-store-failed: ${error?.message ?? error}`);
+    return jsonResponse({ ok: false, error: "storage_write_failed" }, 503);
+  }
+  return jsonResponse({ ok: true, stored: rows.length }, 200);
+}
+
 export default {
   async fetch(request, env) {
     const secureUrl = httpsRedirectFor(request.url);
@@ -154,6 +203,13 @@ export default {
       if (request.method === "POST") return storeContactMessage(request, env);
       if (request.method === "GET" || request.method === "HEAD") {
         return Response.redirect(new URL("/contact/", request.url).toString(), 302);
+      }
+      return jsonResponse({ ok: false, error: "method_not_allowed" }, 405);
+    }
+    if (pathname === "/api/_site/events") {
+      if (request.method === "POST") return storeAnalyticsEvent(request, env);
+      if (request.method === "GET" || request.method === "HEAD") {
+        return Response.redirect(new URL("/", request.url).toString(), 302);
       }
       return jsonResponse({ ok: false, error: "method_not_allowed" }, 405);
     }

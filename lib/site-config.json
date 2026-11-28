@@ -717,7 +717,6 @@
     "requiresBilling": false
   },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": null,
   "runtimePrivacy": {
     "analytics": "aggregate",
     "requiresConsent": false
@@ -951,5 +950,8 @@
       ]
     }
   ],
-  "footerNote": "本站由站主个人独立运营，不收费，与 Trancy、Language Reactor、Read Frog、Linglass、沉浸式翻译及各流媒体平台均无隶属、赞助或合作关系；全部价格与额度按页面标注的核验日期（2026-11-28）取自各家官方页面，换算结果只是额度上限的横向对比，不构成购买建议，付款前请以官网当日数字为准。"
+  "footerNote": "本站由站主个人独立运营，不收费，与 Trancy、Language Reactor、Read Frog、Linglass、沉浸式翻译及各流媒体平台均无隶属、赞助或合作关系；全部价格与额度按页面标注的核验日期（2026-11-28）取自各家官方页面，换算结果只是额度上限的横向对比，不构成购买建议，付款前请以官网当日数字为准。",
+  "analyticsTags": {
+    "ga4": "G-2KF4WW25Z5"
+  }
 }
