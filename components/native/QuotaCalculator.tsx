@@ -56,7 +56,9 @@ export default function QuotaCalculator({ strings: t }: { strings: ToolStrings }
   const [pdf, setPdf] = useState(DEFAULTS.pdf);
   const [state, setState] = useState<"idle" | "success" | "error">("idle");
   const [error, setError] = useState<string | null>(null);
-  const [errField, setErrField] = useState<FieldId | null>(null);
+  // Every field that failed validation is marked at once, so the visitor sees
+  // all the fields still needing a value, not only the first problem.
+  const [errFields, setErrFields] = useState<ReadonlySet<FieldId>>(new Set());
   const [verdict, setVerdict] = useState<Verdict | null>(null);
   const [armedRun, setArmedRun] = useState(0);
   const runCounter = useRef(0);
@@ -171,25 +173,23 @@ export default function QuotaCalculator({ strings: t }: { strings: ToolStrings }
     const v = readNumber(videos, t.videosError);
     const m = readNumber(minutes, t.minutesError);
     const p = readNumber(pdf, t.pdfError);
-    const problem: { field: FieldId; message: string } | null = !v.ok
-      ? { field: "videos", message: v.message }
-      : !m.ok
-        ? { field: "minutes", message: m.message }
-        : !p.ok
-          ? { field: "pdf", message: p.message }
-          : null;
-    if (problem) {
+    const problems: { field: FieldId; message: string }[] = [];
+    if (!v.ok) problems.push({ field: "videos", message: v.message });
+    if (!m.ok) problems.push({ field: "minutes", message: m.message });
+    if (!p.ok) problems.push({ field: "pdf", message: p.message });
+    if (problems.length > 0) {
+      const first = problems[0];
       setState("error");
       setVerdict(null);
-      setError(problem.message);
-      setErrField(problem.field);
-      const target = problem.field === "videos" ? videosRef : problem.field === "minutes" ? minutesRef : pdfRef;
+      setError(first.message);
+      setErrFields(new Set(problems.map((problem) => problem.field)));
+      const target = first.field === "videos" ? videosRef : first.field === "minutes" ? minutesRef : pdfRef;
       target.current?.focus();
       return;
     }
     if (!v.ok || !m.ok || !p.ok) return; // unreachable — every problem returned above
     setError(null);
-    setErrField(null);
+    setErrFields(new Set());
     setState("success");
     setVerdict(compute(v.value, m.value, p.value));
   }
@@ -212,7 +212,7 @@ export default function QuotaCalculator({ strings: t }: { strings: ToolStrings }
     setPdf(DEFAULTS.pdf);
     setState("idle");
     setError(null);
-    setErrField(null);
+    setErrFields(new Set());
     setVerdict(null);
     setArmedRun(0);
   }
@@ -232,12 +232,17 @@ export default function QuotaCalculator({ strings: t }: { strings: ToolStrings }
               step={1}
               inputMode="numeric"
               value={videos}
-              aria-invalid={errField === "videos" || undefined}
+              aria-invalid={errFields.has("videos") || undefined}
               aria-describedby={error ? "qc-error" : undefined}
-              className={errField === "videos" ? "is-invalid" : undefined}
+              className={errFields.has("videos") ? "is-invalid" : undefined}
               onChange={(event) => {
                 setVideos(event.target.value);
-                setErrField((cur) => (cur === "videos" ? null : cur));
+                setErrFields((cur) => {
+                  if (!cur.has("videos")) return cur;
+                  const next = new Set(cur);
+                  next.delete("videos");
+                  return next;
+                });
               }}
             />
           </div>
@@ -252,12 +257,17 @@ export default function QuotaCalculator({ strings: t }: { strings: ToolStrings }
               step={1}
               inputMode="numeric"
               value={minutes}
-              aria-invalid={errField === "minutes" || undefined}
+              aria-invalid={errFields.has("minutes") || undefined}
               aria-describedby={error ? "qc-error" : undefined}
-              className={errField === "minutes" ? "is-invalid" : undefined}
+              className={errFields.has("minutes") ? "is-invalid" : undefined}
               onChange={(event) => {
                 setMinutes(event.target.value);
-                setErrField((cur) => (cur === "minutes" ? null : cur));
+                setErrFields((cur) => {
+                  if (!cur.has("minutes")) return cur;
+                  const next = new Set(cur);
+                  next.delete("minutes");
+                  return next;
+                });
               }}
             />
           </div>
@@ -272,12 +282,17 @@ export default function QuotaCalculator({ strings: t }: { strings: ToolStrings }
               step={1}
               inputMode="numeric"
               value={pdf}
-              aria-invalid={errField === "pdf" || undefined}
+              aria-invalid={errFields.has("pdf") || undefined}
               aria-describedby={error ? "qc-error" : undefined}
-              className={errField === "pdf" ? "is-invalid" : undefined}
+              className={errFields.has("pdf") ? "is-invalid" : undefined}
               onChange={(event) => {
                 setPdf(event.target.value);
-                setErrField((cur) => (cur === "pdf" ? null : cur));
+                setErrFields((cur) => {
+                  if (!cur.has("pdf")) return cur;
+                  const next = new Set(cur);
+                  next.delete("pdf");
+                  return next;
+                });
               }}
             />
           </div>

@@ -11,7 +11,7 @@ An owner decision that relays your words reads `- date · intent — owner's wor
 _(none yet)_
 
 ## Never do
-_(none yet)_
+- 2026-11-28 · Authored JSX must never contain a <script> element (admission contract js_admission_violation: inline_embed). The only exception is the existing pinned-shell JSON-LD <script type="application/ld+json"> in components/Page — why: Candidate ver_0c0aa6ab-fac was repeatedly rejected by the admission check because a patch added an AnalyticsHead component writing gtag/Clarity/beacon/Plausible <script> elements into PageRenderer.tsx's head. The component, its regexes and forJsString were del (from run_21e5616b-8c8)
 
 ## Product decisions
 _(none yet)_
