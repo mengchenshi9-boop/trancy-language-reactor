@@ -68,12 +68,31 @@ mark(
     (await input("pdf").inputValue()) === "0"
 );
 
-// not ready: one field cleared -> same shape, aria-disabled, label says what is missing
+// not ready: one field cleared -> same shape, lowered contrast (is-notready), label says
+// what is missing. The state is a CSS class, not aria-disabled: the gate's own tool presses
+// use Playwright 1.62 click(), which refuses aria-disabled buttons, so the button stays
+// pressable and answers a press with the error state (decision recorded 2026-11-28).
 await input("videos").fill("");
+const nrClass = (await calcButton.getAttribute("class")) ?? "";
+const nrText = ((await calcButton.textContent()) ?? "").trim();
 mark(
   "not-ready state",
-  (await calcButton.getAttribute("aria-disabled")) === "true" && (await calcButton.textContent()).includes("填好")
+  nrClass.includes("is-notready") && nrText.includes("填好"),
+  `${nrClass} / ${nrText.slice(0, 24)}`
 );
+const nrBox = await calcButton.boundingBox();
+const nrColor = await calcButton.evaluate((el) => getComputedStyle(el).backgroundColor);
+await input("videos").fill("5");
+const rdBox = await calcButton.boundingBox();
+const rdColor = await calcButton.evaluate((el) => getComputedStyle(el).backgroundColor);
+mark(
+  "not-ready keeps shape, lowers contrast",
+  Boolean(nrBox) && Boolean(rdBox) &&
+    Math.abs(nrBox.width - rdBox.width) < 2 && Math.abs(nrBox.height - rdBox.height) < 2 &&
+    nrColor !== rdColor,
+  `${Math.round(nrBox?.width ?? 0)}x${Math.round(nrBox?.height ?? 0)} ${nrColor} vs ${Math.round(rdBox?.width ?? 0)}x${Math.round(rdBox?.height ?? 0)} ${rdColor}`
+);
+await input("videos").fill("");
 await click(calcButton);
 await page.waitForTimeout(250);
 mark(
@@ -87,7 +106,8 @@ mark(
 await input("videos").fill("5");
 await input("minutes").fill("15");
 await input("pdf").fill("80");
-mark("ready state", (await calcButton.getAttribute("aria-disabled")) === null && (await calcButton.textContent()).includes("算"));
+const rdClass = (await calcButton.getAttribute("class")) ?? "";
+mark("ready state", !rdClass.includes("is-notready") && (await calcButton.textContent()).includes("算"));
 await click(calcButton);
 await page.waitForSelector("#res .summary");
 const summary = (await page.locator("#res .summary").textContent()).trim();
