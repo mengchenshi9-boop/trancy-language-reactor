@@ -1,54 +1,129 @@
-// The words the site's own code writes, in every language the site serves.
-//
-// Page copy lives in content/*.json. Everything else a visitor reads comes
-// from here: a tool's labels, buttons, placeholders, progress and result
-// states, error messages and their fixes, aria-labels, the header's and the
-// footer's own words. A component never writes a sentence inline.
-//
-// How a page uses it: the page (a server component) knows its language
-// (the resolved locale's code, or siteConfig.language) and passes
-// `uiStringsFor(language)` to its "use client" tool as a prop; the tool
-// renders `t.someKey`. This module imports nothing, so a client component
-// that does import it ships only these strings, never lib/site-config.json.
-// A new language is then a data change: add its entry below and its pages
-// under /{code}/, and no component changes.
-//
-// The site's to write and extend: the starter ships it empty.
+// The site's visitor-facing words, keyed — page code never writes a literal
+// a visitor reads. Pages pass uiStringsFor(config.language) into client
+// components as props; a client component never imports lib/site-config.
 
-/** Every string the site's code uses, in the primary language. */
-const primary = {
-  // toolStart: "Start",
-  // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
-} satisfies Record<string, string>;
-
-export type UiStringKey = keyof typeof primary;
-export type UiStrings = Record<UiStringKey, string>;
-
-/** Each secondary language, keyed by its locale code ("es", "pt"). Written
- * for that market, not translated word for word: its examples, units and
- * genres are the ones its visitors know. A key left out shows the primary
- * text, which QA reports on that locale's pages. */
-const translations: Record<string, Partial<UiStrings>> = {
+/** The 额度换算器 (quota-calculator) surface on the home page. */
+export type ToolStrings = {
+  videosLabel: string;
+  minutesLabel: string;
+  pdfLabel: string;
+  videosPlaceholder: string;
+  minutesPlaceholder: string;
+  pdfPlaceholder: string;
+  videosError: string;
+  minutesError: string;
+  pdfError: string;
+  numberError: string;
+  readyLabel: string;
+  notReadyLabel: string;
+  resetLabel: string;
+  exportLabel: string;
+  pdfTitle: string;
+  pdfMeta: string;
+  pdfFooter: string;
+  resultLabel: string;
+  privacyNote: string;
+  summaryTemplate: string;
+  freeOk: string;
+  proOk: string;
+  ultraOk: string;
+  overUltra: string;
+  trancyFreeBlocked: string;
+  trancyPdfShort: string;
+  unknownPrice: string;
+  flatCover: string;
+  linglassPlan: string;
+  immersivePlan: string;
+  costFree: string;
+  usdPerMonth: string;
+  usdPerYear: string;
 };
 
-/** The strings of one language, the primary text filling any key it lacks. */
-export function uiStringsFor(language: string): UiStrings {
-  const code = (language || "").trim().toLowerCase();
-  const own = translations[code] ?? translations[code.split("-")[0]] ?? {};
-  return { ...primary, ...own } as UiStrings;
-}
+/** The contact form on /contact/. */
+export type ContactStrings = {
+  formHeading: string;
+  formLabel: string;
+  emailLabel: string;
+  emailPlaceholder: string;
+  messageLabel: string;
+  messagePlaceholder: string;
+  send: string;
+  sending: string;
+  sentOk: string;
+  sentError: string;
+  invalidEmail: string;
+  emptyMessage: string;
+};
 
-/** Fill "{name}" slots: formatMessage(t.toolErrorTooLarge, { limit: "50 MB" }). */
-export function formatMessage(template: string, values: Record<string, string | number>): string {
-  return template.replace(/\{(\w+)\}/g, (slot, name: string) => (name in values ? String(values[name]) : slot));
-}
+export type SiteStrings = {
+  skip: string;
+  navLabel: string;
+  footerNavLabel: string;
+  brandShort: string;
+  tool: ToolStrings;
+  contact: ContactStrings;
+};
 
-/** A number as this language writes it (1,234.5 or 1.234,5). */
-export function formatNumber(value: number, language: string, options?: Intl.NumberFormatOptions): string {
-  return new Intl.NumberFormat(language || "en", options).format(value);
-}
+const zh: SiteStrings = {
+  skip: "跳到主要内容",
+  navLabel: "站内导航",
+  footerNavLabel: "页脚导航",
+  brandShort: "双语字幕选型",
+  tool: {
+    videosLabel: "每周要看几条无字幕视频",
+    minutesLabel: "每条视频大约多少分钟",
+    pdfLabel: "每月要翻译多少页 PDF",
+    videosPlaceholder: "3",
+    minutesPlaceholder: "20",
+    pdfPlaceholder: "0",
+    videosError: "请填每周要看几条无字幕视频",
+    minutesError: "请填每条视频大约多少分钟",
+    pdfError: "请填每月要翻译多少页 PDF",
+    numberError: "请填 0 以上的数字",
+    readyLabel: "算出我的额度对比",
+    notReadyLabel: "填好三个数字再算",
+    resetLabel: "清空重算",
+    exportLabel: "下载结论（PDF）",
+    pdfTitle: "字幕额度对比结论",
+    pdfMeta: "核验日期 2026-11-28 · 独立参考，本站不收费",
+    pdfFooter: "双语字幕扩展选型 · 三个用量数字只在浏览器里参与计算，未上传、未保存 · 各档额度与价格以各扩展官网当页为准",
+    resultLabel: "换算结果",
+    privacyNote: "三个数字只在这个浏览器里参与计算，不上传、不保存，刷新即清空。",
+    // Fixed format from the tool spec: 「你每月约 {minutes} 分钟字幕时长（{videos} 条视频、{pdf} 页 PDF）。已知价格里最省的是 {name}（{price}）。」
+    summaryTemplate: "你每月约 {minutes} 分钟字幕时长（{videos} 条视频、{pdf} 页 PDF）。已知价格里最省的是 {name}（{price}）。",
+    freeOk: "免费档够用",
+    proOk: "Pro 档够用",
+    ultraOk: "Ultra 档够用",
+    overUltra: "超出 Ultra",
+    trancyFreeBlocked: "免费档不含 AI 转写",
+    trancyPdfShort: "免费档 PDF 额度不够",
+    unknownPrice: "以官网为准",
+    flatCover: "按订阅不分档",
+    linglassPlan: "Premium 档",
+    immersivePlan: "Pro 档（按年计费）",
+    costFree: "0 美元",
+    usdPerMonth: "{n} 美元/月",
+    usdPerYear: "{n} 美元/年",
+  },
+  contact: {
+    formHeading: "寄给站长",
+    formLabel: "联系表单",
+    emailLabel: "你的邮箱",
+    emailPlaceholder: "name@example.com",
+    messageLabel: "想说的话",
+    messagePlaceholder: "主题＋你看到的官方页面链接＋看到的日期",
+    send: "寄出这封信",
+    sending: "正在寄出……",
+    sentOk: "已经收到并存下你的来信，站长会按页面说明尽快处理。",
+    sentError: "这封信没有寄出去，请稍后再试一次。",
+    invalidEmail: "邮箱格式看起来不完整，请检查后再寄。",
+    emptyMessage: "正文还空着，写几句再寄。",
+  },
+};
 
-/** A price in its own currency, as this language writes it (R$ 29,90, 9,99 €). */
-export function formatPrice(amount: number, currency: string, language: string): string {
-  return new Intl.NumberFormat(language || "en", { style: "currency", currency }).format(amount);
+const strings: Record<string, SiteStrings> = { zh };
+
+export function uiStringsFor(language: string | undefined | null): SiteStrings {
+  const base = (language ?? "zh").trim().toLowerCase().split("-")[0];
+  return strings[base] ?? zh;
 }

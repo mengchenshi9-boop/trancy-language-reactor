@@ -1,7 +1,7 @@
 {
   "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor：双语字幕插件对比怎么选（2026-11-28 核验）",
   "description": "独立选型参考站：对比 Trancy、Language Reactor、Read Frog、Linglass、沉浸式翻译的 YouTube 双语字幕支持、免费额度与会员价格，附额度换算器。全部数字标核验日期，本站不收费、不冒充任何官方。",
-  "h1": "双语字幕扩展怎么选：Trancy 与 Language Reactor 对比",
+  "h1": "双语字幕/流媒体学习扩展选型（Trancy / Language Reactor）怎么选",
   "heroText": "你要做的不是再装一个字幕插件，而是在免费额度用尽或涨价之前，算清装哪款、买哪档。这一页把五款主流双语字幕与流媒体学习扩展的免费额度、会员价格和支持平台放在同一张表里，每格数字都标注核验日期。本站由站主个人独立运营，不收费，也不从任何一家扩展收钱换取排名。",
   "ctas": [
     {
@@ -182,7 +182,7 @@
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "双语字幕扩展怎么选：Trancy 与 Language Reactor 对比",
+    "name": "双语字幕/流媒体学习扩展选型（Trancy / Language Reactor）怎么选",
     "description": "独立选型参考站，对比五款双语字幕与流媒体学习扩展的免费额度、会员价格与支持平台，全部数字标注核验日期。",
     "publisher": {
       "@type": "Organization",

@@ -110,10 +110,53 @@ export function cacheControlFor(pathname, status) {
   return (status === 200 || status === 304) && (pathname.startsWith("/_next/static/") || pathname.startsWith("/__shipsite/static/")) ? "public, max-age=31536000, immutable" : null;
 }
 
+// The site's own API surface. A contact message is the only write path the
+// site has: it lands in D1 (env.DB, one database per environment), and the
+// status line on /contact/ says whether it was stored. A visitor who opens
+// the form endpoint in a browser follows a redirect to the page that
+// explains it, never a raw JSON answer.
+const JSON_HEADERS = { "Content-Type": "application/json; charset=utf-8", "X-Content-Type-Options": "nosniff" };
+
+function jsonResponse(body, status) {
+  return new Response(JSON.stringify(body), { status, headers: JSON_HEADERS });
+}
+
+const EMAIL_SHAPE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+async function storeContactMessage(request, env) {
+  let payload = null;
+  try {
+    payload = await request.json();
+  } catch {
+    return jsonResponse({ ok: false, error: "invalid_json" }, 400);
+  }
+  const email = typeof payload?.email === "string" ? payload.email.trim().slice(0, 200) : "";
+  const message = typeof payload?.message === "string" ? payload.message.trim() : "";
+  if (!EMAIL_SHAPE.test(email)) return jsonResponse({ ok: false, error: "invalid_email" }, 400);
+  if (!message) return jsonResponse({ ok: false, error: "empty_message" }, 400);
+  if (message.length > 8000) return jsonResponse({ ok: false, error: "message_too_long" }, 400);
+  if (!env.DB) return jsonResponse({ ok: false, error: "storage_unavailable" }, 503);
+  try {
+    await env.DB.prepare("INSERT INTO contact_messages (email, message) VALUES (?1, ?2)").bind(email, message).run();
+  } catch (error) {
+    console.warn(`contact-store-failed: ${error?.message ?? error}`);
+    return jsonResponse({ ok: false, error: "storage_write_failed" }, 503);
+  }
+  return jsonResponse({ ok: true }, 200);
+}
+
 export default {
   async fetch(request, env) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
+    const pathname = new URL(request.url).pathname;
+    if (pathname === "/api/_site/contact") {
+      if (request.method === "POST") return storeContactMessage(request, env);
+      if (request.method === "GET" || request.method === "HEAD") {
+        return Response.redirect(new URL("/contact/", request.url).toString(), 302);
+      }
+      return jsonResponse({ ok: false, error: "method_not_allowed" }, 405);
+    }
     const response = await env.ASSETS.fetch(request);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);

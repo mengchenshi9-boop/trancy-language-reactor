@@ -6,388 +6,231 @@
   "language": "zh",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor：双语字幕插件对比怎么选（2026-11-28 核验）",
-    "description": "独立选型参考站：对比 Trancy、Language Reactor、Read Frog、Linglass、沉浸式翻译的 YouTube 双语字幕支持、免费额度与会员价格，附额度换算器。全部数字标核验日期，本站不收费、不冒充任何官方。",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "首页",
-    "role": "home",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "95b3eab1112bcee4d95c8b4569e151e99a8577d53ab49538c07bbf09c73bfbcf",
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:238b266b68b6c86750f9aed5a85ef7d0ccd76910322b7bd7d15fad208cf1f15e",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-11-28"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor：隐私政策",
-    "description": "本站如何处理您的信息：无账号、不追踪浏览行为，联系表单的消息仅用于回复与数据更正。",
-    "index": false,
-    "canonical": "/privacy/",
-    "navLabel": "隐私政策",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:77745291ca8373c29c121d7c8fcd127018bb94edadf4c6f6d5c43913a5b8f1e1",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-11-28"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor：服务条款",
-    "description": "使用本站对比内容的条款：信息按核验日期发布、与所列插件无隶属关系、不构成购买建议。",
-    "index": false,
-    "canonical": "/terms/",
-    "navLabel": "服务条款",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:d81d49a34c270cf4fd4d0c238e6cbfa3c9a36cf9a8d08315bec1a1764a66e4d2",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-11-28"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor：联系与更正",
-    "description": "发现对比数据过期或缺少某款双语字幕插件？通过页面下方的表单来信，附上来源链接即可，我们会核对后更正。",
-    "index": false,
-    "canonical": "/contact/",
-    "navLabel": "联系与更正",
-    "role": "contact",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": null,
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": null,
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:d7e184f5fd4e8f8a99249c0fdd52b5521e592a3c10cb3565b2fa941e8dc978b3",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-11-28"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor：双语字幕插件对比怎么选（2026-11-28 核验）",
+      "description": "独立选型参考站：对比 Trancy、Language Reactor、Read Frog、Linglass、沉浸式翻译的 YouTube 双语字幕支持、免费额度与会员价格，附额度换算器。全部数字标核验日期，本站不收费、不冒充任何官方。",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "首页",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "95b3eab1112bcee4d95c8b4569e151e99a8577d53ab49538c07bbf09c73bfbcf",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:238b266b68b6c86750f9aed5a85ef7d0ccd76910322b7bd7d15fad208cf1f15e",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-11-28"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor：隐私政策",
+      "description": "本站如何处理您的信息：无账号、不追踪浏览行为，联系表单的消息仅用于回复与数据更正。",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "隐私政策",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:77745291ca8373c29c121d7c8fcd127018bb94edadf4c6f6d5c43913a5b8f1e1",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-11-28"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor：服务条款",
+      "description": "使用本站对比内容的条款：信息按核验日期发布、与所列插件无隶属关系、不构成购买建议。",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "服务条款",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:d81d49a34c270cf4fd4d0c238e6cbfa3c9a36cf9a8d08315bec1a1764a66e4d2",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-11-28"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor：联系与更正",
+      "description": "发现对比数据过期或缺少某款双语字幕插件？通过页面下方的表单来信，附上来源链接即可，我们会核对后更正。",
+      "index": false,
+      "canonical": "/contact/",
+      "navLabel": "联系与更正",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": null,
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:d7e184f5fd4e8f8a99249c0fdd52b5521e592a3c10cb3565b2fa941e8dc978b3",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-11-28"
+    }
+  ],
   "nav": [
-  {
-    "label": "首页",
-    "href": "/"
-  }
-],
+    {
+      "label": "首页",
+      "href": "/"
+    },
+    {
+      "label": "隐私政策",
+      "href": "/privacy/"
+    },
+    {
+      "label": "服务条款",
+      "href": "/terms/"
+    },
+    {
+      "label": "联系与更正",
+      "href": "/contact/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#e9efec",
-  "surface": "#ffffff",
-  "text": "#101e1c",
-  "accent": "#0a5f55",
-  "font": "system-ui, sans-serif"
-},
-  "visual": {
-  "layoutArchetype": "一块深墨绿的屏幕地带承载首屏（标题加换算卡加一张裁切的照片），下方浅青灰纸面用 12 栏与 7/5 交替承载对比表、步骤",
-  "navigationModel": "顶部细页眉：左端方形标记与短字标，右端四个文字链接靠拢成一组，中间留白；站内移动靠页脚两组链接与正文内行内链接，不做侧栏",
-  "heroComposition": "深墨绿整幅地带内 7/5 两栏：左栏是两行式 h1（主行加译文行）、一句导语与白底换算卡；右栏是出血到地带边缘的暗调照片",
-  "radiusFamily": "卡片与大区块 20px，输入框与按钮 12px，额度轨道全圆；照片与表格一律直角。",
-  "buttonGeometry": "高 48px、左右内边距 26px、12px 圆角；全站只有一个实心墨绿主按钮，未就绪时同形同色只降对比（aria-di",
-  "surfaceTreatment": "面板靠明度分层：白色面板浮在淡青灰地面或深墨绿地带上，输入区比卡片再深一档（#F3F7F5）；不画外框线、不加投影——本",
-  "backgroundTexture": "无纹理：深墨绿与淡青灰两块纯色平面是唯一的地与面，视觉重量全部来自照片与额度轨道。",
-  "dataDisplay": "对比表按产品成行、数字等宽右对齐，「以官网为准」用次要色并把核验日期与来源挂在产品名下方；手机每行折成一张带标签的卡，卡",
-  "iconLanguage": "几乎不用图标：只有页眉那枚方形标记；来源与外部链接用带下划线的文字，不做箭头、徽章或图标字体。",
-  "sectionSequence": [],
-  "density": "comfortable",
-  "motion": "subtle",
-  "motionMotifs": [
-    "标题两行先后各以 8px 上移淡入，共 480ms，像字幕逐行出现",
-    "换算结果的五行轨道从 0 长到各自比例，420ms，一次完成不再重播",
-    "首屏照片 600ms 内从 1.02 缩到 1.0，只在首屏发生一次"
-  ],
-  "typeScale": 1.5,
-  "headingWeight": 700,
-  "headingCase": "none",
-  "contentMeasure": 68,
-  "maxWidth": 1200,
-  "colors": {
     "background": "#e9efec",
     "surface": "#ffffff",
     "text": "#101e1c",
     "accent": "#0a5f55",
-    "secondary": "#46605b",
-    "gradient": {
-      "angle": 165,
-      "from": "#cededa",
-      "to": "#a6c4bf"
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "一块深墨绿的屏幕地带承载首屏（标题加换算卡加一张裁切的照片），下方浅青灰纸面用 12 栏与 7/5 交替承载对比表、步骤",
+    "navigationModel": "顶部细页眉：左端方形标记与短字标，右端四个文字链接靠拢成一组，中间留白；站内移动靠页脚两组链接与正文内行内链接，不做侧栏",
+    "heroComposition": "深墨绿整幅地带内 7/5 两栏：左栏是两行式 h1（主行加译文行）、一句导语与白底换算卡；右栏是出血到地带边缘的暗调照片",
+    "radiusFamily": "卡片与大区块 20px，输入框与按钮 12px，额度轨道全圆；照片与表格一律直角。",
+    "buttonGeometry": "高 48px、左右内边距 26px、12px 圆角；全站只有一个实心墨绿主按钮，未就绪时同形同色只降对比（aria-di",
+    "surfaceTreatment": "面板靠明度分层：白色面板浮在淡青灰地面或深墨绿地带上，输入区比卡片再深一档（#F3F7F5）；不画外框线、不加投影——本",
+    "backgroundTexture": "无纹理：深墨绿与淡青灰两块纯色平面是唯一的地与面，视觉重量全部来自照片与额度轨道。",
+    "dataDisplay": "对比表按产品成行、数字等宽右对齐，「以官网为准」用次要色并把核验日期与来源挂在产品名下方；手机每行折成一张带标签的卡，卡",
+    "iconLanguage": "几乎不用图标：只有页眉那枚方形标记；来源与外部链接用带下划线的文字，不做箭头、徽章或图标字体。",
+    "sectionSequence": [],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "标题两行先后各以 8px 上移淡入，共 480ms，像字幕逐行出现",
+      "换算结果的五行轨道从 0 长到各自比例，420ms，一次完成不再重播",
+      "首屏照片 600ms 内从 1.02 缩到 1.0，只在首屏发生一次"
+    ],
+    "typeScale": 1.5,
+    "headingWeight": 700,
+    "headingCase": "none",
+    "contentMeasure": 68,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#e9efec",
+      "surface": "#ffffff",
+      "text": "#101e1c",
+      "accent": "#0a5f55",
+      "secondary": "#46605b",
+      "gradient": {
+        "angle": 165,
+        "from": "#cededa",
+        "to": "#a6c4bf"
+      },
+      "font": "'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif",
+      "headingFont": "'Noto Serif SC','Noto Sans SC','Songti SC',serif"
     },
-    "font": "'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif",
-    "headingFont": "'Noto Serif SC','Noto Sans SC','Songti SC',serif"
-  },
-  "variantDefaults": {
-    "nav": "细页眉：方形标记 28px 加宋体 18px 短字标「双语字幕选型」，右侧四个 15px 文字链接间距 26px 靠拢成",
-    "hero": "两行式：h1 主行宋体 700（clamp 32–54px），第二行在同一 h1 内用黑体 500、clamp 17–2",
-    "tool": "换算卡：白底 20px 圆角整卡，内边距 24px；三格数字输入一行排开、标签 14px 在上、唯一实心主按钮靠右；无结",
-    "table": "表头 14px、正文 15px、行高 64px；只用行间空白与一条极浅行上线区分，不加竖线；产品名一列最宽，其余等宽。",
-    "media": "照片一律直角、不加圆角与阴影，按所在栏宽裁切；说明 13px、次要色、贴图左缘，最多两行。",
-    "faq": "问答竖排：问题 17px 加粗、答案紧随 24px 之下、答与下一问之间 32px；不画分隔线，靠空白分组，展开用高度过",
-    "steps": "四步竖排：序号用正文大小的阿拉伯数字排在标题前（1 2 3 4，不补零），步间 24px，不加圆圈与色块。",
-    "footer": "淡青灰更深一档的地（#F3F7F5）整幅收尾：左端标记与字标，右侧两组链接分两列，底部一行 13px 免责小字。",
-    "actions": "只有一种按钮：48px 高、墨绿实心、12px 圆角；未就绪时 #5E7F79 底加浅色字、同形状，用 aria-dis",
-    "select": "下拉 .field select：与输入框同高同框同圆角，appearance:none 去掉系统样式，右侧留 40px",
-    "slider": "滑轨 .field input[type=range]：高 44px 的可点区域，轨道 8px、底色 #D6E4E0 加",
-    "upload": "上传区 .dropzone：最小高 72px、内边距 18px、虚线 2px 边框 #7E958F、12px 圆角、底色"
-  },
-  "aestheticDirection": "双行字幕体：一块深墨绿的屏幕地带承载唯一主色，标题与每个结论都写成上下两行（结论在上、依据紧贴其下），其余版面是浅青灰的",
-  "customDialect": {
-    "space": {
-      "related": 1,
-      "group": 1.15,
-      "section": 1.4
+    "variantDefaults": {
+      "nav": "细页眉：方形标记 28px 加宋体 18px 短字标「双语字幕选型」，右侧四个 15px 文字链接间距 26px 靠拢成",
+      "hero": "两行式：h1 主行宋体 700（clamp 32–54px），第二行在同一 h1 内用黑体 500、clamp 17–2",
+      "tool": "换算卡：白底 20px 圆角整卡，内边距 24px；三格数字输入一行排开、标签 14px 在上、唯一实心主按钮靠右；无结",
+      "table": "表头 14px、正文 15px、行高 64px；只用行间空白与一条极浅行上线区分，不加竖线；产品名一列最宽，其余等宽。",
+      "media": "照片一律直角、不加圆角与阴影，按所在栏宽裁切；说明 13px、次要色、贴图左缘，最多两行。",
+      "faq": "问答竖排：问题 17px 加粗、答案紧随 24px 之下、答与下一问之间 32px；不画分隔线，靠空白分组，展开用高度过",
+      "steps": "四步竖排：序号用正文大小的阿拉伯数字排在标题前（1 2 3 4，不补零），步间 24px，不加圆圈与色块。",
+      "footer": "淡青灰更深一档的地（#F3F7F5）整幅收尾：左端标记与字标，右侧两组链接分两列，底部一行 13px 免责小字。",
+      "actions": "只有一种按钮：48px 高、墨绿实心、12px 圆角；未就绪时 #5E7F79 底加浅色字、同形状，用 aria-dis",
+      "select": "下拉 .field select：与输入框同高同框同圆角，appearance:none 去掉系统样式，右侧留 40px",
+      "slider": "滑轨 .field input[type=range]：高 44px 的可点区域，轨道 8px、底色 #D6E4E0 加",
+      "upload": "上传区 .dropzone：最小高 72px、内边距 18px、虚线 2px 边框 #7E958F、12px 圆角、底色"
     },
-    "displayFloorBoost": 1.05,
-    "textureOpacity": 0,
-    "motion": {
-      "duration": 0.9,
-      "distance": 1,
-      "ease": "cubic-bezier(0.22,0.61,0.36,1)"
-    }
-  },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "先算清额度，再决定装哪一款。",
-    "lede": "把每周看几条视频、每月翻多少页 PDF 填进去，换算器告诉你免费额度够不够、该买哪一档。"
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
-  "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav",
-        "variant": "细页眉：左侧方形标记加短字标「双语字幕选型」，右侧四个文字链接靠拢成一组，中间大片留白；无边框、无底色变化",
-        "motion": "无动效"
+    "aestheticDirection": "双行字幕体：一块深墨绿的屏幕地带承载唯一主色，标题与每个结论都写成上下两行（结论在上、依据紧贴其下），其余版面是浅青灰的",
+    "customDialect": {
+      "space": {
+        "related": 1,
+        "group": 1.15,
+        "section": 1.4
       },
-      {
-        "type": "group",
-        "variant": "深墨绿整幅地带，上下各 56px 内边距，左右沿用页面容器；内部 7/5 两栏，右栏照片出血到地带右边缘",
-        "label": "首屏舞台",
-        "children": [
-          {
-            "type": "row",
-            "children": [
-              {
-                "type": "group",
-                "span": 7,
-                "children": [
-                  {
-                    "type": "hero",
-                    "variant": "两行式标题：h1 主行用宋体 700 撑满左栏，第二行「Trancy 与 Language Reactor 对比」降两档",
-                    "label": "双语字幕扩展怎么选",
-                    "emphasis": "lead",
-                    "motion": "主行先现，译文行与导语各以 8px 上移加淡入跟进，共 480ms"
-                  },
-                  {
-                    "type": "tool",
-                    "variant": "换算卡：白底 20px 圆角的一整张卡，上半部三格数字输入排成一行（390px 一列）、右下角唯一实心主按钮；按下后卡内",
-                    "source": "calculator",
-                    "emphasis": "lead",
-                    "capability": "quota-calculator",
-                    "motion": "轨道从 0 长到实际比例 420ms，汇总行数字不做滚动动画；prefers-reduced-motion 下直接呈现"
-                  }
-                ]
-              },
-              {
-                "type": "group",
-                "span": 5,
-                "children": [
-                  {
-                    "type": "media",
-                    "variant": "右栏照片从地带右边缘出血，上端与标题同高、下端切齐地带，直角；照片上压 18% 墨绿薄纱；照片下方一行 13px 说明贴",
-                    "label": "夜里桌前看视频的人",
-                    "collapse": "hide"
-                  }
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "group",
-        "label": "对比表",
-        "children": [
-          {
-            "type": "row",
-            "children": [
-              {
-                "type": "group",
-                "span": 12,
-                "children": [
-                  {
-                    "type": "prose",
-                    "variant": "章节抬头：h2 与一段说明，说明不超过两行",
-                    "source": "comparison-table",
-                    "emphasis": "normal"
-                  },
-                  {
-                    "type": "table",
-                    "variant": "四列五行：产品名列宽 1.4fr，其余三列等宽；行高 64px，行间只用空白与一条极浅行上线区分不加竖线；「以官网为准」",
-                    "source": "comparison-table",
-                    "mobilePresentation": "cards"
-                  }
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "group",
-        "label": "核验方法",
-        "children": [
-          {
-            "type": "row",
-            "children": [
-              {
-                "type": "group",
-                "span": 7,
-                "children": [
-                  {
-                    "type": "prose",
-                    "variant": "h2 加一段说明",
-                    "source": "how-we-verify"
-                  },
-                  {
-                    "type": "steps",
-                    "variant": "四步竖排，序号用正文大小的阿拉伯数字排在标题前，不放大、不描边；步间 24px",
-                    "source": "how-we-verify"
-                  }
-                ]
-              },
-              {
-                "type": "group",
-                "span": 5,
-                "children": [
-                  {
-                    "type": "media",
-                    "variant": "竖幅照片贴右栏右缘，直角，底部一行 13px 说明；与左侧步骤首行基线对齐",
-                    "label": "摊开的笔记本与笔，旁边亮着的屏幕",
-                    "collapse": "hide"
-                  }
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "group",
-        "label": "常见问题",
-        "children": [
-          {
-            "type": "row",
-            "children": [
-              {
-                "type": "group",
-                "span": 7,
-                "children": [
-                  {
-                    "type": "prose",
-                    "variant": "h2 加一句说明",
-                    "source": "faq"
-                  },
-                  {
-                    "type": "faq",
-                    "variant": "六条问答竖排，问题 17px 加粗，答案紧随其下 24px 处，答与下一问之间 32px；不画分隔线，靠空白分组",
-                    "source": "faq"
-                  }
-                ]
-              },
-              {
-                "type": "group",
-                "span": 5,
-                "children": [
-                  {
-                    "type": "media",
-                    "variant": "方形照片贴右栏右缘，与问答首行对齐，底部一行 13px 说明",
-                    "label": "桌上的耳机与手机，白天窗光",
-                    "collapse": "hide"
-                  }
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "footer",
-        "variant": "浅色地面上三行：品牌标加短字标、两组链接、底部一行小字免责声明；无分隔线"
+      "displayFloorBoost": 1.05,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.9,
+        "distance": 1,
+        "ease": "cubic-bezier(0.22,0.61,0.36,1)"
       }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/": {
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "先算清额度，再决定装哪一款。",
+      "lede": "把每周看几条视频、每月翻多少页 PDF 填进去，换算器告诉你免费额度够不够、该买哪一档。"
+    },
+    "signatureObject": "",
+    "subjectInventory": []
+  },
+  "composition": {
     "root": {
       "type": "shell",
       "children": [
@@ -554,376 +397,559 @@
         }
       ]
     }
-  }
-},
+  },
+  "routeCompositions": {
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav",
+            "variant": "细页眉：左侧方形标记加短字标「双语字幕选型」，右侧四个文字链接靠拢成一组，中间大片留白；无边框、无底色变化",
+            "motion": "无动效"
+          },
+          {
+            "type": "group",
+            "variant": "深墨绿整幅地带，上下各 56px 内边距，左右沿用页面容器；内部 7/5 两栏，右栏照片出血到地带右边缘",
+            "label": "首屏舞台",
+            "children": [
+              {
+                "type": "row",
+                "children": [
+                  {
+                    "type": "group",
+                    "span": 7,
+                    "children": [
+                      {
+                        "type": "hero",
+                        "variant": "两行式标题：h1 主行用宋体 700 撑满左栏，第二行「Trancy 与 Language Reactor 对比」降两档",
+                        "label": "双语字幕扩展怎么选",
+                        "emphasis": "lead",
+                        "motion": "主行先现，译文行与导语各以 8px 上移加淡入跟进，共 480ms"
+                      },
+                      {
+                        "type": "tool",
+                        "variant": "换算卡：白底 20px 圆角的一整张卡，上半部三格数字输入排成一行（390px 一列）、右下角唯一实心主按钮；按下后卡内",
+                        "source": "calculator",
+                        "emphasis": "lead",
+                        "capability": "quota-calculator",
+                        "motion": "轨道从 0 长到实际比例 420ms，汇总行数字不做滚动动画；prefers-reduced-motion 下直接呈现"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "group",
+                    "span": 5,
+                    "children": [
+                      {
+                        "type": "media",
+                        "variant": "右栏照片从地带右边缘出血，上端与标题同高、下端切齐地带，直角；照片上压 18% 墨绿薄纱；照片下方一行 13px 说明贴",
+                        "label": "夜里桌前看视频的人",
+                        "collapse": "hide"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "label": "对比表",
+            "children": [
+              {
+                "type": "row",
+                "children": [
+                  {
+                    "type": "group",
+                    "span": 12,
+                    "children": [
+                      {
+                        "type": "prose",
+                        "variant": "章节抬头：h2 与一段说明，说明不超过两行",
+                        "source": "comparison-table",
+                        "emphasis": "normal"
+                      },
+                      {
+                        "type": "table",
+                        "variant": "四列五行：产品名列宽 1.4fr，其余三列等宽；行高 64px，行间只用空白与一条极浅行上线区分不加竖线；「以官网为准」",
+                        "source": "comparison-table",
+                        "mobilePresentation": "cards"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "label": "核验方法",
+            "children": [
+              {
+                "type": "row",
+                "children": [
+                  {
+                    "type": "group",
+                    "span": 7,
+                    "children": [
+                      {
+                        "type": "prose",
+                        "variant": "h2 加一段说明",
+                        "source": "how-we-verify"
+                      },
+                      {
+                        "type": "steps",
+                        "variant": "四步竖排，序号用正文大小的阿拉伯数字排在标题前，不放大、不描边；步间 24px",
+                        "source": "how-we-verify"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "group",
+                    "span": 5,
+                    "children": [
+                      {
+                        "type": "media",
+                        "variant": "竖幅照片贴右栏右缘，直角，底部一行 13px 说明；与左侧步骤首行基线对齐",
+                        "label": "摊开的笔记本与笔，旁边亮着的屏幕",
+                        "collapse": "hide"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "label": "常见问题",
+            "children": [
+              {
+                "type": "row",
+                "children": [
+                  {
+                    "type": "group",
+                    "span": 7,
+                    "children": [
+                      {
+                        "type": "prose",
+                        "variant": "h2 加一句说明",
+                        "source": "faq"
+                      },
+                      {
+                        "type": "faq",
+                        "variant": "六条问答竖排，问题 17px 加粗，答案紧随其下 24px 处，答与下一问之间 32px；不画分隔线，靠空白分组",
+                        "source": "faq"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "group",
+                    "span": 5,
+                    "children": [
+                      {
+                        "type": "media",
+                        "variant": "方形照片贴右栏右缘，与问答首行对齐，底部一行 13px 说明",
+                        "label": "桌上的耳机与手机，白天窗光",
+                        "collapse": "hide"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "footer",
+            "variant": "浅色地面上三行：品牌标加短字标、两组链接、底部一行小字免责声明；无分隔线"
+          }
+        ]
+      }
+    }
+  },
   "capabilities": [],
   "toolSpecs": [
-  {
-    "id": "quota-calculator",
-    "title": "额度换算器",
-    "jtbd": "把访客填的「每周无字幕视频条数 × 每条分钟数」按 52 周折成每月字幕分钟数 monthlyMinutes = Math.round(videos*minutes*52/12)，再逐家比对官网当页公布的额度：Read Frog 免费档不含 AI 转写（monthlyMinutes 为 0 才算免费够用），否则每月不超过 300 分钟为 Pro、不超过 1000 分钟为 Ultra、超过则写超出；Trancy 免费档不含 AI 转写，只在 videos=0 且 pdf 不超过",
-    "inputs": [
-      {
-        "id": "videos",
-        "kind": "number",
-        "label": "每周要看几条无字幕视频",
-        "placeholder": "3",
-        "required": true
+    {
+      "id": "quota-calculator",
+      "title": "额度换算器",
+      "jtbd": "把访客填的「每周无字幕视频条数 × 每条分钟数」按 52 周折成每月字幕分钟数 monthlyMinutes = Math.round(videos*minutes*52/12)，再逐家比对官网当页公布的额度：Read Frog 免费档不含 AI 转写（monthlyMinutes 为 0 才算免费够用），否则每月不超过 300 分钟为 Pro、不超过 1000 分钟为 Ultra、超过则写超出；Trancy 免费档不含 AI 转写，只在 videos=0 且 pdf 不超过",
+      "inputs": [
+        {
+          "id": "videos",
+          "kind": "number",
+          "label": "每周要看几条无字幕视频",
+          "placeholder": "3",
+          "required": true
+        },
+        {
+          "id": "minutes",
+          "kind": "number",
+          "label": "每条视频大约多少分钟",
+          "placeholder": "20",
+          "required": true
+        },
+        {
+          "id": "pdf",
+          "kind": "number",
+          "label": "每月要翻译多少页 PDF",
+          "placeholder": "0",
+          "required": true
+        }
+      ],
+      "output": {
+        "label": "五家的档位结论与每月成本",
+        "description": "卡内下半部先出一行汇总，格式固定为「你每月约 {monthlyMinutes} 分钟字幕时长（{monthlyVideos} 条视频、{pdf} 页 PDF）。已知价格里最省的是 {name}（{price}）。」，其中 monthlyVideos = Math.round(videos*52/12)，name 与 price 取价格已公布且覆盖用量的最低月费（Read Frog Pro / 2."
       },
-      {
-        "id": "minutes",
-        "kind": "number",
-        "label": "每条视频大约多少分钟",
-        "placeholder": "20",
-        "required": true
-      },
-      {
-        "id": "pdf",
-        "kind": "number",
-        "label": "每月要翻译多少页 PDF",
-        "placeholder": "0",
-        "required": true
-      }
+      "acceptance": [
+        {
+          "id": "typical",
+          "given": {
+            "videos": "3",
+            "minutes": "20",
+            "pdf": "0"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "260 分钟"
+            },
+            {
+              "kind": "contains",
+              "value": "13 条"
+            },
+            {
+              "kind": "contains",
+              "value": "Read Frog Pro"
+            },
+            {
+              "kind": "contains",
+              "value": "2.50 美元/月"
+            }
+          ]
+        },
+        {
+          "id": "free-covers",
+          "given": {
+            "videos": "0",
+            "minutes": "20",
+            "pdf": "30"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "免费档够用"
+            },
+            {
+              "kind": "contains",
+              "value": "30 页 PDF"
+            }
+          ]
+        },
+        {
+          "id": "over-ultra",
+          "given": {
+            "videos": "10",
+            "minutes": "30",
+            "pdf": "0"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "1300 分钟"
+            },
+            {
+              "kind": "contains",
+              "value": "超出 Ultra"
+            },
+            {
+              "kind": "contains",
+              "value": "Linglass"
+            }
+          ]
+        },
+        {
+          "id": "pdf-heavy",
+          "given": {
+            "videos": "0",
+            "minutes": "20",
+            "pdf": "400"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "400 页 PDF"
+            },
+            {
+              "kind": "contains",
+              "value": "以官网为准"
+            }
+          ]
+        },
+        {
+          "id": "missing-input",
+          "given": {
+            "videos": "",
+            "minutes": "20",
+            "pdf": "0"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "请填每周要看几条无字幕视频"
+            }
+          ],
+          "expectedState": "error"
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "三格用量只在这个浏览器里参与计算，不上传、不保存，刷新即清空；各家额度数字是页面自带的静态数据，不请求任何接口。"
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [
+      "formula",
+      "dataset-query"
     ],
-    "output": {
-      "label": "五家的档位结论与每月成本",
-      "description": "卡内下半部先出一行汇总，格式固定为「你每月约 {monthlyMinutes} 分钟字幕时长（{monthlyVideos} 条视频、{pdf} 页 PDF）。已知价格里最省的是 {name}（{price}）。」，其中 monthlyVideos = Math.round(videos*52/12)，name 与 price 取价格已公布且覆盖用量的最低月费（Read Frog Pro / 2."
-    },
-    "acceptance": [
-      {
-        "id": "typical",
-        "given": {
-          "videos": "3",
-          "minutes": "20",
-          "pdf": "0"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "260 分钟"
-          },
-          {
-            "kind": "contains",
-            "value": "13 条"
-          },
-          {
-            "kind": "contains",
-            "value": "Read Frog Pro"
-          },
-          {
-            "kind": "contains",
-            "value": "2.50 美元/月"
-          }
-        ]
-      },
-      {
-        "id": "free-covers",
-        "given": {
-          "videos": "0",
-          "minutes": "20",
-          "pdf": "30"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "免费档够用"
-          },
-          {
-            "kind": "contains",
-            "value": "30 页 PDF"
-          }
-        ]
-      },
-      {
-        "id": "over-ultra",
-        "given": {
-          "videos": "10",
-          "minutes": "30",
-          "pdf": "0"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "1300 分钟"
-          },
-          {
-            "kind": "contains",
-            "value": "超出 Ultra"
-          },
-          {
-            "kind": "contains",
-            "value": "Linglass"
-          }
-        ]
-      },
-      {
-        "id": "pdf-heavy",
-        "given": {
-          "videos": "0",
-          "minutes": "20",
-          "pdf": "400"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "400 页 PDF"
-          },
-          {
-            "kind": "contains",
-            "value": "以官网为准"
-          }
-        ]
-      },
-      {
-        "id": "missing-input",
-        "given": {
-          "videos": "",
-          "minutes": "20",
-          "pdf": "0"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "请填每周要看几条无字幕视频"
-          }
-        ],
-        "expectedState": "error"
-      }
-    ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "三格用量只在这个浏览器里参与计算，不上传、不保存，刷新即清空；各家额度数字是页面自带的静态数据，不请求任何接口。"
-  }
-],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":["formula","dataset-query"],"requiresAuth":false,"requiresBilling":false},
+    "requiresAuth": false,
+    "requiresBilling": false
+  },
   "publicSalesAllowed": false,
   "freeFirstLaunch": null,
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "30aa773c15c0b0124345b581bcc27c5809085af25c8d497ed0a6d93fedb7d23a",
   "assetPlan": [
-  {
-    "path": "/images/stage-night-watch.png",
-    "subject": "",
-    "purpose": "",
-    "alt": "hero subject",
-    "source": "https://images.pexels.com/photos/4180568/pexels-photo-4180568.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/man-in-checkered-long-sleeve-shirt-wearing-facemask-4180568/",
-    "license": "pexels-license",
-    "attribution": "osama naser via Pexels",
-    "kind": "decorative",
-    "role": "hero-subject",
-    "route": "/",
-    "sectionId": null,
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "从深墨绿地带的右边缘出血，上端与标题首行同高、下端切齐地带；直角、不圆角不投影，压 18% 墨绿薄纱让白色导语在旁边仍读得清；说明 13px 贴照片左缘。",
-    "shape": "竖幅 4:5，裁掉环境只留人、屏幕与桌面"
-  },
-  {
-    "path": "/images/commute-phone.jpg",
-    "subject": "",
-    "purpose": "",
-    "alt": "section media",
-    "source": "https://images.pexels.com/photos/38274163/pexels-photo-38274163.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/traveling-by-train-with-scenic-phone-display-38274163/",
-    "license": "pexels-license",
-    "attribution": "GURYAN via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/",
-    "sectionId": "comparison-table",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "做成 21:9 的横向窄带压在对比表标题下方，直角全宽、高约 200px；右侧留白里放一行 13px 说明，不与表格争夺注意力。",
-    "shape": "21:9 横向窄带"
-  },
-  {
-    "path": "/images/verify-notebook.jpg",
-    "subject": "",
-    "purpose": "",
-    "alt": "section media",
-    "source": "https://images.pexels.com/photos/34601/pexels-photo.jpg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/coffee-notebook-writing-computer-34601/",
-    "license": "pexels-license",
-    "attribution": "Negative Space via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/",
-    "sectionId": "how-we-verify",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "竖幅贴核验方法右栏的右缘，与左侧第一步首行基线对齐；直角、不加边框，说明 13px 贴图左缘。",
-    "shape": "竖幅 3:4"
-  },
-  {
-    "path": "/images/faq-phone-earbuds.jpg",
-    "subject": "",
-    "purpose": "",
-    "alt": "section media",
-    "source": "https://images.pexels.com/photos/10104833/pexels-photo-10104833.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/photo-of-black-wireless-earphones-on-top-of-a-white-cell-phone-10104833/",
-    "license": "pexels-license",
-    "attribution": "I'm Zion via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/",
-    "sectionId": "faq",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "方形贴问答右栏右缘，与第一条问题首行对齐；直角、不加边框；说明 13px 贴图左缘，不压到问答。",
-    "shape": "方形 1:1"
-  },
-  {
-    "path": "/images/entities/language-reactor.svg",
-    "subject": "Language Reactor",
-    "purpose": "",
-    "alt": "Language Reactor",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "language-reactor",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/trancy.svg",
-    "subject": "Trancy",
-    "purpose": "",
-    "alt": "Trancy",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "trancy",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/read-frog.svg",
-    "subject": "Read Frog",
-    "purpose": "",
-    "alt": "Read Frog",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "read-frog",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/linglass.svg",
-    "subject": "Linglass",
-    "purpose": "",
-    "alt": "Linglass",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "linglass",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/immersive-translate.svg",
-    "subject": "",
-    "purpose": "",
-    "alt": "entity icon",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "immersive-translate",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  }
-],
+    {
+      "path": "/images/stage-night-watch.png",
+      "subject": "",
+      "purpose": "",
+      "alt": "hero subject",
+      "source": "https://images.pexels.com/photos/4180568/pexels-photo-4180568.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/man-in-checkered-long-sleeve-shirt-wearing-facemask-4180568/",
+      "license": "pexels-license",
+      "attribution": "osama naser via Pexels",
+      "kind": "decorative",
+      "role": "hero-subject",
+      "route": "/",
+      "sectionId": null,
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "从深墨绿地带的右边缘出血，上端与标题首行同高、下端切齐地带；直角、不圆角不投影，压 18% 墨绿薄纱让白色导语在旁边仍读得清；说明 13px 贴照片左缘。",
+      "shape": "竖幅 4:5，裁掉环境只留人、屏幕与桌面"
+    },
+    {
+      "path": "/images/commute-phone.jpg",
+      "subject": "",
+      "purpose": "",
+      "alt": "section media",
+      "source": "https://images.pexels.com/photos/38274163/pexels-photo-38274163.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/traveling-by-train-with-scenic-phone-display-38274163/",
+      "license": "pexels-license",
+      "attribution": "GURYAN via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "comparison-table",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "做成 21:9 的横向窄带压在对比表标题下方，直角全宽、高约 200px；右侧留白里放一行 13px 说明，不与表格争夺注意力。",
+      "shape": "21:9 横向窄带"
+    },
+    {
+      "path": "/images/verify-notebook.jpg",
+      "subject": "",
+      "purpose": "",
+      "alt": "section media",
+      "source": "https://images.pexels.com/photos/34601/pexels-photo.jpg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/coffee-notebook-writing-computer-34601/",
+      "license": "pexels-license",
+      "attribution": "Negative Space via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "how-we-verify",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "竖幅贴核验方法右栏的右缘，与左侧第一步首行基线对齐；直角、不加边框，说明 13px 贴图左缘。",
+      "shape": "竖幅 3:4"
+    },
+    {
+      "path": "/images/faq-phone-earbuds.jpg",
+      "subject": "",
+      "purpose": "",
+      "alt": "section media",
+      "source": "https://images.pexels.com/photos/10104833/pexels-photo-10104833.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/photo-of-black-wireless-earphones-on-top-of-a-white-cell-phone-10104833/",
+      "license": "pexels-license",
+      "attribution": "I'm Zion via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "faq",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "方形贴问答右栏右缘，与第一条问题首行对齐；直角、不加边框；说明 13px 贴图左缘，不压到问答。",
+      "shape": "方形 1:1"
+    },
+    {
+      "path": "/images/entities/language-reactor.svg",
+      "subject": "Language Reactor",
+      "purpose": "",
+      "alt": "Language Reactor",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "language-reactor",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/trancy.svg",
+      "subject": "Trancy",
+      "purpose": "",
+      "alt": "Trancy",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "trancy",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/read-frog.svg",
+      "subject": "Read Frog",
+      "purpose": "",
+      "alt": "Read Frog",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "read-frog",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/linglass.svg",
+      "subject": "Linglass",
+      "purpose": "",
+      "alt": "Linglass",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "linglass",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/immersive-translate.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "immersive-translate",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
   "recipeCss": ":root{--background:#E9EFEC;--surface:#FFFFFF;--text:#101E1C;--accent:#0A5F55;--secondary:#46605B;--on-accent:#FFFFFF;--on-accent-soft:#CDE3DD;--field-edge:#7E958F;--tone-step:#F3F7F5;--track:#D6E4E0;--radius-lg:20px;--radius-md:12px;--space-2:12px;--space-3:18px;--space-4:28px;--space-5:44px;--space-6:68px;--space-7:96px;--container:1200px;--font-body:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;--font-head:'Noto Serif SC','Noto Sans SC','Songti SC',serif}\n*,*::before,*::after{box-sizing:border-box}\nhtml{-webkit-text-size-adjust:100%;scroll-behavior:smooth}\nbody{margin:0;background:var(--background);color:var(--text);font-family:var(--font-body);font-size:17px;line-height:1.85;font-variant-numeric:tabular-nums}\n.wrap{max-width:var(--container);margin-inline:auto;padding-inline:clamp(16px,4vw,32px)}\nh1,h2,h3{font-family:var(--font-head);font-weight:700;line-height:1.28;letter-spacing:0;text-wrap:balance;margin:0}\nh1{font-size:clamp(32px,4.1vw,54px)}\nh2{font-size:clamp(24px,2.4vw,32px)}\nh3{font-size:19px}\np{text-wrap:pretty;margin:0 0 var(--space-3);max-width:68ch}\na{color:var(--accent);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1.5px}\na:hover{color:#063C36}\n:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}\n.site-header{padding:16px 0}\n.site-header .wrap{display:flex;align-items:center;gap:28px;flex-wrap:wrap}\n.brand{display:flex;align-items:center;gap:10px;font-family:var(--font-head);font-weight:700;font-size:18px;color:var(--text);text-decoration:none}\n.brand svg{width:28px;height:28px;display:block}\n.nav{margin-left:auto;display:flex;gap:26px;flex-wrap:wrap}\n.nav a{font-size:15px;color:var(--secondary);text-decoration:none;padding:11px 2px;min-height:44px;display:inline-flex;align-items:center}\n.nav a:hover{color:var(--text);text-decoration:underline;text-underline-offset:4px}\n.nav a[aria-current='page']{color:var(--text);font-weight:700}\n.stage{background:var(--accent);color:var(--on-accent);padding:56px 0 0}\n.stage .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:var(--space-5);align-items:start}\n.stage h1{color:var(--on-accent)}\n.cue-sub{display:block;font-family:var(--font-body);font-weight:500;font-size:clamp(17px,1.7vw,22px);color:var(--on-accent-soft);margin-top:10px}\n.lede{font-size:18px;line-height:1.8;color:var(--on-accent-soft);max-width:34em;margin:18px 0 0}\n.stage .media img{width:100%;height:100%;min-height:420px;object-fit:cover;display:block}\n.tool-card{background:var(--surface);color:var(--text);border-radius:var(--radius-lg);padding:24px;margin-top:28px}\n.tool-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-3)}\n.field{display:flex;flex-direction:column;gap:6px;min-width:0}\n.field label{font-size:14px;font-weight:500;color:var(--secondary)}\n.field input,.field select,.field textarea{width:100%;font:inherit;font-size:17px;color:var(--text);background:var(--surface);border:1.5px solid var(--field-edge);border-radius:var(--radius-md);padding:0 14px;height:48px}\n.field textarea{height:auto;min-height:132px;padding:12px 14px;line-height:1.7;resize:vertical}\n.field input:hover,.field select:hover,.field textarea:hover{border:2px solid var(--secondary);padding:0 13.5px}\n.field input:focus-visible,.field select:focus-visible,.field textarea:focus-visible{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent);border-width:1.5px}\n.field input:disabled,.field select:disabled,.field textarea:disabled{background:var(--tone-step);color:var(--secondary);border-color:#B4C4BF;cursor:not-allowed}\nselect{appearance:none;padding-right:40px;background-color:var(--surface);background-image:linear-gradient(45deg,transparent 50%,#46605B 50%),linear-gradient(135deg,#46605B 50%,transparent 50%);background-position:calc(100% - 21px) center,calc(100% - 14px) center;background-size:6px 6px,6px 6px;background-repeat:no-repeat}\nselect:hover{background-image:linear-gradient(45deg,transparent 50%,#101E1C 50%),linear-gradient(135deg,#101E1C 50%,transparent 50%)}\ninput[type=range]{width:100%;height:44px;appearance:none;background:transparent;accent-color:var(--accent)}\ninput[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:4px;background:var(--track);border:1px solid var(--field-edge)}\ninput[type=range]::-webkit-slider-thumb{appearance:none;width:24px;height:24px;margin-top:-9px;border-radius:50%;background:var(--accent);border:2px solid var(--surface)}\ninput[type=range]:hover::-webkit-slider-thumb{width:26px;height:26px;margin-top:-10px;background:#084E46}\ninput[type=range]:focus-visible{outline:2px solid var(--accent);outline-offset:3px}\n.dropzone{display:flex;align-items:center;gap:14px;padding:18px;background:var(--tone-step);border:2px dashed var(--field-edge);border-radius:var(--radius-md);min-height:72px}\n.dropzone:hover{border-color:var(--secondary);background:#EDF3F0}\n.dropzone.is-drag{border-style:solid;border-color:var(--accent);background:#E1EDE9}\n.tool-actions{display:flex;justify-content:flex-end;gap:12px;margin-top:var(--space-3)}\n.btn{min-height:48px;padding:0 26px;border-radius:var(--radius-md);font:inherit;font-size:16px;font-weight:700;border:0;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}\n.btn-primary{background:var(--accent);color:#FFFFFF}\n.btn-primary:hover{background:#084E46}\n.btn-primary:active{background:#063C36}\n.btn-primary[aria-disabled='true']{background:#5E7F79;color:#EFF5F3;cursor:not-allowed}\n.btn-primary[aria-disabled='true']:hover{background:#5E7F79}\n.btn-secondary{background:transparent;color:var(--accent);border:2px solid var(--accent)}\n.btn-secondary:hover{background:#DCEAE5}\n.btn-secondary:active{background:#C9DED8}\n.btn-secondary:disabled{color:#7E958F;border-color:#B4C4BF;cursor:not-allowed}\n.btn:focus-visible{outline:2px solid var(--text);outline-offset:3px}\n.stage .btn:focus-visible{outline-color:#FFFFFF}\n.tool-result{margin-top:var(--space-4)}\n.summary{font-size:16px;line-height:1.7;margin:0 0 var(--space-3);padding-bottom:var(--space-3);border-bottom:1px solid var(--track)}\n.cue{background:var(--tone-step);border-radius:var(--radius-md);padding:12px 16px;margin-bottom:10px}\n.cue-head{display:flex;justify-content:space-between;gap:var(--space-3);flex-wrap:wrap;align-items:baseline}\n.cue-name{font-weight:700;font-size:16px}\n.cue-cost{font-size:15px;color:var(--secondary)}\n.cue-track{height:8px;border-radius:4px;background:var(--track);margin-top:10px;overflow:hidden}\n.cue-fill{height:100%;background:var(--accent);border-radius:4px;transition:width .42s cubic-bezier(.22,.61,.36,1)}\n.cue.is-over .cue-fill{background:repeating-linear-gradient(135deg,var(--accent) 0 6px,#7FA9A1 6px 12px)}\n.alert{border-radius:var(--radius-md);padding:12px 16px;font-size:15px;background:#FBE9E7;color:#7A2118}\n.cmp{width:100%;border-collapse:collapse;font-size:15px;margin-top:var(--space-3)}\n.cmp caption{text-align:left;font-size:14px;color:var(--secondary);padding-bottom:10px}\n.cmp th{text-align:left;font-size:14px;font-weight:700;color:var(--text);padding:0 16px 12px 0;vertical-align:bottom}\n.cmp td{padding:18px 16px 18px 0;vertical-align:top;line-height:1.7}\n.cmp tr+tr td{border-top:1px solid var(--track)}\n.cmp .src{display:block;font-size:13px;color:var(--secondary);margin-top:6px}\nfigure.media{margin:0}\nfigure.media img{width:100%;display:block;object-fit:cover}\nfigure.media figcaption{font-size:13px;line-height:1.6;color:var(--secondary);margin-top:10px;max-width:34em}\n.steps{list-style:none;padding:0;margin:0}\n.steps li{margin-bottom:24px}\n.steps .n{font-weight:700;margin-right:8px}\n.site-footer{background:var(--tone-step);padding:var(--space-6) 0 var(--space-5);margin-top:var(--space-7)}\n.site-footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:var(--space-4)}\n.site-footer a{font-size:15px;color:var(--secondary);text-decoration:none;display:inline-block;padding:6px 0;min-height:32px}\n.site-footer a:hover{color:var(--text);text-decoration:underline}\n.smallprint{font-size:13px;line-height:1.7;color:var(--secondary);max-width:60em;margin-top:var(--space-5)}\n@media (max-width:900px){\n.stage .wrap{grid-template-columns:minmax(0,1fr)}\n.stage .media{display:none}\n.tool-fields{grid-template-columns:minmax(0,1fr)}\n.tool-actions{justify-content:stretch}\n.btn-primary{width:100%}\nbody{font-size:16px}\n}\n@media (prefers-reduced-motion:reduce){\n*{animation-duration:.001ms!important;transition-duration:.001ms!important}\n.cue-fill{transition:none}\n}",
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "quota-calculator"
+    "executableCapabilityIds": [
+      "quota-calculator"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&display=swap"
   ],
-  "authE2E": false,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&display=swap"],
   "ogImage": "/images/stage-night-watch.png",
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "本站内容",
-    "links": [
-      {
-        "label": "五款扩展对比",
-        "href": "/"
-      },
-      {
-        "label": "额度换算器",
-        "href": "/"
-      },
-      {
-        "label": "数字怎么核验",
-        "href": "/"
-      },
-      {
-        "label": "常见问题",
-        "href": "/"
-      }
-    ]
-  },
-  {
-    "title": "关于本站",
-    "links": [
-      {
-        "label": "联系与更正",
-        "href": "/contact/"
-      },
-      {
-        "label": "隐私政策",
-        "href": "/privacy/"
-      },
-      {
-        "label": "服务条款",
-        "href": "/terms/"
-      }
-    ]
-  }
-],
+    {
+      "title": "本站内容",
+      "links": [
+        {
+          "label": "五款扩展对比",
+          "href": "/#comparison-table"
+        },
+        {
+          "label": "额度换算器",
+          "href": "/#calculator"
+        },
+        {
+          "label": "数字怎么核验",
+          "href": "/#how-we-verify"
+        },
+        {
+          "label": "常见问题",
+          "href": "/#faq"
+        }
+      ]
+    },
+    {
+      "title": "关于本站",
+      "links": [
+        {
+          "label": "联系与更正",
+          "href": "/contact/"
+        },
+        {
+          "label": "隐私政策",
+          "href": "/privacy/"
+        },
+        {
+          "label": "服务条款",
+          "href": "/terms/"
+        }
+      ]
+    }
+  ],
   "footerNote": "本站由站主个人独立运营，不收费，与 Trancy、Language Reactor、Read Frog、Linglass、沉浸式翻译及各流媒体平台均无隶属、赞助或合作关系；全部价格与额度按页面标注的核验日期（2026-11-28）取自各家官方页面，换算结果只是额度上限的横向对比，不构成购买建议，付款前请以官网当日数字为准。"
 }

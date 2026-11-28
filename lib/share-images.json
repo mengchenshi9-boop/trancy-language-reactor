@@ -1,1 +1,8 @@
-{}
+{
+  "/images/stage-night-watch.png": {
+    "src": "/images/derived/share/stage-night-watch.f03276e0.1200x630.jpg",
+    "width": 1200,
+    "height": 630,
+    "sha": "f03276e082d67b32465412cee9fd12fd99129e79dff04b5bf36f35805eb33ff8"
+  }
+}
