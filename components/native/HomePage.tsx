@@ -209,7 +209,7 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
                       <div className="frame ratio-34">
                         <img src="/images/verify-notebook.jpg" alt="笔记本、笔和摊开的资料" loading="lazy" />
                       </div>
-                      <figcaption>每一格数字都是当页手工核对后记下的。照片：Negative Space via Pexels</figcaption>
+                      <figcaption>每一格数字都是当页手工核对后记下的（照片：Negative Space via Pexels）。</figcaption>
                     </figure>
                   </div>
                 </section>
@@ -236,7 +236,7 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
                         <div className="frame ratio-square">
                           <img src="/images/faq-phone-earbuds.jpg" alt="桌面上的手机和耳机" loading="lazy" />
                         </div>
-                        <figcaption>耳机和手机，是这类扩展最常见的随身组合。照片：Negative Space via Pexels</figcaption>
+                        <figcaption>耳机和手机，是这类扩展最常见的随身组合（照片：Negative Space via Pexels）。</figcaption>
                       </figure>
                       <div className="faq-list">
                         {(content.faq ?? []).slice(4).map((item) => (
