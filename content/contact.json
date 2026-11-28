@@ -1,0 +1,43 @@
+{
+  "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor：联系与更正",
+  "description": "发现对比数据过期或缺少某款双语字幕插件？通过页面下方的表单来信，附上来源链接即可，我们会核对后更正。",
+  "h1": "联系与数据更正",
+  "heroText": "",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "write-about",
+      "title": "可以写给我们的内容",
+      "body": "本站页面下方的表单是唯一来信渠道，来信请说明主题并留下可以回复的邮箱。三类主题各有要附上的内容：",
+      "items": [
+        {
+          "title": "数据更正",
+          "body": "某条对比信息（如某插件的会员价格或平台支持范围）与官方页面不符：附上您看到的官方页面链接和看到的日期，例如 [Trancy 定价页](https://www.trancy.org/pricing) 或 [Language Reactor 官网](https://www.languagereactor.com)，我们核对后更正。"
+        },
+        {
+          "title": "补充遗漏",
+          "body": "本站还没覆盖的双语字幕插件：给出它的官网地址与名称即可，例如像 [陪读蛙](https://readfrog.ai) 这样的新工具，我们会按同一标准核对其平台支持、生词本等功能再决定是否收录。"
+        }
+      ]
+    },
+    {
+      "id": "what-we-cannot",
+      "title": "我们帮不了的事",
+      "body": "本站只做选型信息，不销售、不代理任何插件，因此无法处理：插件本身的安装或故障问题（请找对应插件的官方客服）、任何插件的账号、订阅与付款纠纷（请找您购买时的官方渠道）、以及破解版或非官方资源的请求（本站一律不做）。"
+    },
+    {
+      "id": "reply-time",
+      "title": "回复时间",
+      "body": "站长一人运营，通常在几个工作日内回复数据更正类来信；建议类来信不一定逐条回复，但都会被读到并纳入下次核对。"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "联系与数据更正",
+    "publisher": {
+      "@type": "Organization",
+      "name": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor"
+    }
+  }
+}

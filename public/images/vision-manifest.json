@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-28T05:49:58.604Z",
+  "assets": {
+    "/images/commute-phone.jpg": {
+      "path": "/images/commute-phone.jpg",
+      "width": 979,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [],
+      "contentDescription": "行进的车厢内，一双手横握手机观看视频，车窗外树木因移动而模糊，光线偏暗。",
+      "subjectTags": [
+        "commute",
+        "train",
+        "phone",
+        "video",
+        "hands",
+        "motion-blur"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 78,
+      "suitableRoles": [
+        "section-media",
+        "atmospheric-background",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-11-28T05:49:58.604Z",
+      "sourceEtag": "cf76d7d48d67c2c4a183569bd12d8661"
+    },
+    "/images/faq-phone-earbuds.jpg": {
+      "path": "/images/faq-phone-earbuds.jpg",
+      "width": 1040,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [],
+      "contentDescription": "浅色木桌上，一部屏幕朝下的白色手机上放着黑色入耳耳机充电盒和一只耳机，背景有绿植叶片。",
+      "subjectTags": [
+        "earbuds",
+        "phone",
+        "desk",
+        "wood",
+        "plant",
+        "product"
+      ],
+      "composition": "isolated-subject",
+      "textDensity": "none",
+      "qualityScore": 88,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media",
+        "hero-subject"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-11-28T05:49:58.604Z",
+      "sourceEtag": "063ad44a08e673f863947d91b88ff9c5"
+    },
+    "/images/stage-night-watch.png": {
+      "path": "/images/stage-night-watch.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "夜里，一名戴口罩和格子衬衫的男子坐在昏暗房间里看着笔记本电脑，屏幕是主要光源。",
+      "subjectTags": [
+        "night",
+        "laptop",
+        "man",
+        "mask",
+        "dark",
+        "indoor"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 85,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-11-28T05:49:58.604Z",
+      "sourceEtag": "15eae0117411a45f737f3d29a2da928a"
+    },
+    "/images/verify-notebook.jpg": {
+      "path": "/images/verify-notebook.jpg",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "桌面近景，一本摊开的横线笔记本上搁着一支金属笔，旁边是失焦的笔记本电脑和一个黑色马克杯，光线偏暖。",
+      "subjectTags": [
+        "notebook",
+        "pen",
+        "laptop",
+        "desk",
+        "coffee",
+        "warm-light"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 82,
+      "suitableRoles": [
+        "section-media",
+        "atmospheric-background",
+        "hero-subject"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-11-28T05:49:58.604Z",
+      "sourceEtag": "13db806a221a2fe658898d9d509e96ae"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-11-28T05:49:58.604Z"
+  }
+}

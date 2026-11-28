@@ -1,0 +1,16 @@
+{
+  "name": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor",
+  "short_name": "双语字幕 流媒体学习扩展选型 Trancy La",
+  "description": "带核验日期的独立对比表与额度换算器：把 Trancy、Language Reactor、Read Frog、沉浸式翻译、Linglass 等双语字幕扩展的价格、额度与平台支持算成你自己的成本，得出装哪款、买哪档。",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#e9efec",
+  "theme_color": "#e9efec",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}
