@@ -6,7 +6,8 @@ import { readFileSync } from "node:fs";
 // the quota-calculator's three inputs through ready/not-ready/error/success/
 // reset and keyboard submit, the header nav, the contact form round trip,
 // and the core flow again on a 390 phone without WebGPU. The site has no
-// downloads and no share links, so those keys are omitted. One line at the
+// share links, and one download — the result's PDF export, asserted below —
+// so those keys are the only ones omitted. One line at the
 // end, exit 0 only when everything passed.
 
 const url = process.env.SHIPSITE_URL;

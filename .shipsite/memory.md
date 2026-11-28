@@ -20,6 +20,7 @@ _(none yet)_
 _(none yet)_
 
 ## Lessons
+- 2026-11-28 · 改动工具状态的 DOM 契约时，站自检脚本 checks/verify-live.mjs 里对旧契约的断言不会自己跟上：未就绪态从 aria-disabled=\"true\" 改为 .is-notready 类后，脚本仍断言旧属性，verify_live 在一个完全正常的站点上失败。改契约必须同步改自家脚本，并把断言改得更严（本站改为：类名 + 标签点名缺什么 + 同形状（±2px）仅降对比）。 — why: 第 12 轮 verify_live 失败的唯一原因就是脚本里过期的 aria-disabled 断言；产品本身没有回退。教训与「门禁拒绝 aria-disabled」互补：门禁不许用 aria-disabled，自家脚本也不该断言它。 (from run_1c12b9fd-975)
 - 2026-11-28 · 本站中文正文列宽定为 730px（实测约 37-40 字/行），符合设计稿的 CJK 32-40 字规范；QA design-floor 的 45-75 字符是拉丁口径，中文页达不到也不必加宽，用这个计算（730px ÷ 18px ≈ 40 字）在 self_review 里回答即可。 — why: typesetting 默认的 72-75 字符针对拉丁文；中文 45+ 字/行需要 810px+，超出 720-800px 阅读列规范，反而伤可读性。 (from run_1c12b9fd-975)
 - 2026-11-28 · QA 工具状态检查的 hover 建议可能漏报（截图对比说「无变化」）：回答前用真实浏览器实测 —— page.hover() 后读 getComputedStyle 的 backgroundColor/outline，本站主按钮 rest rgb(10,95,85)/无描边 → hover rgb(6,74,66)+2px 描边，实测有答案，建议以测量证据回答即可。 — why: 两次 run_qa_checks 都报 hover 与静止态像素一致，而 Chromium 实测 computed style 有明显变化；截图法对细微加深+描边不敏感。 (from run_1c12b9fd-975)
 - 2026-11-28 · 工具主按钮的「未就绪」态不能带 aria-disabled="true"：本站构建检查的工具验收样例用 Playwright 1.62 的普通 click()，遇到 aria-disabled 会拒绝点击并报 "could not be pressed"。未就绪态改用降对比填充色（.btn-primary.is-notready，#537570/#FFFFFF≈5.1:1）+ 标签换成「填好三个数字再算」，点击仍触发校验，错误写入 <p — why: 第 8 轮 quick_check full 报 5 条 tool-sample 失败：4× "no result shown"（#res 缺 data-tool-output）+ 1× "could not be pressed"（aria-disabled 使 Playwright 拒点）；加属性、去属性、补 CSS 后 15 秒全过。质量尺的 one-path 规则要求 aria-disabled，但门禁的样例点击器不允许它——未就绪的视觉降级照旧，可点性照旧。 (from run_1c12b9fd-975)
