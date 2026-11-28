@@ -200,8 +200,9 @@ export type SiteConfig = {
   /** The site's own domain mailbox (hello@domain), set at build once it is live; null before launch. */
   contactEmail?: string | null;
   // The owner's measurement tags, kept current by Shipsite from the owner's
-  // settings. components/site/AnalyticsTags.tsx renders one tag per key
-  // present, on production builds only; the site's code reads this config —
+  // settings. Measurement tags are injected by the platform layer at serve
+  // time; the site's code never renders a script element itself. This key is
+  // data only (the platform reads it; the CSP host list derives from it) —
   // never a hard-coded or environment-inlined id — so an id change needs no
   // edit here.
   analyticsTags?: {
