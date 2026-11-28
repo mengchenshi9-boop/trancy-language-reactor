@@ -59,7 +59,7 @@ function ComparisonTable({ section }: { section: PageSection }) {
                 return (
                   <td key={cellIndex}>
                     <span className="prod">
-                      {icon ? <img src={icon} alt="" width={26} height={26} /> : null}
+                      {icon ? <img src={icon} alt={`${cell} 标志`} width={26} height={26} /> : null}
                       <span>{cell}</span>
                     </span>
                     <SourceLine observedAt={row.observedAt} sourceUrl={row.sourceUrl} />

@@ -59,7 +59,9 @@ export type SiteStrings = {
   skip: string;
   navLabel: string;
   footerNavLabel: string;
+  brandName: string;
   brandShort: string;
+  brandAlt: string;
   tool: ToolStrings;
   contact: ContactStrings;
 };
@@ -68,7 +70,9 @@ const zh: SiteStrings = {
   skip: "跳到主要内容",
   navLabel: "站内导航",
   footerNavLabel: "页脚导航",
+  brandName: "双语字幕 流媒体学习扩展选型 Trancy Language Reactor",
   brandShort: "双语字幕选型",
+  brandAlt: "站标",
   tool: {
     videosLabel: "每周要看几条无字幕视频",
     minutesLabel: "每条视频大约多少分钟",

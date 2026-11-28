@@ -56,6 +56,7 @@ export default function QuotaCalculator({ strings: t }: { strings: ToolStrings }
   const [pdf, setPdf] = useState(DEFAULTS.pdf);
   const [state, setState] = useState<"idle" | "success" | "error">("idle");
   const [error, setError] = useState<string | null>(null);
+  const [errField, setErrField] = useState<FieldId | null>(null);
   const [verdict, setVerdict] = useState<Verdict | null>(null);
   const [armedRun, setArmedRun] = useState(0);
   const runCounter = useRef(0);
@@ -181,12 +182,14 @@ export default function QuotaCalculator({ strings: t }: { strings: ToolStrings }
       setState("error");
       setVerdict(null);
       setError(problem.message);
+      setErrField(problem.field);
       const target = problem.field === "videos" ? videosRef : problem.field === "minutes" ? minutesRef : pdfRef;
       target.current?.focus();
       return;
     }
     if (!v.ok || !m.ok || !p.ok) return; // unreachable — every problem returned above
     setError(null);
+    setErrField(null);
     setState("success");
     setVerdict(compute(v.value, m.value, p.value));
   }
@@ -209,6 +212,7 @@ export default function QuotaCalculator({ strings: t }: { strings: ToolStrings }
     setPdf(DEFAULTS.pdf);
     setState("idle");
     setError(null);
+    setErrField(null);
     setVerdict(null);
     setArmedRun(0);
   }
@@ -227,9 +231,14 @@ export default function QuotaCalculator({ strings: t }: { strings: ToolStrings }
               min={0}
               step={1}
               inputMode="numeric"
-              placeholder={t.videosPlaceholder}
               value={videos}
-              onChange={(event) => setVideos(event.target.value)}
+              aria-invalid={errField === "videos" || undefined}
+              aria-describedby={error ? "qc-error" : undefined}
+              className={errField === "videos" ? "is-invalid" : undefined}
+              onChange={(event) => {
+                setVideos(event.target.value);
+                setErrField((cur) => (cur === "videos" ? null : cur));
+              }}
             />
           </div>
           <div className="field">
@@ -242,9 +251,14 @@ export default function QuotaCalculator({ strings: t }: { strings: ToolStrings }
               min={0}
               step={1}
               inputMode="numeric"
-              placeholder={t.minutesPlaceholder}
               value={minutes}
-              onChange={(event) => setMinutes(event.target.value)}
+              aria-invalid={errField === "minutes" || undefined}
+              aria-describedby={error ? "qc-error" : undefined}
+              className={errField === "minutes" ? "is-invalid" : undefined}
+              onChange={(event) => {
+                setMinutes(event.target.value);
+                setErrField((cur) => (cur === "minutes" ? null : cur));
+              }}
             />
           </div>
           <div className="field">
@@ -257,9 +271,14 @@ export default function QuotaCalculator({ strings: t }: { strings: ToolStrings }
               min={0}
               step={1}
               inputMode="numeric"
-              placeholder={t.pdfPlaceholder}
               value={pdf}
-              onChange={(event) => setPdf(event.target.value)}
+              aria-invalid={errField === "pdf" || undefined}
+              aria-describedby={error ? "qc-error" : undefined}
+              className={errField === "pdf" ? "is-invalid" : undefined}
+              onChange={(event) => {
+                setPdf(event.target.value);
+                setErrField((cur) => (cur === "pdf" ? null : cur));
+              }}
             />
           </div>
         </div>
@@ -275,7 +294,7 @@ export default function QuotaCalculator({ strings: t }: { strings: ToolStrings }
         </div>
       </form>
       <div id="res" className="tool-result" data-tool-output="" aria-live="polite">
-        {error ? <p className="alert" role="alert">{error}</p> : null}
+        {error ? <p id="qc-error" className="alert" role="alert">{error}</p> : null}
         {verdict ? (
           <>
             <p className="summary">{verdict.summary}</p>

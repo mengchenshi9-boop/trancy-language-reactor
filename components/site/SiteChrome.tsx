@@ -20,12 +20,12 @@ export function BrandMark() {
   );
 }
 
-function BrandLogo({ src }: { src: string }) {
+function BrandLogo({ src, alt }: { src: string; alt: string }) {
   return (
     <img
       className="brand-logo"
       src={src}
-      alt=""
+      alt={alt}
       width={28}
       height={28}
       decoding="async"
@@ -33,8 +33,8 @@ function BrandLogo({ src }: { src: string }) {
   );
 }
 
-function Brand({ config }: { config: SiteConfig }) {
-  return config.brandLogo ? <BrandLogo src={config.brandLogo} /> : <BrandMark />;
+function Brand({ config, alt }: { config: SiteConfig; alt: string }) {
+  return config.brandLogo ? <BrandLogo src={config.brandLogo} alt={alt} /> : <BrandMark />;
 }
 
 function normalize(path: string): string {
@@ -55,8 +55,8 @@ export function SiteHeader({ config, currentPath }: HeaderProps) {
       <header className="site-header">
         <div className="wrap">
           <a className="brand" href="/">
-            <Brand config={config} />
-            <span>{t.brandShort}</span>
+            <Brand config={config} alt="" />
+            <span>{t.brandName}</span>
           </a>
           <nav className="nav" aria-label={t.navLabel}>
             {config.nav.map((item) => (
@@ -81,7 +81,7 @@ export function SiteFooter({ config }: FooterProps) {
       <div className="wrap">
         <div className="footer-top">
           <div className="footer-brand">
-            <Brand config={config} />
+            <Brand config={config} alt={t.brandAlt} />
             <span>{t.brandShort}</span>
           </div>
           <nav className="footer-groups" aria-label={t.footerNavLabel}>
