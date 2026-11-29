@@ -194,6 +194,16 @@ body{font-size:16px}
 .faq-item p{margin:0}
 .faq-side .faq-list{margin-top:var(--space-4)}
 
+/* ---- 推荐页（/tuijian/）：舞台文字不淡入 ---- */
+/* 舞台上的字一出现就是最终对比度：淡入的中间帧把 17px 软白压到 4:1 以下，
+   首屏文字不该有一瞬间看不清。入口的位移仍由图片的 settle-in 承担。 */
+.rec-page .stage h1,.rec-page .stage .lede{animation:none}
+
+/* ---- 推荐页（/tuijian/）：舞台下的行动链接 ---- */
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding-top:var(--space-5)}
+.cta-row .btn{width:auto}
+.stage .lede-more{margin-top:14px;max-width:34em;font-size:15px}
+
 /* ---- document pages (privacy, terms) ---- */
 .doc{padding:var(--space-6) 0 0}
 .doc h1{margin-bottom:var(--space-2)}

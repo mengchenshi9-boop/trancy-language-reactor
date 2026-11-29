@@ -127,12 +127,27 @@
       "verdict": "not_applicable",
       "publicExposure": true,
       "lastModified": "2026-11-28"
+    },
+    {
+      "path": "/tuijian/",
+      "contentKey": "tuijian",
+      "role": "tool_adjacent",
+      "title": "双语字幕插件推荐：按你的用法选出该装哪款",
+      "description": "按你的用法推荐双语字幕插件：看剧、读 PDF、翻译强度与预算四项输入给出该装哪款、买哪档，候选含 Trancy、Language Reactor、陪读蛙与 Linglass，价格与免费额度标核验日期与来源。",
+      "index": true,
+      "navLabel": "插件推荐",
+      "lastModified": "2026-11-29",
+      "canonical": "/tuijian/"
     }
   ],
   "nav": [
     {
       "label": "首页",
       "href": "/"
+    },
+    {
+      "label": "插件推荐",
+      "href": "/tuijian/"
     },
     {
       "label": "隐私政策",
@@ -914,6 +929,10 @@
     {
       "title": "本站内容",
       "links": [
+        {
+          "label": "插件推荐",
+          "href": "/tuijian/"
+        },
         {
           "label": "五款扩展对比",
           "href": "/#comparison-table"

@@ -14,7 +14,7 @@ _(none yet)_
 - 2026-11-28 · Authored JSX must never contain a <script> element (admission contract js_admission_violation: inline_embed). The only exception is the existing pinned-shell JSON-LD <script type="application/ld+json"> in components/Page — why: Candidate ver_0c0aa6ab-fac was repeatedly rejected by the admission check because a patch added an AnalyticsHead component writing gtag/Clarity/beacon/Plausible <script> elements into PageRenderer.tsx's head. The component, its regexes and forJsString were del (from run_21e5616b-8c8)
 
 ## Product decisions
-_(none yet)_
+- 2026-11-29 · 站点的 D1 契约表是 shipsite_contact_messages（id "msg_"+16hex / path / payload JSON / created_at）与 shipsite_events（id "evt_"+16hex / name / path / payload / created_at）；worker.mjs 在每次 INSERT 前自己 CREATE TABLE IF NOT EXISTS（与 migr — why: 第 1 顺序修复的两处缺陷都源于 worker 写错表名：留言与事件在质检的真实浏览器里一条都查不到。旧表名若再被写回去，联系表单与统计会静默失效。 (from run_bc68012d-b26)
 
 ## Open issues
 _(none yet)_
