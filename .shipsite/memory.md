@@ -14,12 +14,15 @@ _(none yet)_
 - 2026-11-28 · Authored JSX must never contain a <script> element (admission contract js_admission_violation: inline_embed). The only exception is the existing pinned-shell JSON-LD <script type="application/ld+json"> in components/Page — why: Candidate ver_0c0aa6ab-fac was repeatedly rejected by the admission check because a patch added an AnalyticsHead component writing gtag/Clarity/beacon/Plausible <script> elements into PageRenderer.tsx's head. The component, its regexes and forJsString were del (from run_21e5616b-8c8)
 
 ## Product decisions
+- 2026-11-29 · Trancy 的档位写「两档付费会员（Premium、Premium + Advanced AI）+ 免费档，付费档 3 天试用」；不要写「三档会员」（官网 pricing 页只把两个付费档算作会员）。 — why: 2026-11-28 实读 trancy.org/pricing：Free / Trancy Premium / Premium + Advanced AI，试用只在付费档；/tuijian/ 原写「在售三档会员」与首页「两档付费（3 天试用）」矛盾，QA 事实检查按此判失。 (from run_8c816839-c44)
 - 2026-11-29 · 站点的 D1 契约表是 shipsite_contact_messages（id "msg_"+16hex / path / payload JSON / created_at）与 shipsite_events（id "evt_"+16hex / name / path / payload / created_at）；worker.mjs 在每次 INSERT 前自己 CREATE TABLE IF NOT EXISTS（与 migr — why: 第 1 顺序修复的两处缺陷都源于 worker 写错表名：留言与事件在质检的真实浏览器里一条都查不到。旧表名若再被写回去，联系表单与统计会静默失效。 (from run_bc68012d-b26)
 
 ## Open issues
 - 2026-11-29 · 首页换算器仍未逐家套上限：components/native/QuotaCalculator.tsx 里 Linglass 与沉浸式翻译的档位写死（covers: true、Linglass 固定填满），Read Frog 的 PDF 额度不参与判档；此前版本记录称已修，源码实测未修。 — why: 本轮读源码确认，因此 content/updates.json 不再声称「换算器按各家上限判档」已上线——更新日志只写能核到源码或页面的事实。 (from run_2d9913be-b91)
 
 ## Lessons
+- 2026-11-29 · QA 的 seo orphan-pages 在按住路由跑（routes 只给 /tuijian/）时会把 /tuijian/ 判成没有入站内链，尽管每页页头导航「插件推荐」与页脚「本站内容」都链它；用 dist/index.html 里的 href="/tuijian/" 作证据在 self_review 回答，不要为此去改首页正文或内容文件。 — why: run_qa_checks 只读 /tuijian/ 时给出的唯一 seo 失败项；实测构建出的首页含两处 href="/tuijian/"，页面并非孤儿。 (from run_8c816839-c44)
+- 2026-11-29 · 质量尺 content-repetition 会把逐条相同的「核验日期 2026-11-28；」和并列的「来源：<产品>官网价格页。」判成重复；写候选清单时把共同核验日期在段落里说一次，来源句只保留每条必须的外部链接本身，别为过检删掉溯源链接（那会回退 content:source-claim-unlinked）。 — why: /tuijian/ 修好 source-claim-unlinked 后，尺子报的下一行就是这两类逐条溯源句被判重；它们是阻断修复本身要求的证据，只能在 self_review 里按 key 回答「不同产品、不同 URL 的引用不是重复主张」。 (from run_8c816839-c44)
 - 2026-11-29 · 首页「待核验」目录卡里，三张卡的“支持平台/价格档位”不能写同一句（内容检查按 content:repetition 判同一句出现 3 次）；每张卡改写成各自不同的待核实点，并让「待核验」只由 .tbd 芯片承担一次。 — why: 第 7 轮构建检查通过后，质量尺仍按 /:content-repetition 拦住首页：三卡同写「浏览器扩展（以官方商店页为准）」与「档位与价格 待核验」各 3 次。 (from run_bc68012d-b26)
 - 2026-11-28 · 改动工具状态的 DOM 契约时，站自检脚本 checks/verify-live.mjs 里对旧契约的断言不会自己跟上：未就绪态从 aria-disabled=\"true\" 改为 .is-notready 类后，脚本仍断言旧属性，verify_live 在一个完全正常的站点上失败。改契约必须同步改自家脚本，并把断言改得更严（本站改为：类名 + 标签点名缺什么 + 同形状（±2px）仅降对比）。 — why: 第 12 轮 verify_live 失败的唯一原因就是脚本里过期的 aria-disabled 断言；产品本身没有回退。教训与「门禁拒绝 aria-disabled」互补：门禁不许用 aria-disabled，自家脚本也不该断言它。 (from run_1c12b9fd-975)
 - 2026-11-28 · 本站中文正文列宽定为 730px（实测约 37-40 字/行），符合设计稿的 CJK 32-40 字规范；QA design-floor 的 45-75 字符是拉丁口径，中文页达不到也不必加宽，用这个计算（730px ÷ 18px ≈ 40 字）在 self_review 里回答即可。 — why: typesetting 默认的 72-75 字符针对拉丁文；中文 45+ 字/行需要 810px+，超出 720-800px 阅读列规范，反而伤可读性。 (from run_1c12b9fd-975)
