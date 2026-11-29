@@ -38,6 +38,18 @@ function SectionCards({ section }: { section: PageSection }) {
   );
 }
 
+function renderCtas(ctas: { label: string; href: string; primary?: boolean }[]) {
+  return ctas.map((cta) => (
+    <a
+      key={`${cta.href}-${cta.label}`}
+      className={cta.primary ? "btn btn-primary" : "quiet"}
+      href={cta.href}
+    >
+      {cta.label}
+    </a>
+  ));
+}
+
 export default function TuijianPage({ route, content, config }: NativeRouteProps) {
   const t = uiStringsFor(config.language);
   const sections = content.sections ?? [];
@@ -73,21 +85,14 @@ export default function TuijianPage({ route, content, config }: NativeRouteProps
           </div>
         </section>
 
-        {content.ctas?.length ? (
-          <div className="wrap cta-row">
-            {content.ctas.map((cta) => (
-              <a
-                key={`${cta.href}-${cta.label}`}
-                className={cta.primary ? "btn btn-primary" : "quiet"}
-                href={cta.href}
-              >
-                {cta.label}
-              </a>
-            ))}
-          </div>
+        {/* The page's action links sit on the same content edge as every other
+            text block of the page: they open the first section, inside its
+            .wrap, instead of forming a block of their own on the page edge. */}
+        {!sections.length && content.ctas?.length ? (
+          <div className="wrap cta-row">{renderCtas(content.ctas)}</div>
         ) : null}
 
-        {sections.map((section) => (
+        {sections.map((section, index) => (
           <section
             className="section"
             id={section.id}
@@ -97,6 +102,9 @@ export default function TuijianPage({ route, content, config }: NativeRouteProps
             <div className="wrap">
               <h2 id={`${section.id}-title`}>{section.title}</h2>
               <p className="sec-body">{renderInline(section.body)}</p>
+              {index === 0 && content.ctas?.length
+                ? <div className="cta-row">{renderCtas(content.ctas)}</div>
+                : null}
               <SectionCards section={section} />
             </div>
           </section>
