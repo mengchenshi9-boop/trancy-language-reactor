@@ -169,7 +169,7 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
                 <section className="section" id={section.id} key={section.id} aria-labelledby={`${section.id}-title`}>
                   <div className="wrap">
                     <h2 id={`${section.id}-title`}>{section.title}</h2>
-                    <p className="section-body">{section.body}</p>
+                    <p className="section-body">{renderInline(section.body)}</p>
                     <ul className="directory-grid">
                       {(section.directory ?? []).map((entry) => (
                         <li className="directory-card" key={entry.name}>
@@ -185,13 +185,13 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
                             <h3>{entry.name}</h3>
                             <span className="tbd">待核验</span>
                           </div>
-                          <p className="directory-blurb">{entry.blurb}</p>
+                          <p className="directory-blurb">{renderInline(entry.blurb)}</p>
                           <dl className="directory-facts">
                             <dt>支持平台</dt>
-                            <dd>{entry.platforms}</dd>
+                            <dd>{renderInline(entry.platforms)}</dd>
                             <dt>价格档位</dt>
                             <dd>
-                              {entry.pricing} <span className="tbd">待核验</span>
+                              {renderInline(entry.pricing)} <span className="tbd">待核验</span>
                             </dd>
                           </dl>
                         </li>
