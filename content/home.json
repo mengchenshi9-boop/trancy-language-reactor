@@ -118,22 +118,22 @@
           "name": "InterSub",
           "icon": "/images/entities/intersub.svg",
           "blurb": "给视频页面叠加双语字幕的浏览器扩展，主打边看边对照原文。",
-          "platforms": "浏览器扩展（以官方商店页为准）",
-          "pricing": "档位与价格"
+          "platforms": "浏览器扩展，支持哪几个浏览器待核验",
+          "pricing": "免费档与付费档的划分"
         },
         {
           "name": "Dualsub",
           "icon": "/images/entities/dualsub.svg",
           "blurb": "在视频上同时挂两条字幕轨（原文与译文）的扩展。",
-          "platforms": "浏览器扩展（以官方商店页为准）",
-          "pricing": "档位与价格"
+          "platforms": "浏览器扩展，支持站点范围待核验",
+          "pricing": "各档位的具体价格"
         },
         {
           "name": "BilingualTube",
           "icon": "/images/entities/bilingualtube.svg",
           "blurb": "面向 YouTube 的双语字幕扩展，原文与译文上下对照。",
-          "platforms": "浏览器扩展（以官方商店页为准）",
-          "pricing": "档位与价格"
+          "platforms": "浏览器扩展，YouTube 之外待核验",
+          "pricing": "订阅价格与额度上限"
         }
       ]
     },
