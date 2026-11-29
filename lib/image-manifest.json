@@ -25,6 +25,66 @@
       }
     ]
   },
+  "/images/diagram-dual-subtitles.svg": {
+    "width": 320,
+    "height": 180,
+    "variants": []
+  },
+  "/images/diagram-free-vs-paid.svg": {
+    "width": 320,
+    "height": 180,
+    "variants": []
+  },
+  "/images/diagram-quota-method.svg": {
+    "width": 320,
+    "height": 180,
+    "variants": []
+  },
+  "/images/diagram-verify-loop.svg": {
+    "width": 320,
+    "height": 180,
+    "variants": []
+  },
+  "/images/entities/bilingualtube.svg": {
+    "width": 48,
+    "height": 48,
+    "variants": []
+  },
+  "/images/entities/dualsub.svg": {
+    "width": 48,
+    "height": 48,
+    "variants": []
+  },
+  "/images/entities/immersive-translate.svg": {
+    "width": 256,
+    "height": 256,
+    "variants": []
+  },
+  "/images/entities/intersub.svg": {
+    "width": 48,
+    "height": 48,
+    "variants": []
+  },
+  "/images/entities/language-reactor.svg": {
+    "width": 256,
+    "height": 256,
+    "variants": []
+  },
+  "/images/entities/linglass.svg": {
+    "width": 256,
+    "height": 256,
+    "variants": []
+  },
+  "/images/entities/read-frog.svg": {
+    "width": 256,
+    "height": 256,
+    "variants": []
+  },
+  "/images/entities/trancy.svg": {
+    "width": 256,
+    "height": 256,
+    "variants": []
+  },
   "/images/faq-phone-earbuds.jpg": {
     "width": 1040,
     "height": 1300,
@@ -50,6 +110,11 @@
         "format": "webp"
       }
     ]
+  },
+  "/images/pending-verify-stamp.svg": {
+    "width": 96,
+    "height": 96,
+    "variants": []
   },
   "/images/stage-night-watch.png": {
     "width": 1880,

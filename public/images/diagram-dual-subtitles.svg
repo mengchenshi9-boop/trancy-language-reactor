@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img" aria-label="Bilingual subtitles: one video, two caption lines">
+  <rect width="320" height="180" rx="14" fill="#f6f1e7"/>
+  <rect x="24" y="22" width="150" height="98" rx="8" fill="#0a5f55"/>
+  <path d="M86 56v30l24-15z" fill="#f6f1e7"/>
+  <rect x="40" y="92" width="88" height="7" rx="3.5" fill="#e8a33d"/>
+  <rect x="40" y="104" width="60" height="7" rx="3.5" fill="#cfe3df"/>
+  <path d="M186 60h44M186 60l8-7M186 60l8 7" fill="none" stroke="#0a5f55" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="240" y="40" width="56" height="20" rx="6" fill="#0a5f55"/>
+  <rect x="240" y="68" width="56" height="20" rx="6" fill="#e8a33d"/>
+  <rect x="240" y="96" width="40" height="8" rx="4" fill="#cfe3df"/>
+  <path d="M24 140h272" stroke="#0a5f55" stroke-width="2" stroke-dasharray="4 6" opacity=".45"/>
+  <text x="24" y="163" font-family="system-ui, sans-serif" font-size="13" fill="#3c4a47">original + translation, one screen</text>
+</svg>

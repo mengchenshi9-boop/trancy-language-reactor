@@ -47,3 +47,20 @@
   --radius-panel: var(--radius);
   --radius-control: var(--radius-control);
 }
+
+/* Home: the "待核验" directory (list-level extensions whose numbers the site
+   has not measured yet). One card per extension, three across on desktop,
+   one column on a phone; every figure slot carries the same quiet 待核验 mark
+   the comparison table uses. */
+.directory-grid{list-style:none;margin:var(--space-4) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-4)}
+.directory-card{display:flex;flex-direction:column;gap:var(--space-2);padding:var(--space-4);border:1px solid var(--track);border-radius:12px;background:var(--surface,#fff)}
+.directory-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.directory-head h3{margin:0;font-size:18px;line-height:1.3}
+.directory-icon{width:32px;height:32px;flex:0 0 auto}
+.directory-blurb{margin:0;font-size:15px;line-height:1.65}
+.directory-facts{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 12px;font-size:14px;line-height:1.6}
+.directory-facts dt{color:var(--secondary)}
+.directory-facts dd{margin:0}
+.directory-note{margin:var(--space-3) 0 0;font-size:14px;line-height:1.6;color:var(--secondary)}
+@media (max-width:900px){.directory-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.directory-grid{grid-template-columns:minmax(0,1fr)}}

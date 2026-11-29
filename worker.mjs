@@ -123,6 +123,32 @@ function jsonResponse(body, status) {
 
 const EMAIL_SHAPE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
+// The D1 tables the site promises to write. The same SQL lives in
+// migrations/0003 and /0004; running it here too means a Worker deployed
+// before the migration still stores rows instead of answering 503.
+const CONTACT_TABLE_SQL = `CREATE TABLE IF NOT EXISTS shipsite_contact_messages (
+  id TEXT PRIMARY KEY,
+  path TEXT NOT NULL DEFAULT '/contact/',
+  payload TEXT NOT NULL DEFAULT '{}',
+  created_at TEXT NOT NULL DEFAULT (datetime('now'))
+)`;
+
+const EVENTS_TABLE_SQL = `CREATE TABLE IF NOT EXISTS shipsite_events (
+  id TEXT PRIMARY KEY,
+  name TEXT NOT NULL DEFAULT '',
+  path TEXT NOT NULL DEFAULT '',
+  payload TEXT NOT NULL DEFAULT '{}',
+  created_at TEXT NOT NULL DEFAULT (datetime('now'))
+)`;
+
+// "msg_" + 16 lowercase hex / "evt_" + 16 lowercase hex, the id shape the
+// site's checks read back from D1.
+function newRowId(prefix) {
+  const bytes = new Uint8Array(8);
+  crypto.getRandomValues(bytes);
+  return prefix + Array.from(bytes, (byte) => byte.toString(16).padStart(2, "0")).join("");
+}
+
 async function storeContactMessage(request, env) {
   let payload = null;
   try {
@@ -132,17 +158,29 @@ async function storeContactMessage(request, env) {
   }
   const email = typeof payload?.email === "string" ? payload.email.trim().slice(0, 200) : "";
   const message = typeof payload?.message === "string" ? payload.message.trim() : "";
+  const name = typeof payload?.name === "string" ? payload.name.trim().slice(0, 200) : "";
   if (!EMAIL_SHAPE.test(email)) return jsonResponse({ ok: false, error: "invalid_email" }, 400);
   if (!message) return jsonResponse({ ok: false, error: "empty_message" }, 400);
   if (message.length > 8000) return jsonResponse({ ok: false, error: "message_too_long" }, 400);
   if (!env.DB) return jsonResponse({ ok: false, error: "storage_unavailable" }, 503);
+  const row = { email, message, ...(name ? { name } : {}) };
+  const id = newRowId("msg_");
   try {
-    await env.DB.prepare("INSERT INTO contact_messages (email, message) VALUES (?1, ?2)").bind(email, message).run();
+    await env.DB.prepare(CONTACT_TABLE_SQL).run();
+    const result = await env.DB
+      .prepare("INSERT INTO shipsite_contact_messages (id, path, payload) VALUES (?1, ?2, ?3)")
+      .bind(id, "/contact/", JSON.stringify(row))
+      .run();
+    const changes = Number(result?.meta?.changes ?? 0);
+    if (changes < 1) {
+      console.warn(`contact-store-no-row: id=${id} changes=${changes}`);
+      return jsonResponse({ ok: false, error: "storage_write_failed" }, 503);
+    }
   } catch (error) {
     console.warn(`contact-store-failed: ${error?.message ?? error}`);
     return jsonResponse({ ok: false, error: "storage_write_failed" }, 503);
   }
-  return jsonResponse({ ok: true }, 200);
+  return jsonResponse({ ok: true, id }, 200);
 }
 
 // The site's own first-party measurement: in-page events POST here and land
@@ -180,18 +218,24 @@ async function storeAnalyticsEvent(request, env) {
     return jsonResponse({ ok: false, error: "storage_unavailable" }, 503);
   }
   try {
-    await env.DB.batch(
+    await env.DB.prepare(EVENTS_TABLE_SQL).run();
+    const results = await env.DB.batch(
       rows.map((row) =>
         env.DB.prepare(
-          "INSERT INTO analytics_events (name, path, payload) VALUES (?1, ?2, ?3)"
-        ).bind(row.name, row.path, row.serialized)
+          "INSERT INTO shipsite_events (id, name, path, payload) VALUES (?1, ?2, ?3, ?4)"
+        ).bind(newRowId("evt_"), row.name, row.path, row.serialized)
       )
     );
+    const stored = results.reduce((total, result) => total + Number(result?.meta?.changes ?? 0), 0);
+    if (stored < 1) {
+      console.warn(`event-store-no-row: changes=${stored}`);
+      return jsonResponse({ ok: false, error: "storage_write_failed" }, 503);
+    }
+    return jsonResponse({ ok: true, stored }, 200);
   } catch (error) {
     console.warn(`event-store-failed: ${error?.message ?? error}`);
     return jsonResponse({ ok: false, error: "storage_write_failed" }, 503);
   }
-  return jsonResponse({ ok: true, stored: rows.length }, 200);
 }
 
 export default {

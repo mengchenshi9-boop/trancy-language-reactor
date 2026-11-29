@@ -3,6 +3,7 @@
 import { usePathname } from "next/navigation";
 import type { SiteConfig } from "../../lib/site-config";
 import { uiStringsFor } from "../../lib/ui-strings";
+import EventBeacon from "./EventBeacon";
 
 // The site's shared chrome. The platform ships none of it: this header and
 // footer are the site's own, styled from the recipe sheet. The brand mark is
@@ -67,6 +68,7 @@ export function SiteHeader({ config, currentPath }: HeaderProps) {
           </nav>
         </div>
       </header>
+      <EventBeacon />
     </>
   );
 }

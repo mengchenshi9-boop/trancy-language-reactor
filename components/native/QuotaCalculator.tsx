@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import type { ToolStrings } from "../../lib/ui-strings";
 import { downloadResultPdf } from "../../lib/result-pdf";
+import { trackEvent, trackEventOnce } from "../site/EventBeacon";
 
 // 额度换算器 — the acceptance-first quota-calculator spec, implemented as
 // plain in-browser computation. The visitors' three usage numbers never
@@ -194,8 +195,26 @@ export default function QuotaCalculator({ strings: t }: { strings: ToolStrings }
     setVerdict(compute(v.value, m.value, p.value));
   }
 
+  // The site's own event record: a start the first time a visitor touches the
+  // tool (once per session), a completion when a verdict lands, an export when
+  // the PDF is handed over. Nothing here blocks or interrupts the tool.
+  function markStart() {
+    trackEventOnce("quota-calculator:start", "task_start", { tool: "quota-calculator" });
+  }
+
+  useEffect(() => {
+    if (!verdict) return;
+    trackEvent("task_complete", {
+      tool: "quota-calculator",
+      videos: verdict.videos,
+      minutes: verdict.minutes,
+      pdf: verdict.pdf,
+    });
+  }, [verdict]);
+
   function exportPdf() {
     if (!verdict) return;
+    trackEvent("export", { tool: "quota-calculator", format: "pdf" });
     downloadResultPdf({
       filename: `quota-${new Date().toISOString().slice(0, 10)}.pdf`,
       title: t.pdfTitle,
@@ -218,8 +237,20 @@ export default function QuotaCalculator({ strings: t }: { strings: ToolStrings }
   }
 
   return (
-    <div className="quota-calculator" data-capability="quota-calculator" data-operation="tool-spec" data-state={state}>
-      <form onSubmit={onSubmit} noValidate>
+    <div
+      className="quota-calculator"
+      data-capability="quota-calculator"
+      data-operation="tool-spec"
+      data-state={state}
+      onInput={markStart}
+    >
+      <form
+        onSubmit={(event) => {
+          markStart();
+          onSubmit(event);
+        }}
+        noValidate
+      >
         <div className="tool-fields">
           <div className="field">
             <label htmlFor="qc-videos">{t.videosLabel}</label>

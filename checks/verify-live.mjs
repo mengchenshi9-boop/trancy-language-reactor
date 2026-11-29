@@ -21,6 +21,7 @@ const controls = [];
 const overflow = [];
 const consoleErrors = [];
 const failedRequests = [];
+const siteEvents = [];
 let failed = false;
 function mark(name, ok, detail = "") {
   controls.push({ name, ok, detail: String(detail).slice(0, 120) });
@@ -40,6 +41,9 @@ page.on("requestfailed", (req) => {
 });
 page.on("response", (res) => {
   if (res.url().startsWith(origin) && res.status() >= 400) failedRequests.push(`${res.url()} -> ${res.status()}`.slice(0, 160));
+  if (res.url().startsWith(origin + "/api/_site/events") && res.request().method() === "POST") {
+    siteEvents.push(res.status());
+  }
 });
 
 async function click(loc) {
@@ -129,6 +133,15 @@ const pdfPath = await pdfDownload.path();
 const pdfHead = readFileSync(pdfPath).subarray(0, 5).toString("latin1");
 const pdfSize = readFileSync(pdfPath).byteLength;
 mark("pdf export", pdfHead === "%PDF-" && pdfSize > 1200, `${pdfDownload.suggestedFilename()} ${pdfHead} ${pdfSize}B`);
+
+// The site's own event reporting: page_view, task_start, task_complete and
+// export each POST to /api/_site/events. After the run and the download the
+// endpoint must have been called and must never have answered 4xx/5xx (this
+// suite reads no D1 row here; the store itself is asserted on the API side).
+await page.waitForTimeout(800);
+const okEvents = siteEvents.filter((code) => code >= 200 && code < 300).length;
+const badEvents = siteEvents.filter((code) => code >= 400);
+mark("events reported", okEvents >= 3 && badEvents.length === 0, `statuses=${JSON.stringify(siteEvents)}`);
 mark("result lands where the visitor looks", (await page.locator("#res .summary").boundingBox())?.y < 900);
 
 // adjust an input and recompute from the keyboard: 0 videos, 60 pdf -> Read Frog free covers
@@ -174,9 +187,29 @@ await page.waitForTimeout(400);
 await page.goto(url + "/contact/", { waitUntil: "load" });
 await page.fill('input[name="email"]', "verify@shipsite.test");
 await page.fill('textarea[name="message"]', "自动核验消息：请忽略。");
-await click(page.locator('[data-shipsite-contact] button[type="submit"]'));
-await page.waitForTimeout(2000);
+const [contactResponse] = await Promise.all([
+  page.waitForResponse(
+    (res) => res.url().includes("/api/_site/contact") && res.request().method() === "POST",
+    { timeout: 10000 },
+  ),
+  click(page.locator('[data-shipsite-contact] button[type="submit"]')),
+]);
+await page.waitForTimeout(600);
+let contactBody = {};
+try {
+  contactBody = await contactResponse.json();
+} catch {
+  contactBody = {};
+}
 const status = ((await page.locator('[data-shipsite-status]').textContent()) ?? "").trim();
+// The contract: POST /api/_site/contact answers {ok:true} only after the row
+// landed in shipsite_contact_messages, and the form then shows the success
+// line instead of the error line.
+mark(
+  "contact accepted",
+  contactResponse.ok() && contactBody.ok === true,
+  `${contactResponse.status()} ${JSON.stringify(contactBody).slice(0, 80)}`,
+);
 mark("contact stored", status.length > 0 && !/(失败|出错|错误|无法|error)/i.test(status), status.slice(0, 60));
 
 // --- the core flow again on a 390 phone without WebGPU ---

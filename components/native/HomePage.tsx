@@ -164,6 +164,46 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
                 </section>
               );
             }
+            if (section.id === "pending-directory") {
+              return (
+                <section className="section" id={section.id} key={section.id} aria-labelledby={`${section.id}-title`}>
+                  <div className="wrap">
+                    <h2 id={`${section.id}-title`}>{section.title}</h2>
+                    <p className="section-body">{section.body}</p>
+                    <ul className="directory-grid">
+                      {(section.directory ?? []).map((entry) => (
+                        <li className="directory-card" key={entry.name}>
+                          <div className="directory-head">
+                            <img
+                              className="directory-icon"
+                              src={entry.icon}
+                              alt={`${entry.name} 标志`}
+                              width={32}
+                              height={32}
+                              loading="lazy"
+                            />
+                            <h3>{entry.name}</h3>
+                            <span className="tbd">待核验</span>
+                          </div>
+                          <p className="directory-blurb">{entry.blurb}</p>
+                          <dl className="directory-facts">
+                            <dt>支持平台</dt>
+                            <dd>{entry.platforms}</dd>
+                            <dt>价格档位</dt>
+                            <dd>
+                              {entry.pricing} <span className="tbd">待核验</span>
+                            </dd>
+                          </dl>
+                        </li>
+                      ))}
+                    </ul>
+                    <p className="directory-note">
+                      这三款只进目录、不出详情页：名单来自扩展商店的同类产品，具体数字等本站逐项实测后再补。
+                    </p>
+                  </div>
+                </section>
+              );
+            }
             if (section.id === "calculator") {
               return (
                 <section className="section" id={section.id} key={section.id} aria-labelledby={`${section.id}-title`}>
