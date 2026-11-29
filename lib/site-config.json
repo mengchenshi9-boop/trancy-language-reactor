@@ -138,6 +138,39 @@
       "navLabel": "插件推荐",
       "lastModified": "2026-11-29",
       "canonical": "/tuijian/"
+    },
+    {
+      "path": "/trancy-vs-language-reactor/",
+      "contentKey": "trancy-vs-language-reactor",
+      "role": "compare",
+      "title": "Trancy 和 Language Reactor 对比：价格、额度与平台支持",
+      "description": "逐项对比 Trancy 与 Language Reactor 的价格、每月 AI 额度、YouTube 与 Netflix 双字幕、PDF 支持以及是否需要注册；每个数据格标注核验日期与官网来源，未核验的写「待核验」或「以官网为准」，最后按用法分场景给出该选哪款。",
+      "index": true,
+      "navLabel": "两款对比",
+      "lastModified": "2026-11-29",
+      "canonical": "/trancy-vs-language-reactor/"
+    },
+    {
+      "path": "/methodology/",
+      "contentKey": "methodology",
+      "role": "guide",
+      "title": "数据核验方法：每个格子怎么来、何时复核",
+      "description": "本站的价格、额度与平台支持数字怎么采集：读哪一页、核验日期怎么标、30 天重核一轮的规则、哪些格子为什么写「待核验」，以及发现不一致时怎么更正。",
+      "index": true,
+      "navLabel": "核验方法",
+      "lastModified": "2026-11-29",
+      "canonical": "/methodology/"
+    },
+    {
+      "path": "/updates/",
+      "contentKey": "updates",
+      "role": "article",
+      "title": "核验更新日志：价格与额度变化记录",
+      "description": "按日期记录双语字幕扩展的价格、额度与平台支持的变化，以及本站对错误格子的更正：改了哪一格、依据哪一页官网、核验日期是哪天；下一轮全量重核计划在 2026-12-28。",
+      "index": true,
+      "navLabel": "更新日志",
+      "lastModified": "2026-11-29",
+      "canonical": "/updates/"
     }
   ],
   "nav": [
@@ -150,12 +183,8 @@
       "href": "/tuijian/"
     },
     {
-      "label": "隐私政策",
-      "href": "/privacy/"
-    },
-    {
-      "label": "服务条款",
-      "href": "/terms/"
+      "label": "两款对比",
+      "href": "/trancy-vs-language-reactor/"
     },
     {
       "label": "联系与更正",
@@ -934,6 +963,10 @@
           "href": "/tuijian/"
         },
         {
+          "label": "两款对比",
+          "href": "/trancy-vs-language-reactor/"
+        },
+        {
           "label": "五款扩展对比",
           "href": "/#comparison-table"
         },
@@ -957,6 +990,14 @@
         {
           "label": "联系与更正",
           "href": "/contact/"
+        },
+        {
+          "label": "更新日志",
+          "href": "/updates/"
+        },
+        {
+          "label": "核验方法",
+          "href": "/methodology/"
         },
         {
           "label": "隐私政策",

@@ -18,7 +18,7 @@
     {
       "id": "four-inputs",
       "title": "先定四项输入，再选装哪款、买哪档",
-      "body": "把选择拆成四个输入：主要用途、常用平台、翻译强度、每月预算。四项确定后，按场景给答案，再用已核验候选与额度换算复核。",
+      "body": "把选择拆成四个输入：主要用途、常用平台、翻译强度、每月预算。四项确定后，按场景给答案，再用已核验候选与额度换算复核。只在这两款之间犹豫？Trancy 和 Language Reactor 单独占一页：[两款逐格对比](/trancy-vs-language-reactor/)把价格、每月 AI 额度、平台支持与注册要求一行行列出，每格带核验日期与官网来源。",
       "items": [
         {
           "title": "主要用途",
@@ -41,7 +41,7 @@
     {
       "id": "verified-candidates",
       "title": "候选名单：只写已核验事实",
-      "body": "下面每一条都来自站内已核验记录；价格或额度未在本轮读出的，直接写「以官网为准」，不补数字。来源链接指到站内对比表的对应格子，那里保留原始来源。",
+      "body": "下面每一条都来自站内已核验记录；价格或额度未在本轮读出的，直接写「以官网为准」，不补数字。来源链接指到站内对比表的对应格子，那里保留原始来源——两家的官方页也直接放在这里：[Trancy 定价页](https://www.trancy.org/pricing)、[Language Reactor 商店页](https://chromewebstore.google.com/detail/language-reactor/hoombieeljmmljlkjmnheibnpciblicm)。",
       "items": [
         {
           "title": "Trancy",
