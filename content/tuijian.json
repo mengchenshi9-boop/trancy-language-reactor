@@ -41,27 +41,27 @@
     {
       "id": "verified-candidates",
       "title": "候选名单：只写已核验事实",
-      "body": "下面每一条都来自站内已核验记录；价格或额度未在本轮读出的，直接写「以官网为准」，不补数字。来源链接指到站内对比表的对应格子，那里保留原始来源。",
+      "body": "下面每一条都来自站内已核验记录；价格或额度未在本轮读出的，直接写「以官网为准」，不补数字。每条末尾的「来源」链接指向该产品的官网或应用商店页，即首页对比表各格数字的原始出处。",
       "items": [
         {
           "title": "Trancy",
-          "body": "在售三档会员，带 3 天试用；卖点是 AI 转写与双语 PDF。价格数字本轮未读出，写「以官网为准」。核验日期 2026-11-28；来源：[首页对比表 Trancy 格子](/#comparison-table)。"
+          "body": "在售三档会员，带 3 天试用；卖点是 AI 转写与双语 PDF。价格数字本轮未读出，写「以官网为准」。核验日期 2026-11-28；来源：[Trancy 官网价格页](https://www.trancy.org/pricing)。"
         },
         {
           "title": "Language Reactor",
-          "body": "Chrome 商店约 200 万用户，页面标注内购，但价格未核验，写「以官网为准」。核验日期 2026-11-28；来源：[首页对比表 Language Reactor 格子](/#comparison-table)。"
+          "body": "Chrome 商店约 200 万用户，页面标注内购，但价格未核验，写「以官网为准」。核验日期 2026-11-28；来源：[Language Reactor 的 Chrome 应用商店页](https://chromewebstore.google.com/detail/language-reactor/hoombieeljmmljlkjmnheibnpciblicm)。"
         },
         {
           "title": "陪读蛙 Read Frog",
-          "body": "Pro 折合 2.50 美元/月（年付 30 美元），Ultra 5.83 美元/月。核验日期 2026-11-28；来源：[首页对比表陪读蛙格子](/#comparison-table)。"
+          "body": "Pro 折合 2.50 美元/月（年付 30 美元），Ultra 5.83 美元/月。核验日期 2026-11-28；来源：[Read Frog 官网价格页](https://readfrog.app/en/pricing)。"
         },
         {
           "title": "Linglass",
-          "body": "Premium 7.99 美元/月。核验日期 2026-11-28；来源：[首页对比表 Linglass 格子](/#comparison-table)。"
+          "body": "Premium 7.99 美元/月。核验日期 2026-11-28；来源：[Linglass 官网](https://linglass.app/)。"
         },
         {
           "title": "沉浸式翻译",
-          "body": "按站内已核验信息列入候选，具体档位与免费额度见[首页对比表对应格子](/#comparison-table)（核验日期 2026-11-28）。"
+          "body": "按站内已核验信息列入候选，具体档位与免费额度见首页对比表对应格子（核验日期 2026-11-28）；来源：[沉浸式翻译官网价格页](https://immersivetranslate.com/pricing)。"
         }
       ]
     },

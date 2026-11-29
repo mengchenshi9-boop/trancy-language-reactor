@@ -17,7 +17,7 @@ _(none yet)_
 - 2026-11-29 · 站点的 D1 契约表是 shipsite_contact_messages（id "msg_"+16hex / path / payload JSON / created_at）与 shipsite_events（id "evt_"+16hex / name / path / payload / created_at）；worker.mjs 在每次 INSERT 前自己 CREATE TABLE IF NOT EXISTS（与 migr — why: 第 1 顺序修复的两处缺陷都源于 worker 写错表名：留言与事件在质检的真实浏览器里一条都查不到。旧表名若再被写回去，联系表单与统计会静默失效。 (from run_bc68012d-b26)
 
 ## Open issues
-_(none yet)_
+- 2026-11-29 · 首页换算器仍未逐家套上限：components/native/QuotaCalculator.tsx 里 Linglass 与沉浸式翻译的档位写死（covers: true、Linglass 固定填满），Read Frog 的 PDF 额度不参与判档；此前版本记录称已修，源码实测未修。 — why: 本轮读源码确认，因此 content/updates.json 不再声称「换算器按各家上限判档」已上线——更新日志只写能核到源码或页面的事实。 (from run_2d9913be-b91)
 
 ## Lessons
 - 2026-11-29 · 首页「待核验」目录卡里，三张卡的“支持平台/价格档位”不能写同一句（内容检查按 content:repetition 判同一句出现 3 次）；每张卡改写成各自不同的待核实点，并让「待核验」只由 .tbd 芯片承担一次。 — why: 第 7 轮构建检查通过后，质量尺仍按 /:content-repetition 拦住首页：三卡同写「浏览器扩展（以官方商店页为准）」与「档位与价格 待核验」各 3 次。 (from run_bc68012d-b26)
