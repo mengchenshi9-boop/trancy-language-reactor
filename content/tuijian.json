@@ -22,7 +22,7 @@
       "items": [
         {
           "title": "主要用途",
-          "body": "看剧还是读 PDF。看剧先看平台支持与字幕阅读体验；读 PDF 先看有没有双语 PDF。"
+          "body": "看剧还是读 PDF。这一项决定后面挑的是字幕功能还是 PDF 功能：读 PDF 的先看有没有双语 PDF，看剧的再按平台逐项比。"
         },
         {
           "title": "常用平台",
@@ -34,34 +34,34 @@
         },
         {
           "title": "每月预算",
-          "body": "愿意付多少月费。预算敏感时先看免费额度边界与升级触发点，再决定档位。"
+          "body": "愿意付多少月费。先把这个数字写下来，之后每看到一档就问一句「这档比我现在的用法多了什么」，答不上来的就不加钱。"
         }
       ]
     },
     {
       "id": "verified-candidates",
       "title": "候选名单：只写已核验事实",
-      "body": "下面每一条都来自站内已核验记录；价格或额度未在本轮读出的，直接写「以官网为准」，不补数字。来源链接指到站内对比表的对应格子，那里保留原始来源——两家的官方页也直接放在这里：[Trancy 定价页](https://www.trancy.org/pricing)、[Language Reactor 商店页](https://chromewebstore.google.com/detail/language-reactor/hoombieeljmmljlkjmnheibnpciblicm)。",
+      "body": "下面每一条都来自站内已核验记录；本轮没读出来的价格或额度就照原样写明，不补数字。每张卡末尾给出这家自己的官方页面，点开就能核对原文；单个数字与核验记录另见首页对比表。",
       "items": [
         {
           "title": "Trancy",
-          "body": "在售三档会员，带 3 天试用；卖点是 AI 转写与双语 PDF。价格数字本轮未读出，写「以官网为准」。核验日期 2026-11-28；来源：[首页对比表 Trancy 格子](/#comparison-table)。"
+          "body": "在售三档会员，带 3 天试用；卖点是 AI 转写与双语 PDF。价格数字本轮未读出，按未核验处理，可自行到[Trancy 定价页](https://www.trancy.org/pricing)核对。"
         },
         {
           "title": "Language Reactor",
-          "body": "Chrome 商店约 200 万用户，页面标注内购，但价格未核验，写「以官网为准」。核验日期 2026-11-28；来源：[首页对比表 Language Reactor 格子](/#comparison-table)。"
+          "body": "Chrome 商店约 200 万用户、4.2 分（约 4.7K 评分），商店页标注内购；具体售价没读出来，先按未核验处理，原始页面是[Chrome 应用商店页](https://chromewebstore.google.com/detail/language-reactor/hoombieeljmmljlkjmnheibnpciblicm)。"
         },
         {
           "title": "陪读蛙 Read Frog",
-          "body": "Pro 折合 2.50 美元/月（年付 30 美元），Ultra 5.83 美元/月。核验日期 2026-11-28；来源：[首页对比表陪读蛙格子](/#comparison-table)。"
+          "body": "Pro 折合 2.50 美元/月（年付 30 美元），Ultra 5.83 美元/月；这两个数字取自[Read Frog 定价页](https://readfrog.app/en/pricing)。"
         },
         {
           "title": "Linglass",
-          "body": "Premium 7.99 美元/月。核验日期 2026-11-28；来源：[首页对比表 Linglass 格子](/#comparison-table)。"
+          "body": "Premium 7.99 美元/月，档位与价格查[Linglass 官网](https://linglass.app/)。"
         },
         {
           "title": "沉浸式翻译",
-          "body": "按站内已核验信息列入候选，具体档位与免费额度见[首页对比表对应格子](/#comparison-table)（核验日期 2026-11-28）。"
+          "body": "按站内已核验信息列入候选，具体档位与免费额度见[首页对比表对应格子](/#comparison-table)，原始页面是[沉浸式翻译定价页](https://immersivetranslate.com/pricing)。"
         }
       ]
     },
@@ -84,7 +84,7 @@
         },
         {
           "title": "预算敏感",
-          "body": "先看免费额度边界与升级触发点。候选里陪读蛙 Pro 是低价参照，Linglass Premium 是更高预算参照；未核验价格以官网为准。别为用不上的功能付月费。"
+          "body": "候选里陪读蛙 Pro（2.50 美元/月）是低价参照，Linglass Premium（7.99 美元/月）是更高预算参照：先定你能接受的月费上限，再看这一档的额度够不够你一个月的用量。别为用不上的功能付月费。"
         }
       ]
     },
@@ -125,11 +125,11 @@
     },
     {
       "question": "Trancy 和 Language Reactor 到底选哪个？",
-      "answer": "用主要用途分流：读 PDF 多、需要 AI 转写与双语 PDF，选 Trancy；看剧多、先看平台支持与字幕阅读体验，选 Language Reactor。两者价格都未核验，以官网为准；再用预算和翻译强度复核。"
+      "answer": "用主要用途分流：读 PDF 多、需要 AI 转写与双语 PDF，选 Trancy；看剧多就选 Language Reactor，它在 YouTube 和 Netflix 里直接叠双语字幕，词句点译不用另开页面。两家的具体售价都还没读到，别急着上年付；定好款再用预算和翻译强度复核档位。"
     },
     {
       "question": "手机和平板上能不能做双语字幕？",
-      "answer": "先查候选在对应设备上的支持情况，再决定是否订阅；站内对比表只写已核验项，未核验的以官网为准。没确认平台支持前，不要先买年付。"
+      "answer": "先查候选在对应设备上的支持情况，再决定是否订阅：浏览器扩展在手机、平板上的能力和桌面不是一回事，商店页会写明支持哪些系统与浏览器版本。没确认平台支持前，不要先买年付。"
     },
     {
       "question": "数据多久更新一次？",
