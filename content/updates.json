@@ -13,20 +13,16 @@
           "body": "上线 Trancy 与 Language Reactor 的逐格对比：价格、每月 AI 额度、平台支持与注册要求各占一格，核验日期统一为 2026-11-28，来源链接指到各自官网当页；读不出的格子标「待核验」。"
         },
         {
-          "title": "2026-11-29 · 更正：换算器按各家上限判档",
-          "body": "沉浸式翻译的 AI 字幕额度（1000 分钟/月）与 Linglass 的免费档此前没有参与档位判定，导致高用量与零用量两种输入给出同一个档位结论。换算器改为逐家套用官网当页公布的上限，超出即判不够用。"
+          "title": "2026-11-28 · 首页加「待核验」目录，收录三个名单级扩展",
+          "body": "InterSub、Dualsub、BilingualTube 先按名单收录：每张卡片只写自己还没核实到的那几项，不写价格与额度数字，核到一档再补。"
         },
         {
-          "title": "2026-11-28 · 补上 Read Frog 的 PDF 额度",
-          "body": "Read Frog 定价页写明：免费档 1 份 PDF（每份不超过 100 页）、Pro 约 5000 页/月、Ultra 约 16000 页/月。此前换算器与对比表漏了这三项，PDF 用量大的访客会被判成免费档够用。"
-        },
-        {
-          "title": "2026-11-28 · 更正：沉浸式翻译一行的来源链接",
-          "body": "对比表里沉浸式翻译这一行原先把来源链接错指到另一家的定价页，已改为 immersivetranslate.com/pricing，与当页读到的价格一致。"
+          "title": "2026-11-28 · 更正：对比表里沉浸式翻译一行的来源链接",
+          "body": "该行原先把来源链接错指到另一家的定价页，现已改为它自己的定价页 [immersivetranslate.com/pricing](https://immersivetranslate.com/pricing)；这一行的价格与档位仍照当页写法保留，下一轮重核时再确认一遍。"
         },
         {
           "title": "2026-11-28 · 首次核验五款扩展",
-          "body": "按官网当页核验 Trancy、Language Reactor、Read Frog、沉浸式翻译与 Linglass 的价格、额度与平台支持，逐格标上核验日期与来源；InterSub、Dualsub、BilingualTube 只做名单收录，标「待核验」。"
+          "body": "按官网当页核验 Trancy、Language Reactor、Read Frog、沉浸式翻译与 Linglass 的价格、额度与平台支持，逐格标上核验日期与来源；读不出的格子写「以官网为准」。"
         }
       ]
     },
