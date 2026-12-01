@@ -184,6 +184,16 @@ export default function QuotaCalculator({ strings: t }: { strings: ToolStrings }
       setVerdict(null);
       setError(first.message);
       setErrFields(new Set(problems.map((problem) => problem.field)));
+      // The failed attempt is itself a funnel fact: report it through the same
+      // event table as the other tool events, with the site's own short reason
+      // code (never the visitor-facing message text).
+      const invalidInput = [v, m, p].some(
+        (result, i) => !result.ok && [videos, minutes, pdf][i].trim() !== "",
+      );
+      trackEvent("task_error", {
+        tool: "quota-calculator",
+        reason: invalidInput ? "invalid_input" : "missing_input",
+      });
       const target = first.field === "videos" ? videosRef : first.field === "minutes" ? minutesRef : pdfRef;
       target.current?.focus();
       return;
@@ -215,14 +225,19 @@ export default function QuotaCalculator({ strings: t }: { strings: ToolStrings }
   function exportPdf() {
     if (!verdict) return;
     trackEvent("export", { tool: "quota-calculator", format: "pdf" });
-    downloadResultPdf({
-      filename: `quota-${new Date().toISOString().slice(0, 10)}.pdf`,
-      title: t.pdfTitle,
-      meta: t.pdfMeta,
-      summary: verdict.summary,
-      rows: verdict.tracks.map((track) => ({ name: track.name, verdict: track.verdict, cost: track.cost })),
-      footer: t.pdfFooter,
-    });
+    try {
+      downloadResultPdf({
+        filename: `quota-${new Date().toISOString().slice(0, 10)}.pdf`,
+        title: t.pdfTitle,
+        meta: t.pdfMeta,
+        summary: verdict.summary,
+        rows: verdict.tracks.map((track) => ({ name: track.name, verdict: track.verdict, cost: track.cost })),
+        footer: t.pdfFooter,
+      });
+    } catch {
+      // A failed export is the same funnel fact as a failed run.
+      trackEvent("task_error", { tool: "quota-calculator", reason: "export_failed" });
+    }
   }
 
   function reset() {

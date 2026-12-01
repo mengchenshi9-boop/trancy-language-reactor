@@ -58,6 +58,7 @@ export type ContactStrings = {
 export type SiteStrings = {
   skip: string;
   navLabel: string;
+  menuLabel: string;
   footerNavLabel: string;
   brandName: string;
   brandShort: string;
@@ -71,6 +72,7 @@ export type SiteStrings = {
 const zh: SiteStrings = {
   skip: "跳到主要内容",
   navLabel: "站内导航",
+  menuLabel: "菜单",
   footerNavLabel: "页脚导航",
   brandName: "双语字幕 流媒体学习扩展选型 Trancy Language Reactor",
   brandShort: "双语字幕选型",

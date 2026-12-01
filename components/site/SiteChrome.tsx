@@ -1,5 +1,6 @@
 "use client";
 
+import { useState } from "react";
 import { usePathname } from "next/navigation";
 import type { SiteConfig } from "../../lib/site-config";
 import { uiStringsFor } from "../../lib/ui-strings";
@@ -50,16 +51,28 @@ export function SiteHeader({ config, currentPath }: HeaderProps) {
   const t = uiStringsFor(config.language);
   const pathname = usePathname();
   const here = normalize(pathname ?? currentPath ?? "/");
+  // Six header links (one a long Latin label) cannot fit one row on a phone:
+  // below 860px the CSS shows a 菜单 toggle and turns the nav into a dropdown.
+  const [menuOpen, setMenuOpen] = useState(false);
   return (
     <>
       <a className="skip-link" href="#main">{t.skip}</a>
-      <header className="site-header">
+      <header className={"site-header" + (menuOpen ? " menu-open" : "")}>
         <div className="wrap">
           <a className="brand" href="/">
             <Brand config={config} alt="" />
             <span>{t.brandName}</span>
           </a>
-          <nav className="nav" aria-label={t.navLabel}>
+          <button
+            type="button"
+            className="nav-toggle"
+            aria-expanded={menuOpen}
+            aria-controls="site-nav"
+            onClick={() => setMenuOpen((open) => !open)}
+          >
+            {t.menuLabel}
+          </button>
+          <nav className="nav" id="site-nav" aria-label={t.navLabel}>
             {config.nav.map((item) => (
               <a key={item.href} href={item.href} aria-current={normalize(item.href) === here ? "page" : undefined}>
                 {item.label}

@@ -13,7 +13,7 @@ import { usePathname } from "next/navigation";
 const ENDPOINT = "/api/_site/events";
 const ENTRANCE_KEY = "shipsite:page-entrance";
 
-export type SiteEventName = "page_view" | "task_start" | "task_complete" | "export";
+export type SiteEventName = "page_view" | "task_start" | "task_complete" | "export" | "task_error";
 
 function deliver(name: SiteEventName, props: Record<string, unknown>) {
   if (typeof window === "undefined") return;
