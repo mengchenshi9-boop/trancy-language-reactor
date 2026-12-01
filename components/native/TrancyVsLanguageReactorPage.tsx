@@ -54,7 +54,7 @@ export default function TrancyVsLanguageReactorPage({ route, content, config }: 
           <div className="wrap" style={{ alignItems: "stretch" }}>
             <div className="stage-copy">
               <h1 id="compare-title">{content.h1}</h1>
-              <p className="lede">{content.heroText}</p>
+              <p className="lede">{renderInline(content.heroText)}</p>
             </div>
             <figure className="media">
               <div className="frame">
