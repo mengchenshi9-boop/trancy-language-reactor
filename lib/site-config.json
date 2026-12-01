@@ -138,6 +138,17 @@
       "navLabel": "插件推荐",
       "lastModified": "2026-11-29",
       "canonical": "/tuijian/"
+    },
+    {
+      "path": "/trancy-vs-language-reactor/",
+      "contentKey": "trancy-vs-language-reactor",
+      "role": "compare",
+      "title": "Trancy 和 Language Reactor 对比：价格、额度与平台支持怎么选",
+      "description": "Trancy 和 Language Reactor 怎么选？本页用带核验日期与来源的中立对比表，逐格对比两款双语字幕插件的价格、免费额度、平台支持与 AI 字幕转写，再用换算器算出你自己的月成本，得出装哪款、买哪档。未核验的格子一律写「以官网为准」。",
+      "index": true,
+      "navLabel": "Trancy vs Language Reactor",
+      "lastModified": "2026-12-01",
+      "canonical": "/trancy-vs-language-reactor/"
     }
   ],
   "nav": [
@@ -148,6 +159,10 @@
     {
       "label": "插件推荐",
       "href": "/tuijian/"
+    },
+    {
+      "label": "Trancy vs Language Reactor",
+      "href": "/trancy-vs-language-reactor/"
     },
     {
       "label": "隐私政策",
@@ -932,6 +947,10 @@
         {
           "label": "插件推荐",
           "href": "/tuijian/"
+        },
+        {
+          "label": "Trancy vs Language Reactor",
+          "href": "/trancy-vs-language-reactor/"
         },
         {
           "label": "五款扩展对比",

@@ -9,6 +9,7 @@ import ContactPage from "./ContactPage";
 import PrivacyPage from "./PrivacyPage";
 import TermsPage from "./TermsPage";
 import TuijianPage from "./TuijianPage";
+import TrancyVsLanguageReactorPage from "./TrancyVsLanguageReactorPage";
 
 // AUTO-COMPOSED by the per-route native authoring pass — entries are
 // merged per route from each accepted patch; hand edits are overwritten.
@@ -26,5 +27,6 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/privacy/": PrivacyPage,
   "/terms/": TermsPage,
   "/tuijian/": TuijianPage,
+  "/trancy-vs-language-reactor/": TrancyVsLanguageReactorPage,
 };
 
