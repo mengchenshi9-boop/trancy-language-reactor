@@ -4,6 +4,7 @@ import QuotaCalculator from "./QuotaCalculator";
 import { uiStringsFor } from "../../lib/ui-strings";
 import type { PageSection } from "../../lib/content";
 import { renderInline } from "../../lib/inline";
+import { EvidenceFigures } from "./EvidenceFigures";
 
 // 插件推荐（/tuijian/）。同一套配方，不新增外观：深墨绿舞台上排标题两行
 // （主行 + 字幕式副行）、一句导语、额度换算器白卡，右侧核验照片出血到地带右缘；
@@ -106,6 +107,12 @@ export default function TuijianPage({ route, content, config }: NativeRouteProps
                 ? <div className="cta-row">{renderCtas(content.ctas)}</div>
                 : null}
               <SectionCards section={section} />
+              {section.id === "verified-candidates" ? (
+                <EvidenceFigures
+                  ids={["trancy", "languageReactor", "readFrog", "linglass", "immersive"]}
+                  note="以上候选的官方页截图取于 2026-12-03，存于本站、不热链；商标与页面内容归各自权利人所有。"
+                />
+              ) : null}
             </div>
           </section>
         ))}

@@ -166,7 +166,13 @@ body{font-size:16px}
 .cue-verdict{font-size:14px;color:var(--secondary);flex:1 1 auto;margin-right:12px;min-width:0}
 .tool-card .cue-cost{font-size:14px}
 .tool-card .cue-track{height:6px;margin-top:6px}
-.tool-note{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-top:8px}
+.tool-note{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-top:10px;border-top:1px solid var(--track);padding-top:10px}
+.tool-card .derivation{font-size:13px;line-height:1.6;color:var(--secondary);margin:-4px 0 10px}
+.evidence-intro{font-size:13px;line-height:1.7;color:var(--secondary);margin:14px 0 10px}
+.evidence-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.evidence-grid figure{margin:0;background:var(--surface);border:1px solid var(--track);border-radius:var(--radius-lg);overflow:hidden}
+.evidence-grid img{display:block;width:100%;height:auto}
+.evidence-grid figcaption{font-size:12.5px;line-height:1.6;color:var(--secondary);padding:8px 12px;border-top:1px solid var(--track)}
 .tool-card .alert{margin:0}
 .quiet{background:none;border:0;padding:0;color:var(--accent);text-decoration:underline;text-underline-offset:3px;cursor:pointer;font:inherit;font-size:14px;min-height:24px}
 .quiet:hover{color:#063C36}

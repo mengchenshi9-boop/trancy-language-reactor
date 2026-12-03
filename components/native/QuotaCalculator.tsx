@@ -359,6 +359,7 @@ export default function QuotaCalculator({ strings: t }: { strings: ToolStrings }
         {verdict ? (
           <>
             <p className="summary">{verdict.summary}</p>
+            <p className="derivation">{t.derivationNote}</p>
             {verdict.tracks.map((track) => (
               <div className={track.over ? "cue is-over" : "cue"} key={track.name}>
                 <div className="cue-head">

@@ -85,6 +85,136 @@
     "height": 256,
     "variants": []
   },
+  "/images/evidence/immersivetranslate-pricing-2026-12-03.jpg": {
+    "width": 1280,
+    "height": 800,
+    "variants": [
+      {
+        "src": "/images/derived/evidence/immersivetranslate-pricing-2026-12-03.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/evidence/immersivetranslate-pricing-2026-12-03.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/evidence/immersivetranslate-pricing-2026-12-03.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/evidence/immersivetranslate-pricing-2026-12-03.w960.webp",
+        "width": 960,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/evidence/language-reactor-store-2026-12-03.jpg": {
+    "width": 1280,
+    "height": 800,
+    "variants": [
+      {
+        "src": "/images/derived/evidence/language-reactor-store-2026-12-03.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/evidence/language-reactor-store-2026-12-03.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/evidence/language-reactor-store-2026-12-03.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/evidence/language-reactor-store-2026-12-03.w960.webp",
+        "width": 960,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/evidence/linglass-home-2026-12-03.jpg": {
+    "width": 1280,
+    "height": 800,
+    "variants": [
+      {
+        "src": "/images/derived/evidence/linglass-home-2026-12-03.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/evidence/linglass-home-2026-12-03.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/evidence/linglass-home-2026-12-03.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/evidence/linglass-home-2026-12-03.w960.webp",
+        "width": 960,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/evidence/readfrog-pricing-2026-12-03.jpg": {
+    "width": 1280,
+    "height": 800,
+    "variants": [
+      {
+        "src": "/images/derived/evidence/readfrog-pricing-2026-12-03.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/evidence/readfrog-pricing-2026-12-03.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/evidence/readfrog-pricing-2026-12-03.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/evidence/readfrog-pricing-2026-12-03.w960.webp",
+        "width": 960,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/evidence/trancy-pricing-2026-12-03.jpg": {
+    "width": 1280,
+    "height": 800,
+    "variants": [
+      {
+        "src": "/images/derived/evidence/trancy-pricing-2026-12-03.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/evidence/trancy-pricing-2026-12-03.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/evidence/trancy-pricing-2026-12-03.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/evidence/trancy-pricing-2026-12-03.w960.webp",
+        "width": 960,
+        "format": "webp"
+      }
+    ]
+  },
   "/images/faq-phone-earbuds.jpg": {
     "width": 1040,
     "height": 1300,

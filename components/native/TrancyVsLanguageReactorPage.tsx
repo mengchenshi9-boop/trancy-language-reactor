@@ -3,6 +3,7 @@ import { SiteHeader, SiteFooter } from "../site/SiteChrome";
 import { uiStringsFor } from "../../lib/ui-strings";
 import type { PageSection } from "../../lib/content";
 import { renderInline } from "../../lib/inline";
+import { EvidenceFigures } from "./EvidenceFigures";
 
 // Trancy 和 Language Reactor 对比（/trancy-vs-language-reactor/）。与 /tuijian/
 // 同一套配方，不新增外观：深墨绿舞台上标题加一句导语，右侧同一张核验照片出血到
@@ -92,6 +93,12 @@ export default function TrancyVsLanguageReactorPage({ route, content, config }: 
                 ? <div className="cta-row">{renderCtas(content.ctas)}</div>
                 : null}
               <SectionCards section={section} />
+              {section.id === "comparison-table" ? (
+                <EvidenceFigures
+                  ids={["trancy", "languageReactor"]}
+                  note="对比表两侧来源页的截图取于 2026-12-03，存于本站、不热链；商标与页面内容归各自权利人所有。"
+                />
+              ) : null}
             </div>
           </section>
         ))}

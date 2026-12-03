@@ -24,6 +24,7 @@ export type ToolStrings = {
   resultLabel: string;
   privacyNote: string;
   summaryTemplate: string;
+  derivationNote: string;
   freeOk: string;
   proOk: string;
   ultraOk: string;
@@ -100,6 +101,7 @@ const zh: SiteStrings = {
     privacyNote: "三个数字只在这个浏览器里参与计算，不上传、不保存，刷新即清空。",
     // Fixed format from the tool spec: 「你每月约 {minutes} 分钟字幕时长（{videos} 条视频、{pdf} 页 PDF）。已知价格里最省的是 {name}（{price}）。」
     summaryTemplate: "你每月约 {minutes} 分钟字幕时长（{videos} 条视频、{pdf} 页 PDF）。已知价格里最省的是 {name}（{price}）。",
+    derivationNote: "折算口径：每月条数 = 每周条数 × 52 ÷ 12；每月分钟 = 每周条数 × 每条分钟 × 52 ÷ 12；PDF 页数按月直填。",
     freeOk: "免费档够用",
     proOk: "Pro 档够用",
     ultraOk: "Ultra 档够用",
