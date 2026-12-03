@@ -143,11 +143,11 @@
       "path": "/trancy-vs-language-reactor/",
       "contentKey": "trancy-vs-language-reactor",
       "role": "compare",
-      "title": "Trancy 和 Language Reactor 对比：价格、额度与平台支持怎么选",
-      "description": "Trancy 和 Language Reactor 怎么选？本页用带核验日期与来源的中立对比表，逐格对比两款双语字幕插件的价格、免费额度、平台支持与 AI 字幕转写，再用换算器算出你自己的月成本，得出装哪款、买哪档。未核验的格子一律写「以官网为准」。",
+      "title": "Trancy Language Reactor 对比：价格、额度与平台支持怎么选",
+      "description": "Trancy Language Reactor 对比怎么选？本页用带核验日期与来源的中立对比表，逐格对比两款双语字幕插件的价格、免费额度、平台支持与 AI 字幕转写，再用换算器算出你自己的月成本，得出装哪款、买哪档。未核验的格子一律写「以官网为准」。",
       "index": true,
       "navLabel": "Trancy vs Language Reactor",
-      "lastModified": "2026-12-01",
+      "lastModified": "2026-12-03",
       "canonical": "/trancy-vs-language-reactor/"
     }
   ],
@@ -989,6 +989,7 @@
     }
   ],
   "footerNote": "本站由站主个人独立运营，不收费，与 Trancy、Language Reactor、Read Frog、Linglass、沉浸式翻译及各流媒体平台均无隶属、赞助或合作关系；全部价格与额度按页面标注的核验日期（2026-11-28）取自各家官方页面，换算结果只是额度上限的横向对比，不构成购买建议，付款前请以官网当日数字为准。",
+  "attribution": false,
   "analyticsTags": {
     "ga4": "G-2KF4WW25Z5"
   }
