@@ -41,27 +41,27 @@
     {
       "id": "verified-candidates",
       "title": "候选名单：只写已核验事实",
-      "body": "下面每一条都来自站内已核验记录；价格或额度未在本轮读出的，直接写「以官网为准」，不补数字。每条末尾的「来源」链接指向该产品的官网或应用商店页，即首页对比表各格数字的原始出处。",
+      "body": "下面每一条都来自站内已核验记录，核验日期均为 2026-11-28；价格或额度未在本轮读出的，直接写「以官网为准」，不补数字。各条数字的原始出处，即首页对比表对应格子的来源：[Trancy 官网价格页](https://www.trancy.org/pricing)、[Language Reactor 的 Chrome 应用商店页](https://chromewebstore.google.com/detail/language-reactor/hoombieeljmmljlkjmnheibnpciblicm)、[Read Frog 官网价格页](https://readfrog.app/en/pricing)、[Linglass 官网](https://linglass.app/)、[沉浸式翻译官网价格页](https://immersivetranslate.com/pricing)。",
       "items": [
         {
           "title": "Trancy",
-          "body": "在售两档付费会员（Premium 与 Premium + Advanced AI），付费档带 3 天试用；卖点是 AI 转写与双语 PDF。价格数字本轮未读出，写「以官网为准」。核验日期 2026-11-28；来源：[Trancy 官网价格页](https://www.trancy.org/pricing)。"
+          "body": "在售两档付费会员（Premium 与 Premium + Advanced AI），付费档带 3 天试用；卖点是 AI 转写与双语 PDF。价格数字本轮未读出，写「以官网为准」。"
         },
         {
           "title": "Language Reactor",
-          "body": "Chrome 商店约 200 万用户，页面标注内购，但价格未核验，写「以官网为准」。核验日期 2026-11-28；来源：[Language Reactor 的 Chrome 应用商店页](https://chromewebstore.google.com/detail/language-reactor/hoombieeljmmljlkjmnheibnpciblicm)。"
+          "body": "Chrome 商店约 200 万用户，页面标注内购，但价格未核验，写「以官网为准」。"
         },
         {
           "title": "陪读蛙 Read Frog",
-          "body": "Pro 折合 2.50 美元/月（年付 30 美元），Ultra 5.83 美元/月。核验日期 2026-11-28；来源：[Read Frog 官网价格页](https://readfrog.app/en/pricing)。"
+          "body": "Pro 折合 2.50 美元/月（年付 30 美元），Ultra 5.83 美元/月。"
         },
         {
           "title": "Linglass",
-          "body": "Premium 7.99 美元/月。核验日期 2026-11-28；来源：[Linglass 官网](https://linglass.app/)。"
+          "body": "Premium 7.99 美元/月。"
         },
         {
           "title": "沉浸式翻译",
-          "body": "按站内已核验信息列入候选，具体档位与免费额度见首页对比表对应格子（核验日期 2026-11-28）；来源：[沉浸式翻译官网价格页](https://immersivetranslate.com/pricing)。"
+          "body": "按站内已核验信息列入候选，具体档位与免费额度见首页对比表对应格子。"
         }
       ]
     },
@@ -125,7 +125,7 @@
     },
     {
       "question": "Trancy 和 Language Reactor 到底选哪个？",
-      "answer": "用主要用途分流：读 PDF 多、需要 AI 转写与双语 PDF，选 Trancy；看剧多、先看平台支持与字幕阅读体验，选 Language Reactor。两者价格都未核验，以官网为准；再用预算和翻译强度复核。要看两款头部扩展的逐格对比（价格、额度、平台支持与 AI 转写），单独成页：[Trancy 和 Language Reactor 对比](/trancy-vs-language-reactor/)。"
+      "answer": "用主要用途分流：读 PDF 多、需要 AI 转写与双语 PDF，选 Trancy；看剧多，选 Language Reactor。两者价格都未核验，以官网为准；再用预算和翻译强度复核。要看两款头部扩展的逐格对比（价格、额度、平台支持与 AI 转写），单独成页：[Trancy 和 Language Reactor 对比](/trancy-vs-language-reactor/)。"
     },
     {
       "question": "手机和平板上能不能做双语字幕？",
