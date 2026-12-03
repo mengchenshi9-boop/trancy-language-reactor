@@ -149,6 +149,50 @@
       "navLabel": "Trancy vs Language Reactor",
       "lastModified": "2026-12-03",
       "canonical": "/trancy-vs-language-reactor/"
+    },
+    {
+      "path": "/about/",
+      "contentKey": "about",
+      "role": "content",
+      "title": "关于本站：独立立场与利益声明",
+      "description": "本站由站主个人独立运营：不收费、不从任何扩展厂商收钱换排名、不替厂商做担保；利益声明如实写明当前没有联盟链接与返佣，将来接入会先在本页公告。",
+      "index": true,
+      "navLabel": "关于本站",
+      "lastModified": "2026-12-03",
+      "canonical": "/about/"
+    },
+    {
+      "path": "/methodology/",
+      "contentKey": "methodology",
+      "role": "content",
+      "title": "数据核验方法：每个格子怎么来、何时复核",
+      "description": "对比表每个价格、额度格子的取数方法：来源只认厂商官网当页与应用商店页，每格标注核验日期，每 30 天重核一轮，未核验一律写「以官网为准」，发现错误走联系与更正页修正。",
+      "index": true,
+      "navLabel": "数据核验方法",
+      "lastModified": "2026-12-03",
+      "canonical": "/methodology/"
+    },
+    {
+      "path": "/updates/",
+      "contentKey": "updates",
+      "role": "content",
+      "title": "核验更新日志：价格与额度变化记录",
+      "description": "对比表价格与额度的核验记录：2026-11-28 首轮五款核验上线；2026-12-03 Trancy 官网复核并把逐项额度写入对比页；此后每 30 天重核，有变化就追加一条。",
+      "index": true,
+      "navLabel": "核验更新日志",
+      "lastModified": "2026-12-03",
+      "canonical": "/updates/"
+    },
+    {
+      "path": "/kuozhan/",
+      "contentKey": "kuozhan",
+      "role": "content",
+      "title": "双语字幕扩展档案库：价格、额度与平台支持",
+      "description": "五款已核验双语字幕扩展的逐款档案：会员起价、免费额度要点、平台支持、核验日期与来源链接，数字与首页对比表一致；InterSub、Dualsub、BilingualTube 三款待核验，不编数字。",
+      "index": true,
+      "navLabel": "扩展档案库",
+      "lastModified": "2026-12-03",
+      "canonical": "/kuozhan/"
     }
   ],
   "nav": [
@@ -159,6 +203,10 @@
     {
       "label": "插件推荐",
       "href": "/tuijian/"
+    },
+    {
+      "label": "扩展档案库",
+      "href": "/kuozhan/"
     },
     {
       "label": "Trancy vs Language Reactor",
@@ -175,6 +223,10 @@
     {
       "label": "联系与更正",
       "href": "/contact/"
+    },
+    {
+      "label": "关于本站",
+      "href": "/about/"
     }
   ],
   "navGroups": [],
@@ -949,6 +1001,10 @@
           "href": "/tuijian/"
         },
         {
+          "label": "扩展档案库",
+          "href": "/kuozhan/"
+        },
+        {
           "label": "Trancy vs Language Reactor",
           "href": "/trancy-vs-language-reactor/"
         },
@@ -965,6 +1021,14 @@
           "href": "/#how-we-verify"
         },
         {
+          "label": "核验更新日志",
+          "href": "/updates/"
+        },
+        {
+          "label": "数据核验方法",
+          "href": "/methodology/"
+        },
+        {
           "label": "常见问题",
           "href": "/#faq"
         }
@@ -973,6 +1037,10 @@
     {
       "title": "关于本站",
       "links": [
+        {
+          "label": "关于本站",
+          "href": "/about/"
+        },
         {
           "label": "联系与更正",
           "href": "/contact/"

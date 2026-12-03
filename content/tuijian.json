@@ -2,7 +2,7 @@
   "title": "双语字幕插件推荐：按你的用法选出该装哪款",
   "description": "按你的用法推荐双语字幕插件：看剧、读 PDF、翻译强度与预算四项输入给出该装哪款、买哪档，候选含 Trancy、Language Reactor、陪读蛙与 Linglass，价格与免费额度标核验日期与来源。",
   "h1": "双语字幕插件推荐：按你的用法算出该装哪款",
-  "heroText": "先按四项输入决定装哪款、买哪档：主要用途是看剧还是读 PDF、常用平台、需要的翻译强度、每月预算。答案只来自站内已核验的候选名单与额度换算，不新增任何需要后端的功能；未核验的价格写「以官网为准」。",
+  "heroText": "先按四项输入决定装哪款、买哪档，答案只来自站内已核验的候选名单与额度换算，不新增任何需要后端的功能。",
   "ctas": [
     {
       "label": "用额度换算器算每月成本",
@@ -18,7 +18,7 @@
     {
       "id": "four-inputs",
       "title": "先定四项输入，再选装哪款、买哪档",
-      "body": "把选择拆成四个输入：主要用途、常用平台、翻译强度、每月预算。四项确定后，按场景给答案，再用已核验候选与额度换算复核。",
+      "body": "把选择拆成四个输入，每项各筛掉一批候选；四项定完，按场景给答案，再用已核验候选与额度换算复核。",
       "items": [
         {
           "title": "主要用途",
@@ -34,34 +34,34 @@
         },
         {
           "title": "每月预算",
-          "body": "愿意付多少月费。预算敏感时先看免费额度边界与升级触发点，再决定档位。"
+          "body": "愿意付多少月费。预算敏感时，先用换算器把候选档位算成自己的每月成本，再决定档位。"
         }
       ]
     },
     {
       "id": "verified-candidates",
       "title": "候选名单：只写已核验事实",
-      "body": "下面每一条都来自站内已核验记录；价格或额度未在本轮读出的，直接写「以官网为准」，不补数字。每条末尾的「来源」链接指向该产品的官网或应用商店页，即首页对比表各格数字的原始出处。",
+      "body": "下面每条都来自站内已核验记录，核验日期统一为 2026-11-28；价格或额度未在本轮读出的，一律写「以官网为准」，不补数字。每条末尾的「来源」链接指向该产品的官网或应用商店页，即首页对比表各格数字的原始出处；逐款档案卡见[扩展档案库](/kuozhan/)。",
       "items": [
         {
           "title": "Trancy",
-          "body": "在售两档付费会员（Premium 与 Premium + Advanced AI），付费档带 3 天试用；卖点是 AI 转写与双语 PDF。价格数字本轮未读出，写「以官网为准」。核验日期 2026-11-28；来源：[Trancy 官网价格页](https://www.trancy.org/pricing)。"
+          "body": "在售两档付费会员（Premium 与 Premium + Advanced AI），付费档带 3 天试用；卖点是 AI 转写与双语 PDF。价格数字本轮未读出。来源：[Trancy 官网价格页](https://www.trancy.org/pricing)。"
         },
         {
           "title": "Language Reactor",
-          "body": "Chrome 商店约 200 万用户，页面标注内购，但价格未核验，写「以官网为准」。核验日期 2026-11-28；来源：[Language Reactor 的 Chrome 应用商店页](https://chromewebstore.google.com/detail/language-reactor/hoombieeljmmljlkjmnheibnpciblicm)。"
+          "body": "Chrome 商店约 200 万用户，页面标注内购，价格本轮未读出。来源：[Language Reactor 的 Chrome 应用商店页](https://chromewebstore.google.com/detail/language-reactor/hoombieeljmmljlkjmnheibnpciblicm)。"
         },
         {
           "title": "陪读蛙 Read Frog",
-          "body": "Pro 折合 2.50 美元/月（年付 30 美元），Ultra 5.83 美元/月。核验日期 2026-11-28；来源：[Read Frog 官网价格页](https://readfrog.app/en/pricing)。"
+          "body": "Pro 折合 2.50 美元/月（年付 30 美元），Ultra 5.83 美元/月。来源：[Read Frog 官网价格页](https://readfrog.app/en/pricing)。"
         },
         {
           "title": "Linglass",
-          "body": "Premium 7.99 美元/月。核验日期 2026-11-28；来源：[Linglass 官网](https://linglass.app/)。"
+          "body": "Premium 7.99 美元/月。来源：[Linglass 官网](https://linglass.app/)。"
         },
         {
           "title": "沉浸式翻译",
-          "body": "按站内已核验信息列入候选，具体档位与免费额度见首页对比表对应格子（核验日期 2026-11-28）；来源：[沉浸式翻译官网价格页](https://immersivetranslate.com/pricing)。"
+          "body": "按站内已核验信息列入候选，具体档位与免费额度见首页对比表对应格子。来源：[沉浸式翻译官网价格页](https://immersivetranslate.com/pricing)。"
         }
       ]
     },
@@ -84,7 +84,7 @@
         },
         {
           "title": "预算敏感",
-          "body": "先看免费额度边界与升级触发点。候选里陪读蛙 Pro 是低价参照，Linglass Premium 是更高预算参照；未核验价格以官网为准。别为用不上的功能付月费。"
+          "body": "先看免费额度边界与升级触发点：免费档覆盖你常看平台、字幕阅读够用、翻译强度不超免费档就先用；一旦需要双语 PDF、AI 转写或更高额度再升档。候选里陪读蛙 Pro 是低价参照，Linglass Premium 是更高预算参照。别为用不上的功能付月费。"
         }
       ]
     },
@@ -110,7 +110,7 @@
     {
       "id": "verification",
       "title": "每个价格和额度都带核验日期与来源",
-      "body": "本站给每个价格、额度格子标核验日期（2026-11-28）和来源链接；未核验的格子直接写「以官网为准」。重核节奏是每 30 天一轮，发现错误即改，更正记录放在[联系与更正](/contact/)。"
+      "body": "格子什么时候复核、错了怎么改：逐格的取数与标注规则见[数据核验方法](/methodology/)，每轮的变化与更正记录在[核验更新日志](/updates/)，纠错来信走[联系与更正](/contact/)。"
     },
     {
       "id": "next-step",
@@ -121,19 +121,19 @@
   "faq": [
     {
       "question": "免费档够不够用？",
-      "answer": "看免费额度边界和升级触发点：只覆盖你常看平台、字幕阅读够用、翻译强度不超免费档，就先用免费档；一旦需要双语 PDF、AI 转写或更高额度，再升级。具体额度以各候选官网为准，站内对比表标核验日期。"
+      "answer": "把你的用量填进首页额度换算器：它会告诉你免费额度够不够、哪档最省。具体额度见候选名单与首页对比表。"
     },
     {
       "question": "Trancy 和 Language Reactor 到底选哪个？",
-      "answer": "用主要用途分流：读 PDF 多、需要 AI 转写与双语 PDF，选 Trancy；看剧多、先看平台支持与字幕阅读体验，选 Language Reactor。两者价格都未核验，以官网为准；再用预算和翻译强度复核。要看两款头部扩展的逐格对比（价格、额度、平台支持与 AI 转写），单独成页：[Trancy 和 Language Reactor 对比](/trancy-vs-language-reactor/)。"
+      "answer": "用主要用途分流：读 PDF 多、需要 AI 转写与双语 PDF，选 Trancy；看剧多选 Language Reactor，理由见上方四项输入。再按预算和翻译强度复核。要看两款头部扩展的逐格对比（价格、额度、平台支持与 AI 转写），单独成页：[Trancy 和 Language Reactor 对比](/trancy-vs-language-reactor/)。"
     },
     {
       "question": "手机和平板上能不能做双语字幕？",
-      "answer": "先查候选在对应设备上的支持情况，再决定是否订阅；站内对比表只写已核验项，未核验的以官网为准。没确认平台支持前，不要先买年付。"
+      "answer": "先查候选在对应设备上的支持情况，再决定是否订阅。没确认平台支持前，不要先买年付。"
     },
     {
       "question": "数据多久更新一次？",
-      "answer": "每 30 天重核一轮，有错即改；更正与重核记录在[联系与更正](/contact/)。"
+      "answer": "每 30 天重核一轮，有错即改；规则见[数据核验方法](/methodology/)，每轮的记录见[核验更新日志](/updates/)。"
     }
   ]
 }

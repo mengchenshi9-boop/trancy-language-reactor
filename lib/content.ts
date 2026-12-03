@@ -72,6 +72,8 @@ export type PageSection = {
     platforms: string;
     pricing: string;
   }[];
+  /** One-line provenance stamp for archive cards (核验日期 · 复核状态). */
+  meta?: string;
 };
 
 export type PageContent = {

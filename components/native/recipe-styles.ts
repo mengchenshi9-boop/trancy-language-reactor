@@ -232,11 +232,32 @@ body{font-size:16px}
 .aside-item{margin:0 0 var(--space-3)}
 .aside-item h3{font-size:17px;margin:0 0 6px}
 
+/* ---- 关于本站 / 数据核验方法 / 核验更新日志 / 扩展档案库 ---- */
+/* 四张新页沿用法律页的 .doc 阅读栏，只补各自需要的东西：导语、日志条目的
+   左侧日期线、档案卡网格，以及换算器的三条算式与结果表的收尾标记。 */
+.doc-lede{font-size:16px;line-height:1.75;margin:0 0 var(--space-5)}
+.doc .log-entry{border-left:3px solid var(--track);padding-left:var(--space-4);margin:0 0 var(--space-5)}
+.doc .log-entry h2{margin:0 0 var(--space-2)}
+.archive-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-4);margin:0 0 var(--space-5)}
+.doc .archive-card{margin:0}
+.archive-card{background:var(--surface);border:1px solid var(--track);border-radius:var(--radius-md);padding:var(--space-4)}
+.archive-card h2{margin:0 0 4px;font-size:17px;line-height:1.4}
+.archive-meta{margin:0 0 var(--space-2);font-size:13px;color:var(--secondary)}
+.archive-card p{margin:0;font-size:14.5px;line-height:1.7}
+.pending-items{margin:0;padding-left:20px;display:grid;gap:10px;font-size:15px;line-height:1.7}
+.doc-cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.doc-cta .btn{width:auto}
+.calc-steps{background:var(--tone-step);border-radius:var(--radius-md);padding:12px 16px;margin:12px 0 16px}
+.calc-steps h3{margin:0 0 6px;font-size:13px;font-weight:600;color:var(--secondary)}
+.calc-steps ul{margin:0;padding-left:18px;display:grid;gap:4px;font-size:13.5px;line-height:1.65}
+.result-end{border-top:2px solid var(--track);margin:16px 0 0;padding-top:10px;text-align:center;font-size:13px;color:var(--secondary)}
+
 /* ---- responsive additions ---- */
 @media (max-width:900px){
 .grid-7-5{grid-template-columns:minmax(0,1fr)}
 .items-grid{grid-template-columns:minmax(0,1fr)}
 .contact-grid{grid-template-columns:minmax(0,1fr)}
+.archive-grid{grid-template-columns:minmax(0,1fr)}
 .stage{padding:40px 0}
 .cmp{display:block}
 .cmp caption{display:block;margin-bottom:var(--space-3)}

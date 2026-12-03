@@ -37,6 +37,11 @@ export type ToolStrings = {
   costFree: string;
   usdPerMonth: string;
   usdPerYear: string;
+  calcHeading: string;
+  calcVideosStep: string;
+  calcMinutesStep: string;
+  calcPdfStep: string;
+  rowsEndLabel: string;
 };
 
 /** The contact form on /contact/. */
@@ -113,6 +118,11 @@ const zh: SiteStrings = {
     costFree: "0 美元",
     usdPerMonth: "{n} 美元/月",
     usdPerYear: "{n} 美元/年",
+    calcHeading: "这三个数怎么算出来的",
+    calcVideosStep: "每月视频条数：每周 {v} 条 × 52 周 ÷ 12 ≈ {n} 条",
+    calcMinutesStep: "每月字幕分钟数：每周 {v} 条 × 每条 {m} 分钟 × 52 周 ÷ 12 ≈ {n} 分钟",
+    calcPdfStep: "PDF 页数按月填写，不换算，直接进对比",
+    rowsEndLabel: "表格到此为止 · 共 {n} 行结论",
   },
   contact: {
     formHeading: "寄给站长",

@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState, type FormEvent } from "react";
+import { useCallback, useEffect, useRef, useState, type FormEvent } from "react";
 import type { ToolStrings } from "../../lib/ui-strings";
 import { downloadResultPdf } from "../../lib/result-pdf";
 import { trackEvent, trackEventOnce } from "../site/EventBeacon";
@@ -32,6 +32,23 @@ type Verdict = {
 
 type FieldId = "videos" | "minutes" | "pdf";
 type Parsed = { ok: true; value: number } | { ok: false; message: string };
+
+// One calculate press is one job, recorded so the site can report tool_job
+// once per job at the visitor's first action on the finished result or the
+// failure. Only the tool's own scalars go out (outcome, reason, time to
+// result, the computed monthly load) — never the raw values the visitor
+// typed.
+type JobRecord = {
+  startedAt: number;
+  outcome: "ok" | "error";
+  reason?: string;
+  ms: number;
+  signature: string;
+  videos?: number;
+  minutes?: number;
+  pdf?: number;
+  reported: boolean;
+};
 
 const TIER = {
   readFrogPro: { limit: 300, price: "2.50", monthly: 2.5 },
@@ -66,6 +83,38 @@ export default function QuotaCalculator({ strings: t }: { strings: ToolStrings }
   const videosRef = useRef<HTMLInputElement>(null);
   const minutesRef = useRef<HTMLInputElement>(null);
   const pdfRef = useRef<HTMLInputElement>(null);
+  const jobRef = useRef<JobRecord | null>(null);
+
+  // The next-action funnel fact: report tool_job once per job at the
+  // visitor's first action after the result or the failure — a second press
+  // (retry when the inputs are unchanged, adjust when they changed), the PDF
+  // export (download), the clear button (another) or leaving the page
+  // (leave, from pagehide with sendBeacon). Nothing here blocks the tool.
+  const reportJob = useCallback((next: "retry" | "adjust" | "download" | "another" | "leave") => {
+    const job = jobRef.current;
+    if (!job || job.reported) return;
+    job.reported = true;
+    const props: Record<string, unknown> = {
+      tool: "quota-calculator",
+      next,
+      outcome: job.outcome,
+      ms: job.ms,
+      lane: "device",
+    };
+    if (job.reason) props.reason = job.reason;
+    if (job.videos !== undefined) {
+      props.monthly_videos = job.videos;
+      props.monthly_minutes = job.minutes;
+      props.monthly_pdf = job.pdf;
+    }
+    trackEvent("tool_job", props);
+  }, []);
+
+  useEffect(() => {
+    const onHide = () => reportJob("leave");
+    window.addEventListener("pagehide", onHide);
+    return () => window.removeEventListener("pagehide", onHide);
+  }, [reportJob]);
 
   // The tracks grow from 0 to their real share the moment the result lands
   // (420ms transition in the recipe sheet); prefers-reduced-motion shows
@@ -171,6 +220,11 @@ export default function QuotaCalculator({ strings: t }: { strings: ToolStrings }
 
   function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
+    const signature = `${videos.trim()}|${minutes.trim()}|${pdf.trim()}`;
+    if (jobRef.current && !jobRef.current.reported) {
+      reportJob(signature === jobRef.current.signature ? "retry" : "adjust");
+    }
+    jobRef.current = { startedAt: performance.now(), outcome: "error", ms: 0, signature, reported: false };
     const v = readNumber(videos, t.videosError);
     const m = readNumber(minutes, t.minutesError);
     const p = readNumber(pdf, t.pdfError);
@@ -190,6 +244,10 @@ export default function QuotaCalculator({ strings: t }: { strings: ToolStrings }
       const invalidInput = [v, m, p].some(
         (result, i) => !result.ok && [videos, minutes, pdf][i].trim() !== "",
       );
+      if (jobRef.current) {
+        jobRef.current.reason = invalidInput ? "invalid_input" : "missing_input";
+        jobRef.current.ms = Math.max(1, Math.round(performance.now() - jobRef.current.startedAt));
+      }
       trackEvent("task_error", {
         tool: "quota-calculator",
         reason: invalidInput ? "invalid_input" : "missing_input",
@@ -202,7 +260,17 @@ export default function QuotaCalculator({ strings: t }: { strings: ToolStrings }
     setError(null);
     setErrFields(new Set());
     setState("success");
-    setVerdict(compute(v.value, m.value, p.value));
+    const result = compute(v.value, m.value, p.value);
+    if (jobRef.current) {
+      jobRef.current.outcome = "ok";
+      jobRef.current.ms = Math.max(1, Math.round(performance.now() - jobRef.current.startedAt));
+      // Three numeric traits of the tool's own (≤4 allowed): the monthly load
+      // the job computed, not the numbers the visitor typed.
+      jobRef.current.videos = result.videos;
+      jobRef.current.minutes = result.minutes;
+      jobRef.current.pdf = result.pdf;
+    }
+    setVerdict(result);
   }
 
   // The site's own event record: a start the first time a visitor touches the
@@ -224,6 +292,7 @@ export default function QuotaCalculator({ strings: t }: { strings: ToolStrings }
 
   function exportPdf() {
     if (!verdict) return;
+    reportJob("download");
     trackEvent("export", { tool: "quota-calculator", format: "pdf" });
     try {
       downloadResultPdf({
@@ -241,6 +310,7 @@ export default function QuotaCalculator({ strings: t }: { strings: ToolStrings }
   }
 
   function reset() {
+    reportJob("another");
     setVideos(DEFAULTS.videos);
     setMinutes(DEFAULTS.minutes);
     setPdf(DEFAULTS.pdf);
@@ -359,6 +429,19 @@ export default function QuotaCalculator({ strings: t }: { strings: ToolStrings }
         {verdict ? (
           <>
             <p className="summary">{verdict.summary}</p>
+            <div className="calc-steps">
+              <h3>{t.calcHeading}</h3>
+              <ul>
+                <li>{t.calcVideosStep.replace("{v}", videos.trim()).replace("{n}", String(verdict.videos))}</li>
+                <li>
+                  {t.calcMinutesStep
+                    .replace("{v}", videos.trim())
+                    .replace("{m}", minutes.trim())
+                    .replace("{n}", String(verdict.minutes))}
+                </li>
+                <li>{t.calcPdfStep}</li>
+              </ul>
+            </div>
             {verdict.tracks.map((track) => (
               <div className={track.over ? "cue is-over" : "cue"} key={track.name}>
                 <div className="cue-head">
@@ -376,6 +459,7 @@ export default function QuotaCalculator({ strings: t }: { strings: ToolStrings }
                 ) : null}
               </div>
             ))}
+            <p className="result-end">{t.rowsEndLabel.replace("{n}", String(verdict.tracks.length))}</p>
             <div className="tool-note">
               <button type="button" className="quiet" onClick={exportPdf}>
                 {t.exportLabel}
