@@ -1,6 +1,6 @@
 {
-  "title": "Trancy 和 Language Reactor 对比：价格、额度与平台支持怎么选",
-  "description": "Trancy 和 Language Reactor 怎么选？本页用带核验日期与来源的中立对比表，逐格对比两款双语字幕插件的价格、免费额度、平台支持与 AI 字幕转写，再用换算器算出你自己的月成本，得出装哪款、买哪档。未核验的格子一律写「以官网为准」。",
+  "title": "Trancy Language Reactor 对比：价格、额度与平台支持怎么选",
+  "description": "Trancy Language Reactor 对比怎么选？本页用带核验日期与来源的中立对比表，逐格对比两款双语字幕插件的价格、免费额度、平台支持与 AI 字幕转写，再用换算器算出你自己的月成本，得出装哪款、买哪档。未核验的格子一律写「以官网为准」。",
   "h1": "Trancy 和 Language Reactor 对比：装哪款、买哪档",
   "heroText": "结论先行：主要在 YouTube 看剧、先要字幕阅读体验的，先装 Language Reactor 试；需要 AI 字幕转写或双语 PDF 的，选 Trancy；预算敏感的从免费档起步，别为用不上的功能付月费。装哪款由下方对比表决定，买哪档由换算器算出你自己的月成本决定。",
   "ctas": [
@@ -16,31 +16,31 @@
   ],
   "sections": [
     {
+      "body": "每个格子标注核验日期与来源，点来源即可回到官方页复核；本站每 30 天重核一轮，有错即改。Trancy 侧数据 2026-12-03 在官网价格页核验，Language Reactor 侧维持 2026-11-28 的核验；价格数字两轮均未在官方页面读出，格子写「以官网为准」，不补数字、不估算。",
       "id": "comparison-table",
-      "title": "对比表：逐格可追溯，未核验写「以官网为准」",
-      "body": "每个格子标注核验日期与来源，点来源即可回到官方页复核；本站每 30 天重核一轮，有错即改。价格数字本轮均未读出，格子直接写「以官网为准」，不补数字、不估算。核验日期 2026-11-28。",
       "items": [
         {
-          "title": "价格与档位",
-          "body": "Trancy：在售三档付费会员，付费档带 3 天试用；价格数字未核验，[以官网价格页为准](https://www.trancy.org/pricing)。Language Reactor：商店页标注内购，价格未核验，[以 Chrome 商店页为准](https://chromewebstore.google.com/detail/language-reactor/hoombieeljmmljlkjmnheibnpciblicm)。"
+          "body": "Trancy（2026-12-03 官网核验）：免费档、Premium、Premium+Advanced AI 三档，两个付费档均带 3 天免费试用、可随时取消；价格数字官网页面未读出，[以官网价格页为准](https://www.trancy.org/pricing)。Language Reactor：商店页标注内购，价格未核验，[以 Chrome 商店页为准](https://chromewebstore.google.com/detail/language-reactor/hoombieeljmmljlkjmnheibnpciblicm)。",
+          "title": "价格与档位"
         },
         {
-          "title": "用户规模",
-          "body": "Language Reactor 的 Chrome 商店页约 200 万用户；Trancy 用户数未核验，以官网为准。"
+          "body": "Trancy 官网自述超 100 万下载、80 万注册用户（2026-12-03 官网核验，厂商自报数字）；Language Reactor 的 Chrome 商店页约 200 万用户（2026-11-28 核验）。",
+          "title": "用户规模"
         },
         {
-          "title": "平台支持",
-          "body": "两款都面向 YouTube 与 Netflix 的看剧场景；各自在各平台、各浏览器上的具体覆盖范围未逐项核验，以官网为准。"
+          "body": "Trancy（2026-12-03 官网核验）：官网列出 YouTube、Netflix、HBO、Disney+、TED、Coursera、Udemy 等。Language Reactor：面向 YouTube 与 Netflix 的看剧场景，各平台具体覆盖未逐项核验，以官网为准。",
+          "title": "平台支持"
         },
         {
-          "title": "AI 字幕转写与额度规则",
-          "body": "Trancy 明确以 AI 转写为卖点；两款各自的转写额度、计费规则与升级触发点均未核验，以官网为准。"
+          "body": "Trancy（2026-12-03 官网核验）：Premium 每天可转写 40 条 YouTube 视频，Premium+Advanced AI 每天 60 条；PDF 双语翻译免费档每月 50 页、Premium 每月 2000 页、Advanced 每月 4000 页；Advanced 档另含每月 2000 万 tokens 的 AI 模型额度。Language Reactor 的转写额度未核验，以官网为准。",
+          "title": "AI 字幕转写与额度规则"
         },
         {
-          "title": "生词本与字幕导出",
-          "body": "两款是否带生词本、能否导出字幕，本轮未逐项核验，以官网为准；这两项不构成推荐结论的依据。"
+          "body": "Trancy（2026-12-03 官网核验）：免费档可收藏单词 100 个、句子 50 句，付费档起不限量；双语字幕下载免费档即不限量。Language Reactor 是否带生词本、能否导出字幕本轮未核验，以官网为准；这两项不构成推荐结论的依据。",
+          "title": "生词本与字幕导出"
         }
-      ]
+      ],
+      "title": "对比表：逐格可追溯，未核验写「以官网为准」"
     },
     {
       "id": "three-steps",
@@ -88,28 +88,32 @@
   ],
   "faq": [
     {
-      "question": "免费档够不够用？",
-      "answer": "看三点：免费档是否覆盖你常看的平台、字幕阅读是否够用、需不需要 AI 转写或双语 PDF。三点都在免费档范围内就先用免费档，一旦越界再升级，别提前付月费。"
+      "answer": "没有对所有人都成立的好，只有对你的用法成立的好。给一个换装前可以照做的两周试用法：先装一款正常用两周，记下没被满足的那类需求（字幕阅读、AI 转写、双语 PDF 或生词复习），再对照上方分叉点决定换另一款还是两款搭配用；两款能否同时安装、会不会互相冲突，未核验，以各自官网说明为准。价格与额度数字一律以官网为准。",
+      "question": "Trancy 和 Language Reactor 哪个好？"
     },
     {
-      "question": "升级触发点一般在哪？",
-      "answer": "通常是三类：免费转写或翻译额度用尽、需要导出或生词本这类进阶功能、换到免费档不覆盖的平台。触发哪一类，就只为那一类升档。"
+      "answer": "看三点：免费档是否覆盖你常看的平台、字幕阅读是否够用、需不需要 AI 转写或双语 PDF。三点都在免费档范围内就先用免费档，一旦越界再升级，别提前付月费。",
+      "question": "免费档够不够用？"
     },
     {
-      "question": "Language Reactor 的内购价格是多少？",
-      "answer": "本轮未核验到价格数字，不在此填数；以官网与 Chrome 商店页标注为准，来源链接在上方对比表的价格格。"
+      "answer": "通常是三类：免费转写或翻译额度用尽、需要导出或生词本这类进阶功能、换到免费档不覆盖的平台。触发哪一类，就只为那一类升档。",
+      "question": "升级触发点一般在哪？"
     },
     {
-      "question": "手机、平板上怎么用？",
-      "answer": "先在官网确认候选在你设备上的支持路径，再决定是否订阅；没确认平台支持前不要先买长周期档位。"
+      "answer": "本轮未核验到价格数字，不在此填数；以官网与 Chrome 商店页标注为准，来源链接在上方对比表的价格格。",
+      "question": "Language Reactor 的内购价格是多少？"
     },
     {
-      "question": "核验日期是什么时候？",
-      "answer": "就是对比表每个格子旁标注的日期，那是本轮数据的时间戳；来源链接指向官方页，可当场复核。"
+      "answer": "先在官网确认候选在你设备上的支持路径，再决定是否订阅；没确认平台支持前不要先买长周期档位。",
+      "question": "手机、平板上怎么用？"
     },
     {
-      "question": "数据过期了怎么办？",
-      "answer": "格子日期距今超过一轮重核周期，或发现与官网不符时，一律以官网为准，并通过[联系与更正](/contact/)页告诉我们，我们会重核并公示更正。"
+      "answer": "就是对比表每个格子旁标注的日期，那是本轮数据的时间戳；来源链接指向官方页，可当场复核。",
+      "question": "核验日期是什么时候？"
+    },
+    {
+      "answer": "格子日期距今超过一轮重核周期，或发现与官网不符时，一律以官网为准，并通过[联系与更正](/contact/)页告诉我们，我们会重核并公示更正。",
+      "question": "数据过期了怎么办？"
     }
   ]
 }
