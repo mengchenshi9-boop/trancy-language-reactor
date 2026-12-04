@@ -112,6 +112,10 @@ const assetPool = [
   { src: "/images/pool-cafe.jpg", alt: "桌面上的手机与耳机", cap: "pool-cafe：随身手机加耳机组合。", credit: "照片：Negative Space via Pexels（pool-cafe）" },
   { src: "/images/pool-commute.jpg", alt: "行驶车厢里看手机的双手", cap: "pool-commute：通勤路上的视频时间。", credit: "照片：GURYAN via Pexels（pool-commute）" },
   { src: "/images/pool-video.jpg", alt: "手机屏幕上正在播放的视频", cap: "pool-video：手机端双语字幕画面。", credit: "照片：GURYAN via Pexels（pool-video）" },
+  { src: "/images/pool-notebook.jpg", alt: "摊开的笔记本与笔尖", cap: "pool-notebook：逐句对照的翻译笔记。", credit: "照片：Negative Space via Pexels（pool-notebook）" },
+  { src: "/images/pool-night.jpg", alt: "夜晚书桌前的屏幕与键盘", cap: "pool-night：长时间观看学习的环境光。", credit: "照片：osama naser via Pexels（pool-night）" },
+  { src: "/images/pool-earbuds.jpg", alt: "耳机与手机并排放在桌面", cap: "pool-earbuds：随时开始字幕学习的小场景。", credit: "照片：Negative Space via Pexels（pool-earbuds）" },
+  { src: "/images/pool-screen.jpg", alt: "屏幕光下的侧影", cap: "pool-screen：切换字幕语言的观者侧影。", credit: "照片：osama naser via Pexels（pool-screen）" },
 ];
 
 export default function HomePage({ route, content, config }: NativeRouteProps) {
@@ -326,7 +330,7 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
               ))}
             </ul>
             <p className="asset-pool-credit">
-              五张画面都裁自站内已在用的 Pexels 免费商用原片，摄影师署名、授权链接与用途逐张登记在 /images/vision-manifest.json，统一核验日期 2026-11-28。
+              九张画面都裁自站内已在用的 Pexels 免费商用原片，摄影师署名、授权链接与用途逐张登记在 /images/vision-manifest.json，统一核验日期 2026-11-28。
             </p>
           </div>
         </section>
