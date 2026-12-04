@@ -153,6 +153,33 @@
       ]
     },
     {
+      "id": "asset-pool",
+      "title": "备用素材池：摘录与图片，均带来源",
+      "body": "这些卡片供编辑与核对直接取用：引用卡摘自各官网当页原文，图片卡附署名与出处，逐条带核验日期。",
+      "items": [
+        {
+          "title": "Read Frog 定价摘录",
+          "body": "「Pro 每月 300 分钟 AI 翻译额度，2.50 美元/月。」来源：[Read Frog 定价页](https://readfrog.app/en/pricing) · 核验 2026-11-28"
+        },
+        {
+          "title": "Trancy 会员摘录",
+          "body": "「免费 / Premium / Premium + Advanced AI 三档，付费档 3 天试用。」来源：[Trancy 定价页](https://www.trancy.org/pricing) · 核验 2026-11-28"
+        },
+        {
+          "title": "Linglass 定价摘录",
+          "body": "「Premium 7.99 美元/月或 59.99 美元/年；免费档每日 15 词翻译、每月 5 次语法讲解。」来源：[Linglass 官网](https://linglass.app/) · 核验 2026-12-03"
+        },
+        {
+          "title": "沉浸式翻译定价摘录",
+          "body": "「Pro 年付 119.88 美元（折合 9.99 美元/月）。」来源：[沉浸式翻译定价页](https://immersivetranslate.com/pricing) · 核验 2026-11-28"
+        },
+        {
+          "title": "Language Reactor 商店页摘录",
+          "body": "「Chrome 商店约 200 万用户，页面标注内购。」来源：[Chrome 应用商店页](https://chromewebstore.google.com/detail/language-reactor/hoombieeljmmljlkjmnheibnpciblicm) · 核验 2026-11-28"
+        }
+      ]
+    },
+    {
       "id": "how-we-verify",
       "title": "数字怎么核验",
       "body": "本站全部竞品事实由站主亲读官方页面获得，每格带核验日期，每 30 天重核一轮。过期格子占比低于 10% 是本站对自己的硬要求。逐格的取数与复核规则单独成页：[数据核验方法](/methodology/)，每轮的变化记录在[核验更新日志](/updates/)。",

@@ -146,6 +146,58 @@
     "height": 96,
     "variants": []
   },
+  "/images/pool-couch.jpg": {
+    "width": 1200,
+    "height": 800,
+    "variants": [
+      {
+        "src": "/images/derived/pool-couch.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/pool-couch.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/pool-couch.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/pool-couch.w960.webp",
+        "width": 960,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/pool-desk.jpg": {
+    "width": 1200,
+    "height": 801,
+    "variants": [
+      {
+        "src": "/images/derived/pool-desk.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/pool-desk.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/pool-desk.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/pool-desk.w960.webp",
+        "width": 960,
+        "format": "webp"
+      }
+    ]
+  },
   "/images/scene-couch-streaming.svg": {
     "width": 320,
     "height": 180,

@@ -224,6 +224,38 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
                 </section>
               );
             }
+            if (section.id === "asset-pool") {
+              return (
+                <section className="section" id={section.id} key={section.id} aria-labelledby={`${section.id}-title`}>
+                  <div className="wrap">
+                    <h2 id={`${section.id}-title`}>{section.title}</h2>
+                    <SectionBody text={section.body} />
+                    <div className="items-grid">
+                      {(section.items ?? []).map((item) => (
+                        <div className="item" key={item.title}>
+                          <h3>{item.title}</h3>
+                          <p>{renderInline(item.body)}</p>
+                        </div>
+                      ))}
+                    </div>
+                    <div className="pool-photos">
+                      <figure className="media">
+                        <div className="frame">
+                          <img src="/images/pool-desk.jpg" alt="书桌上摊开的笔记本与电脑" loading="lazy" />
+                        </div>
+                        <figcaption>逐格核对官网当页数字时的工作台。照片：Mike Ngo via Pexels</figcaption>
+                      </figure>
+                      <figure className="media">
+                        <div className="frame">
+                          <img src="/images/pool-couch.jpg" alt="窝在沙发上看视频的人" loading="lazy" />
+                        </div>
+                        <figcaption>沙发上看剧，是双语字幕最日常的场景。照片：cottonbro studio via Pexels</figcaption>
+                      </figure>
+                    </div>
+                  </div>
+                </section>
+              );
+            }
             if (section.id === "how-we-verify") {
               return (
                 <section className="section" id={section.id} key={section.id} aria-labelledby={`${section.id}-title`}>

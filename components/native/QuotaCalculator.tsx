@@ -195,8 +195,11 @@ export default function QuotaCalculator({ strings: t }: { strings: ToolStrings }
       { name: `${NAMES.readFrog} 免费档`, price: t.costFree, monthly: 0, covers: monthlyMinutes === 0 },
       { name: `${NAMES.readFrog} Pro`, price: usdPerMonth(TIER.readFrogPro.price), monthly: TIER.readFrogPro.monthly, covers: monthlyMinutes <= TIER.readFrogPro.limit },
       { name: `${NAMES.readFrog} Ultra`, price: usdPerMonth(TIER.readFrogUltra.price), monthly: TIER.readFrogUltra.monthly, covers: monthlyMinutes <= TIER.readFrogUltra.limit },
-      { name: NAMES.linglass, price: usdPerMonth(TIER.linglass.price), monthly: TIER.linglass.monthly, covers: true },
-      { name: NAMES.immersive, price: t.usdPerYear.replace("{n}", TIER.immersive.yearPrice), monthly: TIER.immersive.monthly, covers: true },
+      // Linglass：免费档只有每日 15 词翻译、每月 5 次语法讲解，覆盖不了看视频与整页 PDF；
+      // 付费档（7.99 美元/月）按官网档位表不设转写/页数上限，有实际用量即判为覆盖。
+      { name: NAMES.linglass, price: usdPerMonth(TIER.linglass.price), monthly: TIER.linglass.monthly, covers: v > 0 || p > 0 },
+      // 沉浸式翻译：Pro 档按官网不设转写时长与 PDF 页数上限，有实际用量即判为覆盖。
+      { name: NAMES.immersive, price: t.usdPerYear.replace("{n}", TIER.immersive.yearPrice), monthly: TIER.immersive.monthly, covers: v > 0 || p > 0 },
     ];
     const covering = candidates.filter((candidate) => candidate.covers);
     const cheapest = covering.reduce((best, candidate) => (candidate.monthly < best.monthly ? candidate : best), covering[0]);
