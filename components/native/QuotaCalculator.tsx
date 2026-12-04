@@ -236,7 +236,10 @@ export default function QuotaCalculator({ strings: t }: { strings: ToolStrings }
       const first = problems[0];
       setState("error");
       setVerdict(null);
-      setError(first.message);
+      // Name every field that blocks the run: the visitor fixing field 2 or 3
+      // must not have to resubmit to discover it also needs a value (QA
+      // tool-state note on the previous version).
+      setError(problems.map((problem) => problem.message).join("；"));
       setErrFields(new Set(problems.map((problem) => problem.field)));
       // The failed attempt is itself a funnel fact: report it through the same
       // event table as the other tool events, with the site's own short reason
@@ -461,7 +464,7 @@ export default function QuotaCalculator({ strings: t }: { strings: ToolStrings }
             ))}
             <p className="result-end">{t.rowsEndLabel.replace("{n}", String(verdict.tracks.length))}</p>
             <div className="tool-note">
-              <button type="button" className="quiet" onClick={exportPdf}>
+              <button type="button" className="quiet" data-tool-action="export" onClick={exportPdf}>
                 {t.exportLabel}
               </button>
               <button type="button" className="quiet" onClick={reset}>

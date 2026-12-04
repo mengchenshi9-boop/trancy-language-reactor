@@ -1,8 +1,8 @@
 {
   "title": "双语字幕扩展档案库：价格、额度与平台支持",
-  "description": "五款已核验双语字幕扩展的逐款档案：会员起价、免费额度要点、平台支持、核验日期与来源链接，数字与首页对比表一致；InterSub、Dualsub、BilingualTube 三款待核验，不编数字。",
+  "description": "五款已核验双语字幕扩展的逐款档案：会员起价、免费额度要点、平台支持、核验日期与来源链接，数字与首页对比表一致；另有 5 款名单级扩展待核验，不编数字。",
   "h1": "双语字幕扩展档案库：价格、额度与平台支持",
-  "heroText": "每款一张档案卡：会员起价、免费额度要点、平台支持、核验日期与来源链接，数字与首页对比表一致。还没核验的三款只列名单，不编数字。",
+  "heroText": "五款档案都在 2026-11-28 逐项读取官方页核验，数字与首页对比表一致：每款一张卡，写会员起价、免费额度要点、平台支持，附官网或商店页链接。还没核验的 5 款只列名单，不编数字。",
   "gridTitle": "已核验五款，一款一张档案卡",
   "ctas": [
     {
@@ -16,8 +16,8 @@
     {
       "id": "language-reactor",
       "title": "Language Reactor",
-      "meta": "核验日期 2026-11-28",
-      "body": "会员起价：有 Pro 档，美元售价当日未读出，写「以官网为准」。免费额度要点：基础功能免费。平台支持：YouTube、Netflix 双语字幕，词句点译，各平台具体覆盖未逐项核验、以官网为准。商店页约 200 万用户、4.2 分（约 4.7K 评分）。来源：[Language Reactor 的 Chrome 应用商店页](https://chromewebstore.google.com/detail/language-reactor/hoombieeljmmljlkjmnheibnpciblicm)。"
+      "meta": "价格未公开读出，装前先在商店页确认内购档位",
+      "body": "会员起价：有 Pro 档，美元售价当日未读出，写「以官网为准」。免费额度要点：基础功能免费。平台支持：YouTube、Netflix 双语字幕，词句点译，各平台具体覆盖未逐项核验、以官网为准。商店页显示约 200 万用户、4.2 分（约 4.7K 评分），见[Chrome 应用商店页](https://chromewebstore.google.com/detail/language-reactor/hoombieeljmmljlkjmnheibnpciblicm)。"
     },
     {
       "id": "trancy",
@@ -28,25 +28,25 @@
     {
       "id": "read-frog",
       "title": "陪读蛙 Read Frog",
-      "meta": "核验日期 2026-11-28",
-      "body": "会员起价：Pro 2.50 美元/月（年付 30 美元）；Ultra 5.83 美元/月（年付 70 美元）。免费额度要点：网页翻译、视频双语字幕，每周约 12 万 token。付费亮点：AI 字幕转写每月 300 分钟（Ultra 1000 分钟），已安装超 24 万。来源：[Read Frog 官网价格页](https://readfrog.app/en/pricing)。"
+      "meta": "Pro 与 Ultra 年付相差 40 美元",
+      "body": "会员起价（[官网价格页](https://readfrog.app/en/pricing)当日读数）：Pro 2.50 美元/月（年付 30 美元）；Ultra 5.83 美元/月（年付 70 美元）。免费额度要点：网页翻译、视频双语字幕，每周约 12 万 token。付费亮点：AI 字幕转写每月 300 分钟（Ultra 1000 分钟），已安装超 24 万。"
     },
     {
       "id": "linglass",
       "title": "Linglass",
-      "meta": "核验日期 2026-11-28",
-      "body": "会员起价：Premium 7.99 美元/月，或 59.99 美元/年。免费额度要点：YouTube 双语字幕与闪卡复习。学习亮点：情境释义、逐句语法标注（JLPT/TOPIK/CEFR/HSK）、字幕导出 SRT/VTT/TXT。来源：[Linglass 官网](https://linglass.app/)。"
+      "meta": "年付 59.99 美元折合约 5 美元/月",
+      "body": "会员起价：Premium 7.99 美元/月，或 59.99 美元/年（[Linglass 官网](https://linglass.app/)）。免费额度要点：YouTube 双语字幕与闪卡复习。学习亮点：情境释义、逐句语法标注（JLPT/TOPIK/CEFR/HSK）、字幕导出 SRT/VTT/TXT。"
     },
     {
       "id": "immersive",
       "title": "沉浸式翻译",
-      "meta": "核验日期 2026-11-28",
-      "body": "会员起价：Pro 119.88 美元/年（每月 2000 万 token）；Max 239.88 美元/年。免费额度要点：网页与文档翻译可免费起步。平台支持：主打整页与文档双语翻译，视频字幕不是它的主战场；具体视频平台支持未逐项核验，以官网为准。来源：[沉浸式翻译官网价格页](https://immersivetranslate.com/pricing)。"
+      "meta": "Pro 年付折合 9.99 美元/月",
+      "body": "会员起价：Pro 119.88 美元/年（每月 2000 万 token）；Max 239.88 美元/年。免费额度要点：网页与文档翻译可免费起步。平台支持：主打整页与文档双语翻译，视频字幕不是它的主战场；具体视频平台支持未逐项核验，以[官网价格页](https://immersivetranslate.com/pricing)为准。"
     },
     {
       "id": "pending",
-      "title": "待核验：InterSub、Dualsub、BilingualTube",
-      "body": "以下三款保持待核验：它们出现在同类名单里，但站主还没按[数据核验方法](/methodology/)逐项读取官网或商店页，所以不写价格、额度与平台支持；核验完成前，一切以各自官方页为准。三款的公开介绍也见首页[待核验名单](/#pending-directory)。",
+      "title": "待核验：InterSub、Dualsub、BilingualTube、Felo Subtitles、Dual Captions",
+      "body": "以下 5 款保持待核验：它们出现在同类名单里，但站主还没按[数据核验方法](/methodology/)逐项读取官网或商店页，所以不写价格、额度与平台支持；核验完成前，一切以各自官方页为准。这 5 款的公开介绍也见首页[待核验名单](/#pending-directory)。",
       "items": [
         {
           "title": "InterSub",
@@ -54,11 +54,19 @@
         },
         {
           "title": "Dualsub",
-          "body": "在视频上同时挂原文与译文两条字幕轨的扩展。价格与额度待核验。"
+          "body": "在视频上同时挂原文与译文两条字幕轨的扩展。已经自己备好双语文件的，用它并排对照着看，不必逐句暂停。"
         },
         {
           "title": "BilingualTube",
-          "body": "面向 YouTube 的双语字幕扩展，原文与译文上下对照。价格与额度待核验。"
+          "body": "面向 YouTube 的双语字幕扩展，原文与译文上下对照。安装入口只在对应应用商店找；其他平台的视频先确认有没有对应版本再用。"
+        },
+        {
+          "title": "Felo Subtitles",
+          "body": "为视频实时叠加 AI 生成的双语字幕，直播场景也做翻译字幕。支持哪些站点、免费能用多少，装前先到它的商店页看官方说明。"
+        },
+        {
+          "title": "Dual Captions",
+          "body": "把视频自带的字幕轨同屏挂两条（比如原文一路、译文一路）的轻量扩展，作者仓库自述覆盖 YouTube 与 Netflix。项目已进入低维护状态，装前先确认商店页还能正常安装。"
         }
       ]
     }

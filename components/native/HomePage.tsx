@@ -198,7 +198,7 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
                       ))}
                     </ul>
                     <p className="directory-note">
-                      这三款只进目录、不出详情页：名单来自扩展商店的同类产品，具体数字等本站逐项实测后再补。
+                      这 5 款只进目录、不出详情页：名单来自扩展商店的同类产品，具体数字等本站逐项实测后再补。
                     </p>
                   </div>
                 </section>

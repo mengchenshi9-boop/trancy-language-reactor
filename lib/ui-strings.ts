@@ -100,9 +100,9 @@ const zh: SiteStrings = {
     exportLabel: "下载结论（PDF）",
     pdfTitle: "字幕额度对比结论",
     pdfMeta: "核验日期 2026-11-28 · 独立参考，本站不收费",
-    pdfFooter: "双语字幕扩展选型 · 三个用量数字只在浏览器里参与计算，未上传、未保存 · 各档额度与价格以各扩展官网当页为准",
+    pdfFooter: "双语字幕扩展选型 · 三个数字在浏览器里折算，只上报月度用量合计、原始输入不保存 · 各档额度与价格以各扩展官网当页为准",
     resultLabel: "换算结果",
-    privacyNote: "三个数字只在这个浏览器里参与计算，不上传、不保存，刷新即清空。",
+    privacyNote: "计算在你浏览器里完成：随结果只上报折算后的月度用量合计，你填的原始数字不保存，刷新页面即清空。",
     // Fixed format from the tool spec: 「你每月约 {minutes} 分钟字幕时长（{videos} 条视频、{pdf} 页 PDF）。已知价格里最省的是 {name}（{price}）。」
     summaryTemplate: "你每月约 {minutes} 分钟字幕时长（{videos} 条视频、{pdf} 页 PDF）。已知价格里最省的是 {name}（{price}）。",
     freeOk: "免费档够用",

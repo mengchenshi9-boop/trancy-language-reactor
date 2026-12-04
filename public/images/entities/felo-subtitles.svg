@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Felo Subtitles">
+  <rect width="48" height="48" rx="11" fill="#0a5f55"/>
+  <rect x="10" y="13" width="28" height="9" rx="3" fill="#f6f1e7"/>
+  <rect x="14" y="18.5" width="14" height="2.6" rx="1.3" fill="#0a5f55" opacity="0.55"/>
+  <rect x="10" y="28" width="15" height="6" rx="2" fill="#f6f1e7" opacity="0.82"/>
+  <path d="M34.5 26.5l1.7 3.7 3.7 1.7-3.7 1.7-1.7 3.7-1.7-3.7-3.7-1.7 3.7-1.7z" fill="#e8a33d"/>
+</svg>
