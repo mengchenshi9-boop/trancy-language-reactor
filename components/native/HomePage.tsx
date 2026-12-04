@@ -322,10 +322,12 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
                 <li className="asset-pool-card" key={asset.src}>
                   <img src={asset.src} alt={asset.alt} loading="lazy" />
                   <p className="asset-pool-cap">{asset.cap}</p>
-                  <p className="asset-pool-credit">{asset.credit} · 核验 2026-11-28</p>
                 </li>
               ))}
             </ul>
+            <p className="asset-pool-credit">
+              五张画面都裁自站内已在用的 Pexels 免费商用原片，摄影师署名、授权链接与用途逐张登记在 /images/vision-manifest.json，统一核验日期 2026-11-28。
+            </p>
           </div>
         </section>
       </main>
