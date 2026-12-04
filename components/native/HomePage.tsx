@@ -107,11 +107,11 @@ function splitHeadline(text: string): [string, string] {
 
 // 备用素材池：从已署名的 Pexels 原片裁出的备用画面，登记在 /images/vision-manifest.json。
 const assetPool = [
-  { src: "/images/pool-desk.jpg", alt: "书桌上摊开的笔记与电脑", cap: "pool-desk：核对价格时的工作桌。", credit: "照片：Negative Space via Pexels" },
-  { src: "/images/pool-couch.jpg", alt: "夜里在屏幕前看视频的人", cap: "pool-couch：夜里开着视频对字幕。", credit: "照片：osama naser via Pexels" },
-  { src: "/images/pool-cafe.jpg", alt: "桌面上的手机与耳机", cap: "pool-cafe：随身手机加耳机组合。", credit: "照片：Negative Space via Pexels" },
-  { src: "/images/pool-commute.jpg", alt: "行驶车厢里看手机的双手", cap: "pool-commute：通勤路上的视频时间。", credit: "照片：GURYAN via Pexels" },
-  { src: "/images/pool-video.jpg", alt: "手机屏幕上正在播放的视频", cap: "pool-video：手机端双语字幕画面。", credit: "照片：GURYAN via Pexels" },
+  { src: "/images/pool-desk.jpg", alt: "书桌上摊开的笔记与电脑", cap: "pool-desk：核对价格时的工作桌。", credit: "照片：Negative Space via Pexels（pool-desk）" },
+  { src: "/images/pool-couch.jpg", alt: "夜里在屏幕前看视频的人", cap: "pool-couch：夜里开着视频对字幕。", credit: "照片：osama naser via Pexels（pool-couch）" },
+  { src: "/images/pool-cafe.jpg", alt: "桌面上的手机与耳机", cap: "pool-cafe：随身手机加耳机组合。", credit: "照片：Negative Space via Pexels（pool-cafe）" },
+  { src: "/images/pool-commute.jpg", alt: "行驶车厢里看手机的双手", cap: "pool-commute：通勤路上的视频时间。", credit: "照片：GURYAN via Pexels（pool-commute）" },
+  { src: "/images/pool-video.jpg", alt: "手机屏幕上正在播放的视频", cap: "pool-video：手机端双语字幕画面。", credit: "照片：GURYAN via Pexels（pool-video）" },
 ];
 
 export default function HomePage({ route, content, config }: NativeRouteProps) {
