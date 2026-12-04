@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T05:49:58.604Z",
+  "updatedAt": "2026-12-04T07:53:27.937Z",
   "assets": {
     "/images/commute-phone.jpg": {
       "path": "/images/commute-phone.jpg",
@@ -113,6 +113,240 @@
       "annotator": "vlm",
       "annotatedAt": "2026-11-28T05:49:58.604Z",
       "sourceEtag": "13db806a221a2fe658898d9d509e96ae"
+    },
+    "/images/diagram-install-steps.svg": {
+      "path": "/images/diagram-install-steps.svg",
+      "width": 320,
+      "height": 180,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "三步安装流程示意图：浏览器窗口经箭头指向扩展卡片，再到已开启的双语字幕开关，底部以圆点数量标注步骤顺序，无数字文字。",
+      "subjectTags": [
+        "install",
+        "browser",
+        "extension",
+        "onboarding",
+        "steps",
+        "toggle"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 82,
+      "suitableRoles": [
+        "diagram",
+        "section-media"
+      ],
+      "usage": "page",
+      "annotator": "engineer",
+      "annotatedAt": "2026-12-04T07:53:27.937Z"
+    },
+    "/images/diagram-platform-matrix.svg": {
+      "path": "/images/diagram-platform-matrix.svg",
+      "width": 320,
+      "height": 180,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "支持矩阵示意图：左侧三个扩展标记作为行，上方四个流媒体平台标记作为列，网格中实心对勾圆点表示已支持，空心圆圈表示未支持。",
+      "subjectTags": [
+        "matrix",
+        "compatibility",
+        "extensions",
+        "streaming",
+        "support",
+        "grid"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 81,
+      "suitableRoles": [
+        "diagram",
+        "section-media"
+      ],
+      "usage": "page",
+      "annotator": "engineer",
+      "annotatedAt": "2026-12-04T07:53:27.937Z"
+    },
+    "/images/diagram-price-ladder.svg": {
+      "path": "/images/diagram-price-ladder.svg",
+      "width": 320,
+      "height": 180,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "价格阶梯示意图：三根由矮到高的柱子分别代表免费档与两档付费档，柱顶以金币数量表示价格高低，无数字文字。",
+      "subjectTags": [
+        "pricing",
+        "ladder",
+        "tiers",
+        "free",
+        "paid",
+        "coins"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 82,
+      "suitableRoles": [
+        "diagram",
+        "section-media"
+      ],
+      "usage": "page",
+      "annotator": "engineer",
+      "annotatedAt": "2026-12-04T07:53:27.937Z"
+    },
+    "/images/diagram-quota-calendar.svg": {
+      "path": "/images/diagram-quota-calendar.svg",
+      "width": 320,
+      "height": 180,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "月度额度日历示意图：一张月历卡片上少数日期格以琥珀色高亮表示当月额度，底部进度条区分已用与剩余额度。",
+      "subjectTags": [
+        "calendar",
+        "quota",
+        "monthly",
+        "schedule",
+        "progress",
+        "highlight"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 82,
+      "suitableRoles": [
+        "diagram",
+        "section-media"
+      ],
+      "usage": "page",
+      "annotator": "engineer",
+      "annotatedAt": "2026-12-04T07:53:27.937Z"
+    },
+    "/images/scene-couch-streaming.svg": {
+      "path": "/images/scene-couch-streaming.svg",
+      "width": 320,
+      "height": 180,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "扁平插画：一个人坐在沙发上观看右侧电视，屏幕里播放视频并叠加两条上下排列的双语字幕条。",
+      "subjectTags": [
+        "couch",
+        "person",
+        "tv",
+        "streaming",
+        "subtitles",
+        "living-room"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 80,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media",
+        "hero-subject"
+      ],
+      "usage": "page",
+      "annotator": "engineer",
+      "annotatedAt": "2026-12-04T07:53:27.937Z"
+    },
+    "/images/scene-mobile-subtitles.svg": {
+      "path": "/images/scene-mobile-subtitles.svg",
+      "width": 180,
+      "height": 320,
+      "orientation": "portrait",
+      "dominantColors": [],
+      "contentDescription": "扁平插画：竖持的手机正在播放视频，画面下方叠加两条双语字幕条，屏幕下方有播放进度条与控制点。",
+      "subjectTags": [
+        "phone",
+        "mobile",
+        "video",
+        "subtitles",
+        "portrait",
+        "player"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 81,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "engineer",
+      "annotatedAt": "2026-12-04T07:53:27.937Z"
+    },
+    "/images/scene-note-review.svg": {
+      "path": "/images/scene-note-review.svg",
+      "width": 320,
+      "height": 180,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "扁平插画：桌面上摆放一张带复选框的核对清单卡片、一支笔和右侧露出边缘的笔记本电脑，呈现逐项核对记录的场景。",
+      "subjectTags": [
+        "desk",
+        "checklist",
+        "pen",
+        "laptop",
+        "review",
+        "verification"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 81,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "engineer",
+      "annotatedAt": "2026-12-04T07:53:27.937Z"
+    },
+    "/images/icon-shield-verify.svg": {
+      "path": "/images/icon-shield-verify.svg",
+      "width": 96,
+      "height": 96,
+      "orientation": "square",
+      "dominantColors": [],
+      "contentDescription": "盾牌配对勾的核验徽章图标，右上加一枚带对勾的琥珀色小圆徽，与待核验印章图标配套使用。",
+      "subjectTags": [
+        "shield",
+        "check",
+        "verified",
+        "badge",
+        "trust",
+        "icon"
+      ],
+      "composition": "isolated-subject",
+      "textDensity": "none",
+      "qualityScore": 84,
+      "suitableRoles": [
+        "icon"
+      ],
+      "usage": "page",
+      "annotator": "engineer",
+      "annotatedAt": "2026-12-04T07:53:27.937Z"
+    },
+    "/images/icon-browser-puzzle.svg": {
+      "path": "/images/icon-browser-puzzle.svg",
+      "width": 96,
+      "height": 96,
+      "orientation": "square",
+      "dominantColors": [],
+      "contentDescription": "浏览器窗口图标，内容区有一个虚线扩展插槽和一块带凸起与缺口的琥珀色拼图块。",
+      "subjectTags": [
+        "browser",
+        "puzzle",
+        "extension",
+        "plugin",
+        "slot",
+        "icon"
+      ],
+      "composition": "isolated-subject",
+      "textDensity": "none",
+      "qualityScore": 83,
+      "suitableRoles": [
+        "icon"
+      ],
+      "usage": "page",
+      "annotator": "engineer",
+      "annotatedAt": "2026-12-04T07:53:27.937Z"
     }
   },
   "vision": {

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img" aria-label="A person on a couch watching a television whose screen shows two stacked subtitle bars">
+  <rect width="320" height="180" rx="14" fill="#f6f1e7"/>
+  <rect x="24" y="138" width="272" height="12" rx="6" fill="#cfe3df"/>
+  <rect x="64" y="78" width="110" height="34" rx="10" fill="#0a5f55"/>
+  <rect x="52" y="92" width="22" height="46" rx="9" fill="#0a5f55"/>
+  <rect x="164" y="92" width="22" height="46" rx="9" fill="#0a5f55"/>
+  <rect x="64" y="104" width="110" height="22" rx="8" fill="#0a5f55"/>
+  <circle cx="118" cy="74" r="12" fill="#e8a33d"/>
+  <rect x="100" y="88" width="36" height="34" rx="12" fill="#e8a33d"/>
+  <rect x="96" y="122" width="44" height="12" rx="6" fill="#e8a33d" opacity=".9"/>
+  <rect x="226" y="48" width="80" height="64" rx="8" fill="#0a5f55"/>
+  <path d="M258 62l18 12-18 12z" fill="#f6f1e7"/>
+  <rect x="238" y="88" width="48" height="8" rx="4" fill="#e8a33d"/>
+  <rect x="238" y="100" width="34" height="8" rx="4" fill="#cfe3df"/>
+  <path d="M246 112v26M286 112v26" stroke="#0a5f55" stroke-width="4" stroke-linecap="round"/>
+</svg>

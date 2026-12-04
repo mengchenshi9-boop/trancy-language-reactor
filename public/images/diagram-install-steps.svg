@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img" aria-label="Install in three steps: open the browser, add the extension, enable dual subtitles">
+  <rect width="320" height="180" rx="14" fill="#f6f1e7"/>
+  <rect x="18" y="36" width="96" height="74" rx="9" fill="#fff" stroke="#0a5f55" stroke-width="2"/>
+  <circle cx="32" cy="52" r="3" fill="#0a5f55"/>
+  <circle cx="43" cy="52" r="3" fill="#e8a33d"/>
+  <circle cx="54" cy="52" r="3" fill="#cfe3df"/>
+  <path d="M26 62h80" stroke="#cfe3df" stroke-width="2"/>
+  <rect x="26" y="72" width="56" height="6" rx="3" fill="#cfe3df"/>
+  <rect x="26" y="84" width="44" height="6" rx="3" fill="#cfe3df"/>
+  <rect x="26" y="96" width="64" height="6" rx="3" fill="#cfe3df"/>
+  <path d="M120 64l7 8-7 8" fill="none" stroke="#0a5f55" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="132" y="36" width="60" height="74" rx="9" fill="#0a5f55"/>
+  <rect x="148" y="50" width="28" height="28" rx="7" fill="#e8a33d"/>
+  <rect x="144" y="86" width="36" height="6" rx="3" fill="#cfe3df"/>
+  <rect x="144" y="97" width="26" height="6" rx="3" fill="#f6f1e7" opacity=".8"/>
+  <path d="M198 64l7 8-7 8" fill="none" stroke="#0a5f55" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="210" y="36" width="92" height="74" rx="9" fill="#fff" stroke="#0a5f55" stroke-width="2"/>
+  <rect x="222" y="48" width="52" height="20" rx="10" fill="#0a5f55"/>
+  <circle cx="264" cy="58" r="7" fill="#f6f1e7"/>
+  <rect x="222" y="78" width="52" height="7" rx="3.5" fill="#e8a33d"/>
+  <rect x="222" y="90" width="38" height="7" rx="3.5" fill="#cfe3df"/>
+  <path d="M44 138h232" stroke="#0a5f55" stroke-width="2" stroke-dasharray="4 6" opacity=".35"/>
+  <circle cx="66" cy="138" r="4" fill="#0a5f55"/>
+  <circle cx="154" cy="138" r="4" fill="#0a5f55"/>
+  <circle cx="172" cy="138" r="4" fill="#0a5f55"/>
+  <circle cx="240" cy="138" r="4" fill="#e8a33d"/>
+  <circle cx="256" cy="138" r="4" fill="#e8a33d"/>
+  <circle cx="272" cy="138" r="4" fill="#e8a33d"/>
+</svg>
