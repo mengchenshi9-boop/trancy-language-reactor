@@ -105,6 +105,15 @@ function splitHeadline(text: string): [string, string] {
   return [text, ""];
 }
 
+// 备用素材池：从已署名的 Pexels 原片裁出的备用画面，登记在 /images/vision-manifest.json。
+const assetPool = [
+  { src: "/images/pool-desk.jpg", alt: "书桌上摊开的笔记与电脑", cap: "pool-desk：核对价格时的工作桌。", credit: "照片：Negative Space via Pexels" },
+  { src: "/images/pool-couch.jpg", alt: "夜里在屏幕前看视频的人", cap: "pool-couch：夜里开着视频对字幕。", credit: "照片：osama naser via Pexels" },
+  { src: "/images/pool-cafe.jpg", alt: "桌面上的手机与耳机", cap: "pool-cafe：随身手机加耳机组合。", credit: "照片：Negative Space via Pexels" },
+  { src: "/images/pool-commute.jpg", alt: "行驶车厢里看手机的双手", cap: "pool-commute：通勤路上的视频时间。", credit: "照片：GURYAN via Pexels" },
+  { src: "/images/pool-video.jpg", alt: "手机屏幕上正在播放的视频", cap: "pool-video：手机端双语字幕画面。", credit: "照片：GURYAN via Pexels" },
+];
+
 export default function HomePage({ route, content, config }: NativeRouteProps) {
   const t = uiStringsFor(config.language);
   const sections = content.sections ?? [];
@@ -301,6 +310,24 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
             );
           })}
         </div>
+
+        <section className="section" id="asset-pool" aria-labelledby="asset-pool-title">
+          <div className="wrap">
+            <h2 id="asset-pool-title">备用素材池</h2>
+            <p className="sec-body">
+              供站内后续页面与配图挑选的备用照片素材：每张都登记在素材清单里，写明来源与核验日期，随用随取。
+            </p>
+            <ul className="asset-pool-grid">
+              {assetPool.map((asset) => (
+                <li className="asset-pool-card" key={asset.src}>
+                  <img src={asset.src} alt={asset.alt} loading="lazy" />
+                  <p className="asset-pool-cap">{asset.cap}</p>
+                  <p className="asset-pool-credit">{asset.credit} · 核验 2026-11-28</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
       </main>
       <SiteFooter config={config} />
     </>

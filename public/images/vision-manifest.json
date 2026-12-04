@@ -1,355 +1,616 @@
 {
-  "version": 1,
-  "updatedAt": "2026-12-04T07:53:27.937Z",
-  "assets": {
-    "/images/commute-phone.jpg": {
-      "path": "/images/commute-phone.jpg",
-      "width": 979,
-      "height": 1300,
-      "orientation": "portrait",
-      "dominantColors": [],
-      "contentDescription": "行进的车厢内，一双手横握手机观看视频，车窗外树木因移动而模糊，光线偏暗。",
-      "subjectTags": [
-        "commute",
-        "train",
-        "phone",
-        "video",
-        "hands",
-        "motion-blur"
-      ],
-      "composition": "full-scene",
-      "textDensity": "none",
-      "qualityScore": 78,
-      "suitableRoles": [
-        "section-media",
-        "atmospheric-background",
-        "gallery-media"
-      ],
-      "usage": "page",
-      "annotator": "vlm",
-      "annotatedAt": "2026-11-28T05:49:58.604Z",
-      "sourceEtag": "cf76d7d48d67c2c4a183569bd12d8661"
-    },
-    "/images/faq-phone-earbuds.jpg": {
-      "path": "/images/faq-phone-earbuds.jpg",
-      "width": 1040,
-      "height": 1300,
-      "orientation": "portrait",
-      "dominantColors": [],
-      "contentDescription": "浅色木桌上，一部屏幕朝下的白色手机上放着黑色入耳耳机充电盒和一只耳机，背景有绿植叶片。",
-      "subjectTags": [
-        "earbuds",
-        "phone",
-        "desk",
-        "wood",
-        "plant",
-        "product"
-      ],
-      "composition": "isolated-subject",
-      "textDensity": "none",
-      "qualityScore": 88,
-      "suitableRoles": [
-        "section-media",
-        "gallery-media",
-        "hero-subject"
-      ],
-      "usage": "page",
-      "annotator": "vlm",
-      "annotatedAt": "2026-11-28T05:49:58.604Z",
-      "sourceEtag": "063ad44a08e673f863947d91b88ff9c5"
-    },
-    "/images/stage-night-watch.png": {
-      "path": "/images/stage-night-watch.png",
-      "width": 1880,
-      "height": 1253,
-      "orientation": "landscape",
-      "dominantColors": [],
-      "contentDescription": "夜里，一名戴口罩和格子衬衫的男子坐在昏暗房间里看着笔记本电脑，屏幕是主要光源。",
-      "subjectTags": [
-        "night",
-        "laptop",
-        "man",
-        "mask",
-        "dark",
-        "indoor"
-      ],
-      "composition": "full-scene",
-      "textDensity": "none",
-      "qualityScore": 85,
-      "suitableRoles": [
-        "hero-subject",
-        "section-media",
-        "atmospheric-background"
-      ],
-      "usage": "page",
-      "annotator": "vlm",
-      "annotatedAt": "2026-11-28T05:49:58.604Z",
-      "sourceEtag": "15eae0117411a45f737f3d29a2da928a"
-    },
-    "/images/verify-notebook.jpg": {
-      "path": "/images/verify-notebook.jpg",
-      "width": 1880,
-      "height": 1253,
-      "orientation": "landscape",
-      "dominantColors": [],
-      "contentDescription": "桌面近景，一本摊开的横线笔记本上搁着一支金属笔，旁边是失焦的笔记本电脑和一个黑色马克杯，光线偏暖。",
-      "subjectTags": [
-        "notebook",
-        "pen",
-        "laptop",
-        "desk",
-        "coffee",
-        "warm-light"
-      ],
-      "composition": "full-scene",
-      "textDensity": "none",
-      "qualityScore": 82,
-      "suitableRoles": [
-        "section-media",
-        "atmospheric-background",
-        "hero-subject"
-      ],
-      "usage": "page",
-      "annotator": "vlm",
-      "annotatedAt": "2026-11-28T05:49:58.604Z",
-      "sourceEtag": "13db806a221a2fe658898d9d509e96ae"
-    },
-    "/images/diagram-install-steps.svg": {
-      "path": "/images/diagram-install-steps.svg",
-      "width": 320,
-      "height": 180,
-      "orientation": "landscape",
-      "dominantColors": [],
-      "contentDescription": "三步安装流程示意图：浏览器窗口经箭头指向扩展卡片，再到已开启的双语字幕开关，底部以圆点数量标注步骤顺序，无数字文字。",
-      "subjectTags": [
-        "install",
-        "browser",
-        "extension",
-        "onboarding",
-        "steps",
-        "toggle"
-      ],
-      "composition": "full-scene",
-      "textDensity": "none",
-      "qualityScore": 82,
-      "suitableRoles": [
-        "diagram",
-        "section-media"
-      ],
-      "usage": "page",
-      "annotator": "engineer",
-      "annotatedAt": "2026-12-04T07:53:27.937Z"
-    },
-    "/images/diagram-platform-matrix.svg": {
-      "path": "/images/diagram-platform-matrix.svg",
-      "width": 320,
-      "height": 180,
-      "orientation": "landscape",
-      "dominantColors": [],
-      "contentDescription": "支持矩阵示意图：左侧三个扩展标记作为行，上方四个流媒体平台标记作为列，网格中实心对勾圆点表示已支持，空心圆圈表示未支持。",
-      "subjectTags": [
-        "matrix",
-        "compatibility",
-        "extensions",
-        "streaming",
-        "support",
-        "grid"
-      ],
-      "composition": "full-scene",
-      "textDensity": "none",
-      "qualityScore": 81,
-      "suitableRoles": [
-        "diagram",
-        "section-media"
-      ],
-      "usage": "page",
-      "annotator": "engineer",
-      "annotatedAt": "2026-12-04T07:53:27.937Z"
-    },
-    "/images/diagram-price-ladder.svg": {
-      "path": "/images/diagram-price-ladder.svg",
-      "width": 320,
-      "height": 180,
-      "orientation": "landscape",
-      "dominantColors": [],
-      "contentDescription": "价格阶梯示意图：三根由矮到高的柱子分别代表免费档与两档付费档，柱顶以金币数量表示价格高低，无数字文字。",
-      "subjectTags": [
-        "pricing",
-        "ladder",
-        "tiers",
-        "free",
-        "paid",
-        "coins"
-      ],
-      "composition": "full-scene",
-      "textDensity": "none",
-      "qualityScore": 82,
-      "suitableRoles": [
-        "diagram",
-        "section-media"
-      ],
-      "usage": "page",
-      "annotator": "engineer",
-      "annotatedAt": "2026-12-04T07:53:27.937Z"
-    },
-    "/images/diagram-quota-calendar.svg": {
-      "path": "/images/diagram-quota-calendar.svg",
-      "width": 320,
-      "height": 180,
-      "orientation": "landscape",
-      "dominantColors": [],
-      "contentDescription": "月度额度日历示意图：一张月历卡片上少数日期格以琥珀色高亮表示当月额度，底部进度条区分已用与剩余额度。",
-      "subjectTags": [
-        "calendar",
-        "quota",
-        "monthly",
-        "schedule",
-        "progress",
-        "highlight"
-      ],
-      "composition": "full-scene",
-      "textDensity": "none",
-      "qualityScore": 82,
-      "suitableRoles": [
-        "diagram",
-        "section-media"
-      ],
-      "usage": "page",
-      "annotator": "engineer",
-      "annotatedAt": "2026-12-04T07:53:27.937Z"
-    },
-    "/images/scene-couch-streaming.svg": {
-      "path": "/images/scene-couch-streaming.svg",
-      "width": 320,
-      "height": 180,
-      "orientation": "landscape",
-      "dominantColors": [],
-      "contentDescription": "扁平插画：一个人坐在沙发上观看右侧电视，屏幕里播放视频并叠加两条上下排列的双语字幕条。",
-      "subjectTags": [
-        "couch",
-        "person",
-        "tv",
-        "streaming",
-        "subtitles",
-        "living-room"
-      ],
-      "composition": "full-scene",
-      "textDensity": "none",
-      "qualityScore": 80,
-      "suitableRoles": [
-        "section-media",
-        "gallery-media",
-        "hero-subject"
-      ],
-      "usage": "page",
-      "annotator": "engineer",
-      "annotatedAt": "2026-12-04T07:53:27.937Z"
-    },
-    "/images/scene-mobile-subtitles.svg": {
-      "path": "/images/scene-mobile-subtitles.svg",
-      "width": 180,
-      "height": 320,
-      "orientation": "portrait",
-      "dominantColors": [],
-      "contentDescription": "扁平插画：竖持的手机正在播放视频，画面下方叠加两条双语字幕条，屏幕下方有播放进度条与控制点。",
-      "subjectTags": [
-        "phone",
-        "mobile",
-        "video",
-        "subtitles",
-        "portrait",
-        "player"
-      ],
-      "composition": "full-scene",
-      "textDensity": "none",
-      "qualityScore": 81,
-      "suitableRoles": [
-        "section-media",
-        "gallery-media"
-      ],
-      "usage": "page",
-      "annotator": "engineer",
-      "annotatedAt": "2026-12-04T07:53:27.937Z"
-    },
-    "/images/scene-note-review.svg": {
-      "path": "/images/scene-note-review.svg",
-      "width": 320,
-      "height": 180,
-      "orientation": "landscape",
-      "dominantColors": [],
-      "contentDescription": "扁平插画：桌面上摆放一张带复选框的核对清单卡片、一支笔和右侧露出边缘的笔记本电脑，呈现逐项核对记录的场景。",
-      "subjectTags": [
-        "desk",
-        "checklist",
-        "pen",
-        "laptop",
-        "review",
-        "verification"
-      ],
-      "composition": "full-scene",
-      "textDensity": "none",
-      "qualityScore": 81,
-      "suitableRoles": [
-        "section-media",
-        "gallery-media",
-        "atmospheric-background"
-      ],
-      "usage": "page",
-      "annotator": "engineer",
-      "annotatedAt": "2026-12-04T07:53:27.937Z"
-    },
-    "/images/icon-shield-verify.svg": {
-      "path": "/images/icon-shield-verify.svg",
-      "width": 96,
-      "height": 96,
-      "orientation": "square",
-      "dominantColors": [],
-      "contentDescription": "盾牌配对勾的核验徽章图标，右上加一枚带对勾的琥珀色小圆徽，与待核验印章图标配套使用。",
-      "subjectTags": [
-        "shield",
-        "check",
-        "verified",
-        "badge",
-        "trust",
-        "icon"
-      ],
-      "composition": "isolated-subject",
-      "textDensity": "none",
-      "qualityScore": 84,
-      "suitableRoles": [
-        "icon"
-      ],
-      "usage": "page",
-      "annotator": "engineer",
-      "annotatedAt": "2026-12-04T07:53:27.937Z"
-    },
-    "/images/icon-browser-puzzle.svg": {
-      "path": "/images/icon-browser-puzzle.svg",
-      "width": 96,
-      "height": 96,
-      "orientation": "square",
-      "dominantColors": [],
-      "contentDescription": "浏览器窗口图标，内容区有一个虚线扩展插槽和一块带凸起与缺口的琥珀色拼图块。",
-      "subjectTags": [
-        "browser",
-        "puzzle",
-        "extension",
-        "plugin",
-        "slot",
-        "icon"
-      ],
-      "composition": "isolated-subject",
-      "textDensity": "none",
-      "qualityScore": 83,
-      "suitableRoles": [
-        "icon"
-      ],
-      "usage": "page",
-      "annotator": "engineer",
-      "annotatedAt": "2026-12-04T07:53:27.937Z"
-    }
+ "version": 1,
+ "updatedAt": "2026-12-04T00:00:00.000Z",
+ "assets": {
+  "/images/commute-phone.jpg": {
+   "path": "/images/commute-phone.jpg",
+   "width": 979,
+   "height": 1300,
+   "orientation": "portrait",
+   "dominantColors": [],
+   "contentDescription": "行进的车厢内，一双手横握手机观看视频，车窗外树木因移动而模糊，光线偏暗。",
+   "subjectTags": [
+    "commute",
+    "train",
+    "phone",
+    "video",
+    "hands",
+    "motion-blur"
+   ],
+   "composition": "full-scene",
+   "textDensity": "none",
+   "qualityScore": 78,
+   "suitableRoles": [
+    "section-media",
+    "atmospheric-background",
+    "gallery-media"
+   ],
+   "usage": "page",
+   "annotator": "vlm",
+   "annotatedAt": "2026-11-28T05:49:58.604Z",
+   "sourceEtag": "cf76d7d48d67c2c4a183569bd12d8661"
   },
-  "vision": {
-    "lastVlmSuccessAt": "2026-11-28T05:49:58.604Z"
+  "/images/faq-phone-earbuds.jpg": {
+   "path": "/images/faq-phone-earbuds.jpg",
+   "width": 1040,
+   "height": 1300,
+   "orientation": "portrait",
+   "dominantColors": [],
+   "contentDescription": "浅色木桌上，一部屏幕朝下的白色手机上放着黑色入耳耳机充电盒和一只耳机，背景有绿植叶片。",
+   "subjectTags": [
+    "earbuds",
+    "phone",
+    "desk",
+    "wood",
+    "plant",
+    "product"
+   ],
+   "composition": "isolated-subject",
+   "textDensity": "none",
+   "qualityScore": 88,
+   "suitableRoles": [
+    "section-media",
+    "gallery-media",
+    "hero-subject"
+   ],
+   "usage": "page",
+   "annotator": "vlm",
+   "annotatedAt": "2026-11-28T05:49:58.604Z",
+   "sourceEtag": "063ad44a08e673f863947d91b88ff9c5"
+  },
+  "/images/stage-night-watch.png": {
+   "path": "/images/stage-night-watch.png",
+   "width": 1880,
+   "height": 1253,
+   "orientation": "landscape",
+   "dominantColors": [],
+   "contentDescription": "夜里，一名戴口罩和格子衬衫的男子坐在昏暗房间里看着笔记本电脑，屏幕是主要光源。",
+   "subjectTags": [
+    "night",
+    "laptop",
+    "man",
+    "mask",
+    "dark",
+    "indoor"
+   ],
+   "composition": "full-scene",
+   "textDensity": "none",
+   "qualityScore": 85,
+   "suitableRoles": [
+    "hero-subject",
+    "section-media",
+    "atmospheric-background"
+   ],
+   "usage": "page",
+   "annotator": "vlm",
+   "annotatedAt": "2026-11-28T05:49:58.604Z",
+   "sourceEtag": "15eae0117411a45f737f3d29a2da928a"
+  },
+  "/images/verify-notebook.jpg": {
+   "path": "/images/verify-notebook.jpg",
+   "width": 1880,
+   "height": 1253,
+   "orientation": "landscape",
+   "dominantColors": [],
+   "contentDescription": "桌面近景，一本摊开的横线笔记本上搁着一支金属笔，旁边是失焦的笔记本电脑和一个黑色马克杯，光线偏暖。",
+   "subjectTags": [
+    "notebook",
+    "pen",
+    "laptop",
+    "desk",
+    "coffee",
+    "warm-light"
+   ],
+   "composition": "full-scene",
+   "textDensity": "none",
+   "qualityScore": 82,
+   "suitableRoles": [
+    "section-media",
+    "atmospheric-background",
+    "hero-subject"
+   ],
+   "usage": "page",
+   "annotator": "vlm",
+   "annotatedAt": "2026-11-28T05:49:58.604Z",
+   "sourceEtag": "13db806a221a2fe658898d9d509e96ae"
+  },
+  "/images/diagram-install-steps.svg": {
+   "path": "/images/diagram-install-steps.svg",
+   "width": 320,
+   "height": 180,
+   "orientation": "landscape",
+   "dominantColors": [],
+   "contentDescription": "三步安装流程示意图：浏览器窗口经箭头指向扩展卡片，再到已开启的双语字幕开关，底部以圆点数量标注步骤顺序，无数字文字。",
+   "subjectTags": [
+    "install",
+    "browser",
+    "extension",
+    "onboarding",
+    "steps",
+    "toggle"
+   ],
+   "composition": "full-scene",
+   "textDensity": "none",
+   "qualityScore": 82,
+   "suitableRoles": [
+    "diagram",
+    "section-media"
+   ],
+   "usage": "page",
+   "annotator": "engineer",
+   "annotatedAt": "2026-12-04T07:53:27.937Z"
+  },
+  "/images/diagram-platform-matrix.svg": {
+   "path": "/images/diagram-platform-matrix.svg",
+   "width": 320,
+   "height": 180,
+   "orientation": "landscape",
+   "dominantColors": [],
+   "contentDescription": "支持矩阵示意图：左侧三个扩展标记作为行，上方四个流媒体平台标记作为列，网格中实心对勾圆点表示已支持，空心圆圈表示未支持。",
+   "subjectTags": [
+    "matrix",
+    "compatibility",
+    "extensions",
+    "streaming",
+    "support",
+    "grid"
+   ],
+   "composition": "full-scene",
+   "textDensity": "none",
+   "qualityScore": 81,
+   "suitableRoles": [
+    "diagram",
+    "section-media"
+   ],
+   "usage": "page",
+   "annotator": "engineer",
+   "annotatedAt": "2026-12-04T07:53:27.937Z"
+  },
+  "/images/diagram-price-ladder.svg": {
+   "path": "/images/diagram-price-ladder.svg",
+   "width": 320,
+   "height": 180,
+   "orientation": "landscape",
+   "dominantColors": [],
+   "contentDescription": "价格阶梯示意图：三根由矮到高的柱子分别代表免费档与两档付费档，柱顶以金币数量表示价格高低，无数字文字。",
+   "subjectTags": [
+    "pricing",
+    "ladder",
+    "tiers",
+    "free",
+    "paid",
+    "coins"
+   ],
+   "composition": "full-scene",
+   "textDensity": "none",
+   "qualityScore": 82,
+   "suitableRoles": [
+    "diagram",
+    "section-media"
+   ],
+   "usage": "page",
+   "annotator": "engineer",
+   "annotatedAt": "2026-12-04T07:53:27.937Z"
+  },
+  "/images/diagram-quota-calendar.svg": {
+   "path": "/images/diagram-quota-calendar.svg",
+   "width": 320,
+   "height": 180,
+   "orientation": "landscape",
+   "dominantColors": [],
+   "contentDescription": "月度额度日历示意图：一张月历卡片上少数日期格以琥珀色高亮表示当月额度，底部进度条区分已用与剩余额度。",
+   "subjectTags": [
+    "calendar",
+    "quota",
+    "monthly",
+    "schedule",
+    "progress",
+    "highlight"
+   ],
+   "composition": "full-scene",
+   "textDensity": "none",
+   "qualityScore": 82,
+   "suitableRoles": [
+    "diagram",
+    "section-media"
+   ],
+   "usage": "page",
+   "annotator": "engineer",
+   "annotatedAt": "2026-12-04T07:53:27.937Z"
+  },
+  "/images/scene-couch-streaming.svg": {
+   "path": "/images/scene-couch-streaming.svg",
+   "width": 320,
+   "height": 180,
+   "orientation": "landscape",
+   "dominantColors": [],
+   "contentDescription": "扁平插画：一个人坐在沙发上观看右侧电视，屏幕里播放视频并叠加两条上下排列的双语字幕条。",
+   "subjectTags": [
+    "couch",
+    "person",
+    "tv",
+    "streaming",
+    "subtitles",
+    "living-room"
+   ],
+   "composition": "full-scene",
+   "textDensity": "none",
+   "qualityScore": 80,
+   "suitableRoles": [
+    "section-media",
+    "gallery-media",
+    "hero-subject"
+   ],
+   "usage": "page",
+   "annotator": "engineer",
+   "annotatedAt": "2026-12-04T07:53:27.937Z"
+  },
+  "/images/scene-mobile-subtitles.svg": {
+   "path": "/images/scene-mobile-subtitles.svg",
+   "width": 180,
+   "height": 320,
+   "orientation": "portrait",
+   "dominantColors": [],
+   "contentDescription": "扁平插画：竖持的手机正在播放视频，画面下方叠加两条双语字幕条，屏幕下方有播放进度条与控制点。",
+   "subjectTags": [
+    "phone",
+    "mobile",
+    "video",
+    "subtitles",
+    "portrait",
+    "player"
+   ],
+   "composition": "full-scene",
+   "textDensity": "none",
+   "qualityScore": 81,
+   "suitableRoles": [
+    "section-media",
+    "gallery-media"
+   ],
+   "usage": "page",
+   "annotator": "engineer",
+   "annotatedAt": "2026-12-04T07:53:27.937Z"
+  },
+  "/images/scene-note-review.svg": {
+   "path": "/images/scene-note-review.svg",
+   "width": 320,
+   "height": 180,
+   "orientation": "landscape",
+   "dominantColors": [],
+   "contentDescription": "扁平插画：桌面上摆放一张带复选框的核对清单卡片、一支笔和右侧露出边缘的笔记本电脑，呈现逐项核对记录的场景。",
+   "subjectTags": [
+    "desk",
+    "checklist",
+    "pen",
+    "laptop",
+    "review",
+    "verification"
+   ],
+   "composition": "full-scene",
+   "textDensity": "none",
+   "qualityScore": 81,
+   "suitableRoles": [
+    "section-media",
+    "gallery-media",
+    "atmospheric-background"
+   ],
+   "usage": "page",
+   "annotator": "engineer",
+   "annotatedAt": "2026-12-04T07:53:27.937Z"
+  },
+  "/images/icon-shield-verify.svg": {
+   "path": "/images/icon-shield-verify.svg",
+   "width": 96,
+   "height": 96,
+   "orientation": "square",
+   "dominantColors": [],
+   "contentDescription": "盾牌配对勾的核验徽章图标，右上加一枚带对勾的琥珀色小圆徽，与待核验印章图标配套使用。",
+   "subjectTags": [
+    "shield",
+    "check",
+    "verified",
+    "badge",
+    "trust",
+    "icon"
+   ],
+   "composition": "isolated-subject",
+   "textDensity": "none",
+   "qualityScore": 84,
+   "suitableRoles": [
+    "icon"
+   ],
+   "usage": "page",
+   "annotator": "engineer",
+   "annotatedAt": "2026-12-04T07:53:27.937Z"
+  },
+  "/images/icon-browser-puzzle.svg": {
+   "path": "/images/icon-browser-puzzle.svg",
+   "width": 96,
+   "height": 96,
+   "orientation": "square",
+   "dominantColors": [],
+   "contentDescription": "浏览器窗口图标，内容区有一个虚线扩展插槽和一块带凸起与缺口的琥珀色拼图块。",
+   "subjectTags": [
+    "browser",
+    "puzzle",
+    "extension",
+    "plugin",
+    "slot",
+    "icon"
+   ],
+   "composition": "isolated-subject",
+   "textDensity": "none",
+   "qualityScore": 83,
+   "suitableRoles": [
+    "icon"
+   ],
+   "usage": "page",
+   "annotator": "engineer",
+   "annotatedAt": "2026-12-04T07:53:27.937Z"
+  },
+  "/images/pool-desk.jpg": {
+   "path": "/images/pool-desk.jpg",
+   "width": 960,
+   "height": 595,
+   "orientation": "landscape",
+   "dominantColors": [],
+   "contentDescription": "书桌一角，笔记本和摊开的资料，手写笔记清晰可见。",
+   "subjectTags": [
+    "desk",
+    "notebook",
+    "notes",
+    "study",
+    "paper"
+   ],
+   "composition": "detail",
+   "textDensity": "none",
+   "qualityScore": 72,
+   "suitableRoles": [
+    "section-media",
+    "gallery-media"
+   ],
+   "usage": "pool",
+   "annotator": "maker",
+   "annotatedAt": "2026-11-28T00:00:00.000Z",
+   "sourceEtag": "62e2fb162323d96a79e9b99ba66a16cb",
+   "credit": "Negative Space via Pexels",
+   "derivedFrom": "Pexels-licensed original, cropped excerpt",
+   "verifiedAt": "2026-11-28"
+  },
+  "/images/pool-couch.jpg": {
+   "path": "/images/pool-couch.jpg",
+   "width": 960,
+   "height": 595,
+   "orientation": "landscape",
+   "dominantColors": [],
+   "contentDescription": "深夜的沙发与屏幕光，观看者正对着视频逐句核对字幕。",
+   "subjectTags": [
+    "couch",
+    "night",
+    "streaming",
+    "screen",
+    "subtitle"
+   ],
+   "composition": "detail",
+   "textDensity": "none",
+   "qualityScore": 72,
+   "suitableRoles": [
+    "section-media",
+    "gallery-media"
+   ],
+   "usage": "pool",
+   "annotator": "maker",
+   "annotatedAt": "2026-11-28T00:00:00.000Z",
+   "sourceEtag": "10786dfc5d2f65d89d09f25b085ac087",
+   "credit": "osama naser via Pexels",
+   "derivedFrom": "Pexels-licensed original, cropped excerpt",
+   "verifiedAt": "2026-11-28"
+  },
+  "/images/pool-cafe.jpg": {
+   "path": "/images/pool-cafe.jpg",
+   "width": 960,
+   "height": 595,
+   "orientation": "landscape",
+   "dominantColors": [],
+   "contentDescription": "咖啡馆桌面上的一部手机与耳机，安静的学习角落。",
+   "subjectTags": [
+    "cafe",
+    "phone",
+    "earbuds",
+    "mobile",
+    "learning"
+   ],
+   "composition": "detail",
+   "textDensity": "none",
+   "qualityScore": 72,
+   "suitableRoles": [
+    "gallery-media",
+    "gallery-media"
+   ],
+   "usage": "pool",
+   "annotator": "maker",
+   "annotatedAt": "2026-11-28T00:00:00.000Z",
+   "sourceEtag": "0014651596e463a13f1cf394e6644b05",
+   "credit": "Negative Space via Pexels",
+   "derivedFrom": "Pexels-licensed original, cropped excerpt",
+   "verifiedAt": "2026-11-28"
+  },
+  "/images/pool-commute.jpg": {
+   "path": "/images/pool-commute.jpg",
+   "width": 960,
+   "height": 595,
+   "orientation": "landscape",
+   "dominantColors": [],
+   "contentDescription": "车厢内握着手机看视频的手部特写，窗外景物移动模糊。",
+   "subjectTags": [
+    "commute",
+    "train",
+    "hands",
+    "phone",
+    "video"
+   ],
+   "composition": "detail",
+   "textDensity": "none",
+   "qualityScore": 72,
+   "suitableRoles": [
+    "gallery-media",
+    "gallery-media"
+   ],
+   "usage": "pool",
+   "annotator": "maker",
+   "annotatedAt": "2026-11-28T00:00:00.000Z",
+   "sourceEtag": "ad2a758de6a6e4441e7a0f0ccf761b88",
+   "credit": "GURYAN via Pexels",
+   "derivedFrom": "Pexels-licensed original, cropped excerpt",
+   "verifiedAt": "2026-11-28"
+  },
+  "/images/pool-notebook.jpg": {
+   "path": "/images/pool-notebook.jpg",
+   "width": 960,
+   "height": 595,
+   "orientation": "landscape",
+   "dominantColors": [],
+   "contentDescription": "摊开的笔记本与笔尖，正在记录逐句对照的翻译笔记。",
+   "subjectTags": [
+    "notebook",
+    "pen",
+    "writing",
+    "notes",
+    "translation"
+   ],
+   "composition": "detail",
+   "textDensity": "none",
+   "qualityScore": 72,
+   "suitableRoles": [
+    "gallery-media",
+    "gallery-media"
+   ],
+   "usage": "pool",
+   "annotator": "maker",
+   "annotatedAt": "2026-11-28T00:00:00.000Z",
+   "sourceEtag": "80ff89b36c653108047045b93a764dff",
+   "credit": "Negative Space via Pexels",
+   "derivedFrom": "Pexels-licensed original, cropped excerpt",
+   "verifiedAt": "2026-11-28"
+  },
+  "/images/pool-night.jpg": {
+   "path": "/images/pool-night.jpg",
+   "width": 960,
+   "height": 595,
+   "orientation": "landscape",
+   "dominantColors": [],
+   "contentDescription": "夜晚书桌前的屏幕与键盘，长时间观看学习的环境光。",
+   "subjectTags": [
+    "night",
+    "desk",
+    "screen",
+    "keyboard",
+    "study"
+   ],
+   "composition": "detail",
+   "textDensity": "none",
+   "qualityScore": 72,
+   "suitableRoles": [
+    "atmospheric-background",
+    "gallery-media"
+   ],
+   "usage": "pool",
+   "annotator": "maker",
+   "annotatedAt": "2026-11-28T00:00:00.000Z",
+   "sourceEtag": "29e77bfa799411838e863083115d86b5",
+   "credit": "osama naser via Pexels",
+   "derivedFrom": "Pexels-licensed original, cropped excerpt",
+   "verifiedAt": "2026-11-28"
+  },
+  "/images/pool-earbuds.jpg": {
+   "path": "/images/pool-earbuds.jpg",
+   "width": 960,
+   "height": 595,
+   "orientation": "landscape",
+   "dominantColors": [],
+   "contentDescription": "耳机与手机并排放在桌面，是随时开始字幕学习的小场景。",
+   "subjectTags": [
+    "earbuds",
+    "phone",
+    "desk",
+    "audio",
+    "mobile"
+   ],
+   "composition": "detail",
+   "textDensity": "none",
+   "qualityScore": 72,
+   "suitableRoles": [
+    "gallery-media",
+    "gallery-media"
+   ],
+   "usage": "pool",
+   "annotator": "maker",
+   "annotatedAt": "2026-11-28T00:00:00.000Z",
+   "sourceEtag": "e2de85ae353161d46ef0b8c19bf91239",
+   "credit": "Negative Space via Pexels",
+   "derivedFrom": "Pexels-licensed original, cropped excerpt",
+   "verifiedAt": "2026-11-28"
+  },
+  "/images/pool-video.jpg": {
+   "path": "/images/pool-video.jpg",
+   "width": 960,
+   "height": 595,
+   "orientation": "landscape",
+   "dominantColors": [],
+   "contentDescription": "视频画面里滚动出现的双语字幕，正在被逐句读取。",
+   "subjectTags": [
+    "video",
+    "subtitle",
+    "bilingual",
+    "screen",
+    "reading"
+   ],
+   "composition": "detail",
+   "textDensity": "none",
+   "qualityScore": 72,
+   "suitableRoles": [
+    "section-media",
+    "gallery-media"
+   ],
+   "usage": "pool",
+   "annotator": "maker",
+   "annotatedAt": "2026-11-28T00:00:00.000Z",
+   "sourceEtag": "fb671f661ad395f96762ad08fc06bd96",
+   "credit": "GURYAN via Pexels",
+   "derivedFrom": "Pexels-licensed original, cropped excerpt",
+   "verifiedAt": "2026-11-28"
+  },
+  "/images/pool-screen.jpg": {
+   "path": "/images/pool-screen.jpg",
+   "width": 960,
+   "height": 595,
+   "orientation": "landscape",
+   "dominantColors": [],
+   "contentDescription": "屏幕光下的侧影，观者正在视频里切换字幕语言。",
+   "subjectTags": [
+    "screen",
+    "silhouette",
+    "viewer",
+    "subtitle",
+    "evening"
+   ],
+   "composition": "detail",
+   "textDensity": "none",
+   "qualityScore": 72,
+   "suitableRoles": [
+    "atmospheric-background",
+    "gallery-media"
+   ],
+   "usage": "pool",
+   "annotator": "maker",
+   "annotatedAt": "2026-11-28T00:00:00.000Z",
+   "sourceEtag": "d1807a9ec082c990ed5804bf986163b0",
+   "credit": "osama naser via Pexels",
+   "derivedFrom": "Pexels-licensed original, cropped excerpt",
+   "verifiedAt": "2026-11-28"
   }
+ },
+ "vision": {
+  "lastVlmSuccessAt": "2026-11-28T05:49:58.604Z"
+ }
 }
