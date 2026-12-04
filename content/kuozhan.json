@@ -3,7 +3,7 @@
   "description": "五款已核验双语字幕扩展的逐款档案：会员起价、免费额度要点、平台支持、核验日期与来源链接，数字与首页对比表一致；InterSub、Dualsub、BilingualTube 三款待核验，不编数字。",
   "h1": "双语字幕扩展档案库：价格、额度与平台支持",
   "heroText": "每款一张档案卡：会员起价、免费额度要点、平台支持、核验日期与来源链接，数字与首页对比表一致。还没核验的三款只列名单，不编数字。",
-  "gridTitle": "已核验五款，一款一张档案卡",
+  "gridTitle": "已核验五款，统一核验日期 2026-11-28，一款一张档案卡",
   "ctas": [
     {
       "label": "回首页看五款对比表",
@@ -16,32 +16,32 @@
     {
       "id": "language-reactor",
       "title": "Language Reactor",
-      "meta": "核验日期 2026-11-28",
+      "meta": "付费方式：商店内购",
       "body": "会员起价：有 Pro 档，美元售价当日未读出，写「以官网为准」。免费额度要点：基础功能免费。平台支持：YouTube、Netflix 双语字幕，词句点译，各平台具体覆盖未逐项核验、以官网为准。商店页约 200 万用户、4.2 分（约 4.7K 评分）。来源：[Language Reactor 的 Chrome 应用商店页](https://chromewebstore.google.com/detail/language-reactor/hoombieeljmmljlkjmnheibnpciblicm)。"
     },
     {
       "id": "trancy",
       "title": "Trancy",
-      "meta": "核验日期 2026-11-28 · 2026-12-03 官网复核一致",
-      "body": "会员起价：两档付费会员（Premium、Premium + Advanced AI），付费档带 3 天试用，美元售价以官网为准。免费额度要点：YouTube 双语字幕、网页沉浸式翻译、字幕导出；收藏上限 100 词、50 句，PDF 翻译 50 页/月。付费额度：AI 字幕转写 40（高配 60）条视频/天，PDF 双语翻译 2000（高配 4000）页/月。平台支持：官网列出 YouTube、Netflix、HBO、Disney+、TED、Coursera、Udemy 等。来源：[Trancy 官网价格页](https://www.trancy.org/pricing)。"
+      "meta": "2026-12-03 官网复核一致",
+      "body": "会员起价：两档付费会员（Premium、Premium + Advanced AI），付费档带 3 天试用，美元售价以官网为准。免费额度要点：YouTube 双语字幕、网页沉浸式翻译、字幕导出；收藏上限 100 词、50 句，PDF 翻译 50 页/月。付费额度：AI 字幕转写 40（高配 60）条视频/天，PDF 双语翻译 2000（高配 4000）页/月。平台支持：官网列出 YouTube、Netflix、HBO、Disney+、TED、Coursera、Udemy 等。档位与额度读自[Trancy 官网价格页](https://www.trancy.org/pricing)。"
     },
     {
       "id": "read-frog",
       "title": "陪读蛙 Read Frog",
-      "meta": "核验日期 2026-11-28",
-      "body": "会员起价：Pro 2.50 美元/月（年付 30 美元）；Ultra 5.83 美元/月（年付 70 美元）。免费额度要点：网页翻译、视频双语字幕，每周约 12 万 token。付费亮点：AI 字幕转写每月 300 分钟（Ultra 1000 分钟），已安装超 24 万。来源：[Read Frog 官网价格页](https://readfrog.app/en/pricing)。"
+      "meta": "年付不打折：2.50 美元 × 12 = 30 美元",
+      "body": "会员起价：Pro 2.50 美元/月（年付 30 美元）；Ultra 5.83 美元/月（年付 70 美元）。免费额度要点：网页翻译、视频双语字幕，每周约 12 万 token。付费亮点：AI 字幕转写每月 300 分钟（Ultra 1000 分钟），已安装超 24 万。月付与年付价均取自[Read Frog 官网价格页](https://readfrog.app/en/pricing)。"
     },
     {
       "id": "linglass",
       "title": "Linglass",
-      "meta": "核验日期 2026-11-28",
+      "meta": "年付比月付省约 37%（59.99 vs 7.99×12=95.88 美元）",
       "body": "会员起价：Premium 7.99 美元/月，或 59.99 美元/年。免费额度要点：YouTube 双语字幕与闪卡复习。学习亮点：情境释义、逐句语法标注（JLPT/TOPIK/CEFR/HSK）、字幕导出 SRT/VTT/TXT。来源：[Linglass 官网](https://linglass.app/)。"
     },
     {
       "id": "immersive",
       "title": "沉浸式翻译",
-      "meta": "核验日期 2026-11-28",
-      "body": "会员起价：Pro 119.88 美元/年（每月 2000 万 token）；Max 239.88 美元/年。免费额度要点：网页与文档翻译可免费起步。平台支持：主打整页与文档双语翻译，视频字幕不是它的主战场；具体视频平台支持未逐项核验，以官网为准。来源：[沉浸式翻译官网价格页](https://immersivetranslate.com/pricing)。"
+      "meta": "Max 年费为 Pro 的两倍",
+      "body": "会员起价：Pro 119.88 美元/年（每月 2000 万 token）；Max 239.88 美元/年。免费额度要点：网页与文档翻译可免费起步。平台支持：主打整页与文档双语翻译，视频字幕不是它的主战场；具体视频平台支持未逐项核验，以官网为准。档位价取自[沉浸式翻译官网价格页](https://immersivetranslate.com/pricing)。"
     },
     {
       "id": "pending",
@@ -54,11 +54,11 @@
         },
         {
           "title": "Dualsub",
-          "body": "在视频上同时挂原文与译文两条字幕轨的扩展。价格与额度待核验。"
+          "body": "在视频上同时挂原文与译文两条字幕轨的扩展。装之前先在 Chrome 商店页确认它现时的定价。"
         },
         {
           "title": "BilingualTube",
-          "body": "面向 YouTube 的双语字幕扩展，原文与译文上下对照。价格与额度待核验。"
+          "body": "面向 YouTube 的双语字幕扩展，原文与译文上下对照。核验进度记录在[核验更新日志](/updates/)。"
         }
       ]
     }
