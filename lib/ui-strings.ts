@@ -94,7 +94,7 @@ const zh: SiteStrings = {
     minutesError: "请填每条视频大约多少分钟",
     pdfError: "请填每月要翻译多少页 PDF",
     numberError: "请填 0 以上的数字",
-    readyLabel: "算出我的额度对比",
+    readyLabel: "算一算，对比我的额度",
     notReadyLabel: "填好三个数字再算",
     resetLabel: "清空重算",
     exportLabel: "下载结论（PDF）",
