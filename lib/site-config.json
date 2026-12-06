@@ -136,7 +136,7 @@
       "description": "按你的用法推荐双语字幕插件：看剧、读 PDF、翻译强度与预算四项输入给出该装哪款、买哪档，候选含 Trancy、Language Reactor、陪读蛙与 Linglass，价格与免费额度标核验日期与来源。",
       "index": true,
       "navLabel": "插件推荐",
-      "lastModified": "2026-11-29",
+      "lastModified": "2026-12-05",
       "canonical": "/tuijian/"
     },
     {
@@ -191,11 +191,11 @@
       "contentKey": "kuozhan",
       "role": "content",
       "routeArchetype": "article_guide",
-      "title": "双语字幕扩展档案库：价格、额度与平台支持",
-      "description": "五款已核验双语字幕扩展的逐款档案：会员起价、免费额度要点、平台支持、核验日期与来源链接，数字与首页对比表一致；InterSub、Dualsub、BilingualTube 三款待核验，不编数字。",
+      "title": "双语字幕插件有哪些？8 款双语字幕扩展档案（价格、额度、平台支持）",
+      "description": "双语字幕插件有哪些？逐款列 8 款：五款已核验（Language Reactor、Trancy、陪读蛙、Linglass、沉浸式翻译）的会员起价、免费额度与平台支持；InterSub、Dualsub、BilingualTube 三款待核验，不编数字。",
       "index": true,
       "navLabel": "扩展档案库",
-      "lastModified": "2026-12-03",
+      "lastModified": "2026-12-06",
       "canonical": "/kuozhan/"
     }
   ],
