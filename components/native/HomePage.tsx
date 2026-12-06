@@ -105,7 +105,7 @@ function splitHeadline(text: string): [string, string] {
   return [text, ""];
 }
 
-// 备用素材池：从已署名的 Pexels 原片裁出的备用画面，登记在 /images/vision-manifest.json。
+// 备用素材池：九张裁自已署名的 Pexels 原片（2026-11-28 核验），九张选自 Openverse 聚合的免费商用图库（2026-12-06 核验），全部登记在 /images/vision-manifest.json。
 const assetPool = [
   { src: "/images/pool-desk.jpg", alt: "书桌上摊开的笔记与电脑", cap: "pool-desk：核对价格时的工作桌。", credit: "照片：Negative Space via Pexels（pool-desk）" },
   { src: "/images/pool-couch.jpg", alt: "夜里在屏幕前看视频的人", cap: "pool-couch：夜里开着视频对字幕。", credit: "照片：osama naser via Pexels（pool-couch）" },
@@ -116,6 +116,15 @@ const assetPool = [
   { src: "/images/pool-night.jpg", alt: "夜晚书桌前的屏幕与键盘", cap: "pool-night：长时间观看学习的环境光。", credit: "照片：osama naser via Pexels（pool-night）" },
   { src: "/images/pool-earbuds.jpg", alt: "耳机与手机并排放在桌面", cap: "pool-earbuds：随时开始字幕学习的小场景。", credit: "照片：Negative Space via Pexels（pool-earbuds）" },
   { src: "/images/pool-screen.jpg", alt: "屏幕光下的侧影", cap: "pool-screen：切换字幕语言的观者侧影。", credit: "照片：osama naser via Pexels（pool-screen）" },
+  { src: "/images/pool-tv.jpg", alt: "客厅里电视机正在播放电影画面", cap: "pool-tv：客厅电视正播放影片，家庭观影场景。", credit: "照片：cogdogblog via Flickr（pool-tv）" },
+  { src: "/images/pool-theater.jpg", alt: "装饰华丽的剧场大厅与舞台", cap: "pool-theater：剧场大厅的灯光与舞台。", credit: "照片：Paul Lowry via Flickr（pool-theater）" },
+  { src: "/images/pool-laptopcoffee.jpg", alt: "木桌上的笔记本电脑与一杯咖啡", cap: "pool-laptopcoffee：随身笔记本加咖啡的学习角。", credit: "照片：topten5 via Flickr（pool-laptopcoffee）" },
+  { src: "/images/pool-typing.jpg", alt: "双手在笔记本电脑键盘上敲字特写", cap: "pool-typing：敲键盘查资料的手部特写。", credit: "照片：Matt Moloney via StockSnap（pool-typing）" },
+  { src: "/images/pool-books.jpg", alt: "深色背景上的书堆特写", cap: "pool-books：一摞待翻阅的书。", credit: "照片：Horia Varlan via Flickr（pool-books）" },
+  { src: "/images/pool-readingroom.jpg", alt: "图书馆大阅览室的长桌与高窗", cap: "pool-readingroom：图书馆大阅览室。", credit: "照片：vincent desjardins via Flickr（pool-readingroom）" },
+  { src: "/images/pool-cinema.jpg", alt: "灯光暗下的影院放映间", cap: "pool-cinema：放映厅灯光暗下的一刻。", credit: "照片：big-ashb via Flickr（pool-cinema）" },
+  { src: "/images/pool-medialab.jpg", alt: "带多块屏幕的现代开放式自习区", cap: "pool-medialab：带屏幕的开放式自习区。", credit: "照片：University of Michigan MSIS via Flickr（pool-medialab）" },
+  { src: "/images/pool-desksetup.jpg", alt: "昏暗房间里的三屏工作台", cap: "pool-desksetup：多屏对照资料的工作台。", credit: "照片：creecher94 via Flickr（pool-desksetup）" },
 ];
 
 export default function HomePage({ route, content, config }: NativeRouteProps) {
@@ -330,7 +339,7 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
               ))}
             </ul>
             <p className="asset-pool-credit">
-              九张画面都裁自站内已在用的 Pexels 免费商用原片，摄影师署名、授权链接与用途逐张登记在 /images/vision-manifest.json，统一核验日期 2026-11-28。
+              备用画面共十八张：前九张裁自站内已在用的 Pexels 免费商用原片（核验日期 2026-11-28），后九张选自 Openverse 聚合的免费商用图库，以 CC BY 2.0／CC0 授权收录（核验日期 2026-12-06）；每张的摄影师署名、授权链接与来源页都逐张登记在 /images/vision-manifest.json。
             </p>
           </div>
         </section>

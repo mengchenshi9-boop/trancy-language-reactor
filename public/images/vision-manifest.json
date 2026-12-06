@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-04T00:00:00.000Z",
+ "updatedAt": "2026-12-06T00:00:00.000Z",
  "assets": {
   "/images/commute-phone.jpg": {
    "path": "/images/commute-phone.jpg",
@@ -608,6 +608,287 @@
    "credit": "osama naser via Pexels",
    "derivedFrom": "Pexels-licensed original, cropped excerpt",
    "verifiedAt": "2026-11-28"
+  },
+  "/images/pool-tv.jpg": {
+   "path": "/images/pool-tv.jpg",
+   "width": 960,
+   "height": 595,
+   "orientation": "landscape",
+   "dominantColors": [],
+   "contentDescription": "客厅里的平板电视正播放影片，是家庭夜间观影的场景。",
+   "subjectTags": [
+    "tv",
+    "living-room",
+    "movie",
+    "streaming",
+    "home"
+   ],
+   "composition": "full-scene",
+   "textDensity": "none",
+   "qualityScore": 75,
+   "suitableRoles": [
+    "section-media",
+    "gallery-media"
+   ],
+   "usage": "pool",
+   "annotator": "maker",
+   "annotatedAt": "2026-12-06T00:00:00.000Z",
+   "sourceEtag": "c81297092ff5fe6649d6e586feec504c",
+   "credit": "cogdogblog via Flickr",
+   "derivedFrom": "Openverse-listed original (CC BY 2.0), cropped & resized",
+   "verifiedAt": "2026-12-06",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+   "creatorUrl": "https://www.flickr.com/photos/37996646802@N01",
+   "sourcePage": "https://www.flickr.com/photos/37996646802@N01/5080381552"
+  },
+  "/images/pool-theater.jpg": {
+   "path": "/images/pool-theater.jpg",
+   "width": 960,
+   "height": 595,
+   "orientation": "landscape",
+   "dominantColors": [],
+   "contentDescription": "装饰华丽的剧场大厅，舞台与楼座灯光交织。",
+   "subjectTags": [
+    "theater",
+    "stage",
+    "auditorium",
+    "lights",
+    "venue"
+   ],
+   "composition": "full-scene",
+   "textDensity": "none",
+   "qualityScore": 75,
+   "suitableRoles": [
+    "atmospheric-background",
+    "gallery-media"
+   ],
+   "usage": "pool",
+   "annotator": "maker",
+   "annotatedAt": "2026-12-06T00:00:00.000Z",
+   "sourceEtag": "021e81af6fdec16e0199bd1d59c6c540",
+   "credit": "Paul Lowry via Flickr",
+   "derivedFrom": "Openverse-listed original (CC BY 2.0), cropped & resized",
+   "verifiedAt": "2026-12-06",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+   "creatorUrl": "https://www.flickr.com/photos/10039026@N03",
+   "sourcePage": "https://www.flickr.com/photos/10039026@N03/2704174452"
+  },
+  "/images/pool-laptopcoffee.jpg": {
+   "path": "/images/pool-laptopcoffee.jpg",
+   "width": 960,
+   "height": 595,
+   "orientation": "landscape",
+   "dominantColors": [],
+   "contentDescription": "木桌上的笔记本电脑显示着页面，旁边放着一杯咖啡。",
+   "subjectTags": [
+    "laptop",
+    "coffee",
+    "desk",
+    "study"
+   ],
+   "composition": "full-scene",
+   "textDensity": "none",
+   "qualityScore": 75,
+   "suitableRoles": [
+    "section-media",
+    "gallery-media"
+   ],
+   "usage": "pool",
+   "annotator": "maker",
+   "annotatedAt": "2026-12-06T00:00:00.000Z",
+   "sourceEtag": "d2b5a92be4cf1419da14d5f962d523b4",
+   "credit": "topten5 via Flickr",
+   "derivedFrom": "Openverse-listed original (CC BY 2.0), cropped & resized",
+   "verifiedAt": "2026-12-06",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+   "creatorUrl": "https://www.flickr.com/photos/185174148@N07",
+   "sourcePage": "https://www.flickr.com/photos/185174148@N07/49568734367"
+  },
+  "/images/pool-typing.jpg": {
+   "path": "/images/pool-typing.jpg",
+   "width": 960,
+   "height": 595,
+   "orientation": "landscape",
+   "dominantColors": [],
+   "contentDescription": "双手在笔记本电脑键盘上输入的特写。",
+   "subjectTags": [
+    "typing",
+    "hands",
+    "keyboard",
+    "laptop",
+    "close-up"
+   ],
+   "composition": "detail",
+   "textDensity": "none",
+   "qualityScore": 75,
+   "suitableRoles": [
+    "gallery-media"
+   ],
+   "usage": "pool",
+   "annotator": "maker",
+   "annotatedAt": "2026-12-06T00:00:00.000Z",
+   "sourceEtag": "5185e042d9a33c0cd1b032bcf82a1bd1",
+   "credit": "Matt Moloney via StockSnap",
+   "derivedFrom": "Openverse-listed original (CC0 1.0), cropped & resized",
+   "verifiedAt": "2026-12-06",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "creatorUrl": "https://mjmolo.com",
+   "sourcePage": "https://stocksnap.io/photo/computer-laptop-TQGYQENQAP"
+  },
+  "/images/pool-books.jpg": {
+   "path": "/images/pool-books.jpg",
+   "width": 960,
+   "height": 595,
+   "orientation": "landscape",
+   "dominantColors": [],
+   "contentDescription": "深色背景上的一摞书，书脊色彩分明。",
+   "subjectTags": [
+    "books",
+    "stack",
+    "reading",
+    "study"
+   ],
+   "composition": "detail",
+   "textDensity": "none",
+   "qualityScore": 75,
+   "suitableRoles": [
+    "gallery-media"
+   ],
+   "usage": "pool",
+   "annotator": "maker",
+   "annotatedAt": "2026-12-06T00:00:00.000Z",
+   "sourceEtag": "a06827bed7f972a2ef9d97cc3c7bb4b5",
+   "credit": "Horia Varlan via Flickr",
+   "derivedFrom": "Openverse-listed original (CC BY 2.0), cropped & resized",
+   "verifiedAt": "2026-12-06",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+   "creatorUrl": "https://www.flickr.com/photos/10361931@N06",
+   "sourcePage": "https://www.flickr.com/photos/10361931@N06/4264037742"
+  },
+  "/images/pool-readingroom.jpg": {
+   "path": "/images/pool-readingroom.jpg",
+   "width": 960,
+   "height": 595,
+   "orientation": "landscape",
+   "dominantColors": [],
+   "contentDescription": "图书馆大阅览室，长桌与拱形高窗，读者散坐其间。",
+   "subjectTags": [
+    "library",
+    "reading-room",
+    "study",
+    "architecture"
+   ],
+   "composition": "full-scene",
+   "textDensity": "none",
+   "qualityScore": 75,
+   "suitableRoles": [
+    "atmospheric-background",
+    "section-media"
+   ],
+   "usage": "pool",
+   "annotator": "maker",
+   "annotatedAt": "2026-12-06T00:00:00.000Z",
+   "sourceEtag": "a68917d00486785c174231c4475280ba",
+   "credit": "(vincent desjardins) via Flickr",
+   "derivedFrom": "Openverse-listed original (CC BY 2.0), cropped & resized",
+   "verifiedAt": "2026-12-06",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+   "creatorUrl": "https://www.flickr.com/photos/44613506@N07",
+   "sourcePage": "https://www.flickr.com/photos/44613506@N07/5432356930"
+  },
+  "/images/pool-cinema.jpg": {
+   "path": "/images/pool-cinema.jpg",
+   "width": 960,
+   "height": 595,
+   "orientation": "landscape",
+   "dominantColors": [],
+   "contentDescription": "放映厅内灯光暗下，银幕光洒在座位上。",
+   "subjectTags": [
+    "cinema",
+    "screen",
+    "dark",
+    "audience",
+    "movie"
+   ],
+   "composition": "full-scene",
+   "textDensity": "none",
+   "qualityScore": 75,
+   "suitableRoles": [
+    "atmospheric-background",
+    "gallery-media"
+   ],
+   "usage": "pool",
+   "annotator": "maker",
+   "annotatedAt": "2026-12-06T00:00:00.000Z",
+   "sourceEtag": "9b66643ce715e833528596b56afb4179",
+   "credit": "big-ashb via Flickr",
+   "derivedFrom": "Openverse-listed original (CC BY 2.0), cropped & resized",
+   "verifiedAt": "2026-12-06",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+   "creatorUrl": "https://www.flickr.com/photos/26673904@N00",
+   "sourcePage": "https://www.flickr.com/photos/26673904@N00/4107604100"
+  },
+  "/images/pool-medialab.jpg": {
+   "path": "/images/pool-medialab.jpg",
+   "width": 960,
+   "height": 595,
+   "orientation": "landscape",
+   "dominantColors": [],
+   "contentDescription": "开放式自习区里摆着带屏幕的工位与沙发座。",
+   "subjectTags": [
+    "study-lab",
+    "screens",
+    "lounge",
+    "learning"
+   ],
+   "composition": "full-scene",
+   "textDensity": "none",
+   "qualityScore": 75,
+   "suitableRoles": [
+    "section-media",
+    "gallery-media"
+   ],
+   "usage": "pool",
+   "annotator": "maker",
+   "annotatedAt": "2026-12-06T00:00:00.000Z",
+   "sourceEtag": "f4e0e90154a53e6e0060f7ff1f10a9a4",
+   "credit": "University of Michigan MSIS via Flickr",
+   "derivedFrom": "Openverse-listed original (CC BY 2.0), cropped & resized",
+   "verifiedAt": "2026-12-06",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+   "creatorUrl": "https://www.flickr.com/photos/67605459@N07",
+   "sourcePage": "https://www.flickr.com/photos/67605459@N07/6443296953"
+  },
+  "/images/pool-desksetup.jpg": {
+   "path": "/images/pool-desksetup.jpg",
+   "width": 960,
+   "height": 595,
+   "orientation": "landscape",
+   "dominantColors": [],
+   "contentDescription": "昏暗房间里的三块屏幕工作台，适合对照查资料。",
+   "subjectTags": [
+    "monitors",
+    "desk",
+    "dark",
+    "workspace"
+   ],
+   "composition": "full-scene",
+   "textDensity": "none",
+   "qualityScore": 75,
+   "suitableRoles": [
+    "atmospheric-background",
+    "gallery-media"
+   ],
+   "usage": "pool",
+   "annotator": "maker",
+   "annotatedAt": "2026-12-06T00:00:00.000Z",
+   "sourceEtag": "95de4c57934524a3c84a4a3c94167244",
+   "credit": "creecher94 via Flickr",
+   "derivedFrom": "Openverse-listed original (CC BY 2.0), cropped & resized",
+   "verifiedAt": "2026-12-06",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+   "creatorUrl": "https://www.flickr.com/photos/42736403@N08",
+   "sourcePage": "https://www.flickr.com/photos/42736403@N08/5439996103"
   }
  },
  "vision": {

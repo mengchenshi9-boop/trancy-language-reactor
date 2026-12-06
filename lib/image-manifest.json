@@ -146,6 +146,32 @@
     "height": 96,
     "variants": []
   },
+  "/images/pool-books.jpg": {
+    "width": 960,
+    "height": 595,
+    "variants": [
+      {
+        "src": "/images/derived/pool-books.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/pool-books.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/pool-books.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/pool-books.w960.webp",
+        "width": 960,
+        "format": "webp"
+      }
+    ]
+  },
   "/images/pool-cafe.jpg": {
     "width": 960,
     "height": 595,
@@ -167,6 +193,32 @@
       },
       {
         "src": "/images/derived/pool-cafe.w960.webp",
+        "width": 960,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/pool-cinema.jpg": {
+    "width": 960,
+    "height": 595,
+    "variants": [
+      {
+        "src": "/images/derived/pool-cinema.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/pool-cinema.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/pool-cinema.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/pool-cinema.w960.webp",
         "width": 960,
         "format": "webp"
       }
@@ -250,6 +302,32 @@
       }
     ]
   },
+  "/images/pool-desksetup.jpg": {
+    "width": 960,
+    "height": 595,
+    "variants": [
+      {
+        "src": "/images/derived/pool-desksetup.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/pool-desksetup.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/pool-desksetup.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/pool-desksetup.w960.webp",
+        "width": 960,
+        "format": "webp"
+      }
+    ]
+  },
   "/images/pool-earbuds.jpg": {
     "width": 960,
     "height": 595,
@@ -271,6 +349,58 @@
       },
       {
         "src": "/images/derived/pool-earbuds.w960.webp",
+        "width": 960,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/pool-laptopcoffee.jpg": {
+    "width": 960,
+    "height": 595,
+    "variants": [
+      {
+        "src": "/images/derived/pool-laptopcoffee.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/pool-laptopcoffee.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/pool-laptopcoffee.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/pool-laptopcoffee.w960.webp",
+        "width": 960,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/pool-medialab.jpg": {
+    "width": 960,
+    "height": 595,
+    "variants": [
+      {
+        "src": "/images/derived/pool-medialab.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/pool-medialab.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/pool-medialab.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/pool-medialab.w960.webp",
         "width": 960,
         "format": "webp"
       }
@@ -328,6 +458,32 @@
       }
     ]
   },
+  "/images/pool-readingroom.jpg": {
+    "width": 960,
+    "height": 595,
+    "variants": [
+      {
+        "src": "/images/derived/pool-readingroom.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/pool-readingroom.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/pool-readingroom.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/pool-readingroom.w960.webp",
+        "width": 960,
+        "format": "webp"
+      }
+    ]
+  },
   "/images/pool-screen.jpg": {
     "width": 960,
     "height": 595,
@@ -349,6 +505,84 @@
       },
       {
         "src": "/images/derived/pool-screen.w960.webp",
+        "width": 960,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/pool-theater.jpg": {
+    "width": 960,
+    "height": 595,
+    "variants": [
+      {
+        "src": "/images/derived/pool-theater.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/pool-theater.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/pool-theater.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/pool-theater.w960.webp",
+        "width": 960,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/pool-tv.jpg": {
+    "width": 960,
+    "height": 595,
+    "variants": [
+      {
+        "src": "/images/derived/pool-tv.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/pool-tv.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/pool-tv.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/pool-tv.w960.webp",
+        "width": 960,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/pool-typing.jpg": {
+    "width": 960,
+    "height": 595,
+    "variants": [
+      {
+        "src": "/images/derived/pool-typing.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/pool-typing.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/pool-typing.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/pool-typing.w960.webp",
         "width": 960,
         "format": "webp"
       }
