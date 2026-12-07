@@ -197,6 +197,17 @@
       "navLabel": "扩展档案库",
       "lastModified": "2026-12-06",
       "canonical": "/kuozhan/"
+    },
+    {
+      "path": "/youtube-shuangyu-zimu/",
+      "contentKey": "youtube-shuangyu-zimu",
+      "role": "guide",
+      "title": "YouTube 双语字幕怎么开：浏览器扩展安装步骤与排查",
+      "description": "在 YouTube 开中英双语字幕的完整步骤：确认视频有 CC，装浏览器扩展同屏显示双语；主流扩展盘点、与原生自动翻译的差别、手机端限制与排查清单。",
+      "index": true,
+      "navLabel": "YouTube 双语字幕教程",
+      "lastModified": "2026-12-07",
+      "canonical": "/youtube-shuangyu-zimu/"
     }
   ],
   "nav": [
@@ -215,6 +226,10 @@
     {
       "label": "Trancy vs Language Reactor",
       "href": "/trancy-vs-language-reactor/"
+    },
+{
+      "label": "YouTube 双语字幕教程",
+      "href": "/youtube-shuangyu-zimu/"
     },
     {
       "label": "隐私政策",

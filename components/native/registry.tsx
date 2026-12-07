@@ -14,6 +14,7 @@ import AboutPage from "./AboutPage";
 import MethodologyPage from "./MethodologyPage";
 import UpdatesPage from "./UpdatesPage";
 import KuozhanPage from "./KuozhanPage";
+import YouTubeShuangyuZimuPage from "./YouTubeShuangyuZimuPage";
 
 // AUTO-COMPOSED by the per-route native authoring pass — entries are
 // merged per route from each accepted patch; hand edits are overwritten.
@@ -36,5 +37,6 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/methodology/": MethodologyPage,
   "/updates/": UpdatesPage,
   "/kuozhan/": KuozhanPage,
+  "/youtube-shuangyu-zimu/": YouTubeShuangyuZimuPage,
 };
 
