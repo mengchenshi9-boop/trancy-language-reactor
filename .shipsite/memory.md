@@ -27,6 +27,7 @@ _(none yet)_
 - 2026-12-04 · 首页换算器已逐家按真实档位判档：QuotaCalculator.tsx 中 Linglass 与沉浸式翻译 covers 不再写死（有实际用量即判覆盖，注释写明官网档位依据），Read Frog 按 0/≤300/≤1000 判。m16ol1 旧问题已关闭。 — why: 2026-12-04 源码实测并经 build check + QA repro 确认；后续改动不得再把 covers 写回 true。 (from run_cfb8f70c-9ce)
 
 ## Lessons
+- 2026-12-07 · Cross-page inbound links required by the build check must live in the page's own copy source (content/*.json bodies), not be injected by the page component's tsx — the add_page_link_missing probe reads the copy; tsx-inje — why: Run on 2026-12 (youtube-shuangyu-zimu page): first run_build_check failed with the links only in components/native/*Page.tsx; appending one sentence with the markdown link to each content JSON and reverting the tsx sections made the check pass. (from run_b66ad135-f5e)
 - 2026-12-06 · /tuijian/ 去重（站长要求「每条事实只说一次」）的正确做法是重排而非删句：正文「每个价格和额度都带核验日期与来源」段是核验流程的唯一完整版（含「规则见数据核验方法…核验更新日志…联系与更正」），FAQ「数据多久更新一次？」只答「每 30 天重核一轮，有错即改」、不带这些链接词组。QA 验收锚点是渲染页 main p:has-text('规则见数据核验方法') 恰 1 处（不是 0 处）；Trancy 的 AI 转写卖点同页出现次 — why: 该 finding（orq_r4l0dq5bsc）连续三轮拦上线：run_f16e80aa-fac 删多留少，run_b7fcdb13-8ce 把应保留的完整版删成 0 处——都是「补丁式删句」失败；QA 按期望 1 处的锚点复测，删干净也算失败。 (from run_6b3559b3-58d-infra-qa)
 - 2026-12-04 · 「看剧先看平台支持与字幕阅读体验」只在四项输入里说一次，场景段直接给答案，不再复述。 — why: QA sent it back on /tuijian/ (from copy agent)
 - 2026-12-04 · 「核验日期 2026-11-28」全页只写在候选名单开头一次，不在标题或逐条里重复。 — why: QA sent it back on /tuijian/ (from copy agent)
