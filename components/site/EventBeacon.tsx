@@ -35,7 +35,6 @@ function scheduleFlush() {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: payload,
-        keepalive: true,
         credentials: "same-origin",
       }).catch(() => {
         /* a lost event is never the visitor's problem */

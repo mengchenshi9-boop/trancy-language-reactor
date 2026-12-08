@@ -20,7 +20,12 @@ async function collect(page, tag) {
     if (m.type() === "error" && !t.includes("[Report Only]") && !t.includes("report-only")) results.consoleErrors.push(`${tag}: ${t.slice(0, 160)}`);
   });
   page.on("requestfailed", (r) => {
-    if (r.url().startsWith(BASE)) results.failedRequests.push(`${tag}: ${r.url().slice(0, 120)}`);
+    if (!r.url().startsWith(BASE)) return;
+    // A pagehide beacon cancelled because the test closes the page is not a
+    // network failure; any other error text counts.
+    const err = r.failure()?.errorText || "";
+    if (r.url().includes("/api/_site/events") && /closed|destroyed|aborted|cancel/i.test(err)) return;
+    results.failedRequests.push(`${tag}: ${r.url().slice(0, 120)} ${err}`);
   });
   page.on("response", (r) => {
     if (r.url().startsWith(BASE) && r.status() >= 400) results.failedRequests.push(`${tag}: ${r.status()} ${r.url().slice(0, 120)}`);
