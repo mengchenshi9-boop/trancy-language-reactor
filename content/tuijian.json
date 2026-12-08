@@ -120,7 +120,7 @@
             "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
           }
         ],
-        "lastCheckedAt": "2026-11-28"
+        "lastCheckedAt": null
       }
     },
     {
@@ -134,7 +134,7 @@
         },
         {
           "title": "第二步：按预算核对免费额度",
-          "body": "先把每款的免费档额度换算成你每周的使用量。以 Read Frog 为例，免费档每周约 12 万 tokens 的内置 AI 额度（[Read Frog 官网，2026-11-28 读](https://readfrog.ai)），按每句查一词估算够用几天，自己算一遍比看广告语直观。Trancy 与 Language Reactor 的会员价格逐项对比放在 [Trancy vs Language Reactor 页](/trancy-vs-language-reactor/)，两款的定价口径不同，直接看换算结果更公平。额度接近的候选，留给第三步决定。"
+          "body": "先把每款的免费档额度换算成你每周的使用量：按每句查一词估算够用几天，自己算一遍比看广告语直观，各家免费额度在[首页对比表](/)里逐项列出。Trancy 与 Language Reactor 的会员价格逐项对比放在 [Trancy vs Language Reactor 页](/trancy-vs-language-reactor/)，两款的定价口径不同，直接看换算结果更公平。额度接近的候选，留给第三步决定。"
         },
         {
           "title": "第三步：按学习功能定型",
@@ -144,7 +144,12 @@
           "title": "第四步：装两款试一周",
           "body": "把筛剩的两款都装上，各用几天。判断标准很具体：字幕加载是否稳定、点词翻译速度、生词导出格式你是否会用。一周后卸掉不趁手的那款，浏览器扩展卸载干净，不留后台负担。正式使用中遇到字幕不显示，按 [YouTube 双语字幕教程](/youtube-shuangyu-zimu/)里的排查顺序处理。"
         }
-      ]
+      ],
+      "image": {
+        "src": "/images/diagram-free-vs-paid.svg",
+        "alt": "免费档与付费档能力差别的示意",
+        "caption": "筛选第二步的口径：基础双语字幕各家免费档都有，差距集中在点词、AI 转写和 PDF。"
+      }
     },
     {
       "id": "scenarios",
@@ -165,13 +170,18 @@
         },
         {
           "title": "场景四：外文网页阅读为主，视频为辅",
-          "body": "推荐 Read Frog 或沉浸式翻译。Read Frog 的免费档含每周约 12 万 tokens 的内置 AI 额度，覆盖 YouTube、Netflix、Bilibili、Udemy、edX 的双语字幕（[Read Frog 官网，2026-11-28 读](https://readfrog.ai)）；沉浸式翻译则强在整页对照和 ai 字幕转写（[沉浸式翻译官网](https://immersivetranslate.com)）。以读为主的人，逐词精学功能用不上，不必为此付费。"
+          "body": "推荐 Read Frog 或沉浸式翻译：以读为主的人，逐词精学功能用不上，不必为此付费。Read Frog 能顺带看 YouTube、Netflix、Bilibili、Udemy 和 edX 的双语字幕，沉浸式翻译强在整页对照和 ai 字幕转写（[沉浸式翻译官网](https://immersivetranslate.com)）；两者的免费额度数字，在上面清单和[首页对比表](/)里都查得到。"
         },
         {
           "title": "场景五：价格敏感，只想先免费用",
-          "body": "先从免费档用起：Read Frog 每周约 12 万 tokens、Linglass 免费安装即用（各家免费范围以官网当前标注为准，[Language Reactor 官网，2026-11-28 读](https://www.languagereactor.com)）。把免费的用出习惯，再看额度是否逼你升级，[首页的额度换算](/)帮你把各家额度折成同一单位再比。付费前先读[数据核验方法](/methodology/)，确认价格是最近一次核验的数字。"
+          "body": "先从免费档用起：Read Frog 和 Linglass 的免费档都能长期用（各家免费范围以官网当前标注为准，[Language Reactor 官网，2026-11-28 读](https://www.languagereactor.com)）。把免费的用出习惯，再看额度是否逼你升级，[首页的额度换算](/)帮你把各家额度折成同一单位再比。付费前先读[数据核验方法](/methodology/)，确认价格是最近一次核验的数字。"
         }
-      ]
+      ],
+      "image": {
+        "src": "/images/diagram-dual-subtitles.svg",
+        "alt": "播放器里一行原文一行译文的双语字幕示意",
+        "caption": "五种场景最后都是同一件事：播放器里出现一行原文、一行译文。"
+      }
     },
     {
       "id": "faq",

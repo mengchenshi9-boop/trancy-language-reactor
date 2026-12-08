@@ -5,8 +5,8 @@
   "heroText": "想在看 YouTube 视频时同时显示原文字幕和中文翻译，装一个浏览器扩展就能做到：先选一款支持 YouTube 的双语字幕插件，在 Chrome 应用商店或扩展官网安装，再打开视频点一次开关。整个安装不超过五分钟，本文按步骤带你走完，并给出五款常用扩展在 YouTube 上的支持情况和常见故障的排查办法。",
   "ctas": [
     {
-      "label": "查看双语字幕插件对比表",
-      "href": "/",
+      "label": "回首页用额度换算",
+      "href": "/#calculator",
       "primary": true
     },
     {
@@ -23,7 +23,7 @@
       "steps": [
         {
           "title": "选一款支持 YouTube 的扩展",
-          "body": "不是每款双语字幕插件都覆盖 YouTube。先到[双语字幕插件对比表](/)确认你选的那款支持 YouTube，再往下装。Language Reactor、Trancy、InterSub、Dualsub、BilingualTube 都支持 YouTube。"
+          "body": "不是每款双语字幕插件都覆盖 YouTube。Language Reactor、Trancy、InterSub、Dualsub、BilingualTube 这五款都支持；其余候选先到[双语字幕插件对比表](/)确认覆盖你常看的平台，再往下装。"
         },
         {
           "title": "从应用商店安装",
@@ -37,7 +37,12 @@
           "title": "设置学习语言与翻译语言",
           "body": "在扩展的设置里把翻译语言选成中文。之后字幕会一行原文一行译文；想调字号或字幕位置，也在同一处设置。"
         }
-      ]
+      ],
+      "image": {
+        "src": "/images/diagram-install-steps.svg",
+        "alt": "在 Chrome 应用商店安装双语字幕扩展的步骤示意",
+        "caption": "四步示意：选款 → 商店安装 → 播放页开启 → 设置语言。"
+      }
     },
     {
       "id": "paichu",

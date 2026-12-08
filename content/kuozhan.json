@@ -160,7 +160,7 @@
             "sourceUrl": "https://linglass.com/"
           }
         ],
-        "lastCheckedAt": "2026-11-28"
+        "lastCheckedAt": null
       },
       "image": {
         "src": "/images/stage-night-watch.png",
@@ -215,7 +215,7 @@
               "ev_041"
             ],
             "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions",
-            "observedAt": "2026-12-08T03:33:16.346Z"
+            "observedAt": "2026-12-08"
           },
           {
             "cells": [
@@ -230,7 +230,7 @@
               "ev_041"
             ],
             "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions",
-            "observedAt": "2026-12-08T03:33:16.346Z"
+            "observedAt": "2026-12-08"
           },
           {
             "cells": [
@@ -245,7 +245,7 @@
               "ev_041"
             ],
             "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions",
-            "observedAt": "2026-12-08T03:33:16.346Z"
+            "observedAt": "2026-12-08"
           },
           {
             "cells": [
@@ -260,7 +260,7 @@
               "ev_041"
             ],
             "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions",
-            "observedAt": "2026-12-08T03:33:16.346Z"
+            "observedAt": "2026-12-08"
           },
           {
             "cells": [
@@ -275,10 +275,10 @@
               "ev_041"
             ],
             "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions",
-            "observedAt": "2026-12-08T03:33:16.346Z"
+            "observedAt": "2026-12-08"
           }
         ],
-        "lastCheckedAt": "2026-12-08T03:33:16.346Z"
+        "lastCheckedAt": "2026-12-08"
       }
     }
   ],

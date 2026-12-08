@@ -14,22 +14,18 @@ export function HomePage({ route, content, config }: PageProps) {
     <PageShell route={route} content={content} config={config}>
       <div className="ss-edgeband" aria-hidden="true"><i className="o" /><i className="t" /></div>
       <section className="ss-hero">
-        <div className="ss-hero-grid">
-          <div>
-            <h1 className="ss-h1">{content.h1}</h1>
-            <p className="ss-lede"><Inline text={content.heroText} /></p>
-            {content.ctas.length ? (
-              <div className="ss-hero-ctas">
-                {content.ctas.map((cta) => (
-                  <a key={cta.href} className={cta.primary ? "btn btn-primary" : "btn btn-secondary"} href={cta.href}>{cta.label}</a>
-                ))}
-              </div>
-            ) : null}
-          </div>
-          <div id="calculator" className="ss-tool-anchor">
-            <QuotaCalculator strings={strings.tool} />
-          </div>
+        <h1 className="ss-h1">{content.h1}</h1>
+        <p className="ss-lede"><Inline text={content.heroText} /></p>
+        <div id="calculator" className="ss-tool-anchor ss-secgap">
+          <QuotaCalculator strings={strings.tool} />
         </div>
+        {content.ctas.length ? (
+          <div className="ss-hero-ctas">
+            {content.ctas.map((cta) => (
+              <a key={cta.href} className={cta.primary ? "btn btn-primary" : "btn btn-secondary"} href={cta.href}>{cta.label}</a>
+            ))}
+          </div>
+        ) : null}
       </section>
       {content.sections.map((section) => (
         <SectionBlock key={section.id} section={section} />

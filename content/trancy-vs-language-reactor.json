@@ -113,7 +113,7 @@
             "sourceUrl": "https://www.trancy.org/pricing"
           }
         ],
-        "lastCheckedAt": "2026-11-28"
+        "lastCheckedAt": null
       }
     },
     {
@@ -129,12 +129,17 @@
           "title": "Language Reactor 的覆盖面",
           "body": "只支持 Netflix 和 YouTube 两个网站，浏览器只有桌面版 Chrome。它另有一个网页版阅读工具可以导入文章和书，但视频双语字幕离不开 Chrome 桌面端。"
         }
-      ]
+      ],
+      "image": {
+        "src": "/images/diagram-platform-matrix.svg",
+        "alt": "Trancy 与 Language Reactor 平台覆盖对比示意",
+        "caption": "平台覆盖示意：Trancy 面宽，Language Reactor 深耕 Netflix 与 YouTube。"
+      }
     },
     {
       "id": "choose-which",
       "title": "怎么选：三种典型用法",
-      "body": "把上面的数字和平台支持合起来，你的情况多半落在下面三种之一。还没装过任何双语字幕插件的话，先看双语字幕插件有哪些里的完整档案，再回来对号入座。",
+      "body": "把上面的数字和平台支持合起来，你的情况多半落在下面三种之一。",
       "steps": [
         {
           "title": "你只在 Netflix 上看剧",

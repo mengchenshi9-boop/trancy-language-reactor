@@ -16,6 +16,9 @@ export const systemStyles: string = `
 .ss-body{max-width:75ch;margin:0 0 12px}
 .ss-small{font-size:13px;color:var(--ink-soft)}
 .ss-secgap{margin-top:28px}
+/* One reading measure, centred in the container when nothing sits beside it */
+.ss-measure{max-width:75ch;margin-left:auto;margin-right:auto}
+.ss-section .ss-small.ss-secgap{max-width:75ch;margin-left:auto;margin-right:auto}
 
 /* ---------- skip link ---------- */
 .skip-link{position:fixed;left:16px;top:0;transform:translateY(-120%);z-index:60;background:var(--accent);color:#fff;padding:10px 18px;border-radius:10px;transition:transform .15s}
@@ -91,21 +94,17 @@ export const systemStyles: string = `
 }
 
 /* ---------- hero ---------- */
-.ss-hero{padding:48px 0 40px}
-.ss-hero-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px;align-items:start}
+.ss-hero{padding:40px 0 40px}
+.ss-hero .ss-lede{margin-bottom:0}
 .ss-hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
 .ss-hero .quota-calculator{scroll-margin-top:80px}
-@media (max-width:900px){
-  .ss-hero-grid{grid-template-columns:1fr;gap:28px}
-}
 @media (max-width:760px){
   /* phone: h1, then the tool, then the lede and CTAs — the tool on the first screen */
-  .ss-hero-grid{display:flex;flex-direction:column;gap:16px}
-  .ss-hero-grid > div:first-child{display:contents}
-  .ss-hero-grid .ss-h1{order:1}
-  .ss-hero-grid .ss-tool-anchor{order:2}
-  .ss-hero-grid .ss-lede{order:3;margin-bottom:0}
-  .ss-hero-grid .ss-hero-ctas{order:4;margin-top:0}
+  .ss-hero{display:flex;flex-direction:column}
+  .ss-hero > .ss-h1{order:1}
+  .ss-hero > .ss-tool-anchor{order:2}
+  .ss-hero > .ss-lede{order:3;margin-bottom:0}
+  .ss-hero > .ss-hero-ctas{order:4;margin-top:0}
 }
 
 /* ---------- tables ---------- */
@@ -132,9 +131,11 @@ export const systemStyles: string = `
 /* ---------- items / steps ---------- */
 .ss-items{margin-top:16px}
 .ss-items .ss-h3{margin-top:16px}
-.ss-steps{counter-reset:step;margin:16px 0 0;padding:0;list-style:none;max-width:75ch}
-.ss-steps li{counter-increment:step;padding:12px 0 12px 44px;position:relative}
-.ss-steps li::before{content:counter(step);position:absolute;left:0;top:12px;width:28px;height:28px;border-radius:999px;background:#F5F7F6;border:1.5px solid var(--edge);display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700}
+.ss-steps{counter-reset:step;margin:16px 0 0;padding:0;list-style:none}
+.ss-steps li{counter-increment:step;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-card);padding:14px 16px 12px 54px;position:relative;margin-top:10px}
+.ss-steps li::before{content:counter(step);position:absolute;left:14px;top:16px;width:28px;height:28px;border-radius:999px;background:#F5F7F6;border:1.5px solid var(--edge);display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700}
+.ss-steps li strong{display:block;font-size:16px;margin-bottom:4px}
+.ss-steps li .ss-body{margin-bottom:0}
 
 /* ---------- filter tools (档案库 / 推荐) ---------- */
 .filter-chips{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
@@ -151,7 +152,7 @@ export const systemStyles: string = `
 .filter-empty{background:var(--surface);border-radius:var(--radius-card);padding:24px;color:var(--ink-soft);margin-top:16px}
 
 /* ---------- FAQ ---------- */
-.ss-faq{max-width:75ch}
+.ss-faq{max-width:75ch;margin-left:auto;margin-right:auto}
 .ss-faq details{background:var(--surface);border-radius:var(--radius-control);padding:0 18px;margin-top:10px}
 .ss-faq summary{cursor:pointer;font-weight:700;padding:14px 0;font-size:16px;min-height:44px;display:flex;align-items:center}
 .ss-faq details[open] summary{color:var(--accent)}

@@ -60,53 +60,75 @@ export function DataTable({ table }: { table: PageTable }) {
 }
 
 export function SectionBlock({ section }: { section: PageSection }) {
-  return (
-    <section id={section.id} className="ss-section">
-      <h2 className="ss-h2">{section.title}</h2>
-      {section.body ? <p className="ss-body"><Inline text={section.body} /></p> : null}
-      {section.meta ? <p className="ss-small">{section.meta}</p> : null}
-      {section.table ? <div className="ss-secgap"><DataTable table={section.table} /></div> : null}
-      {section.directory?.length ? (
-        <div className="ss-cards">
-          {section.directory.map((entry) => (
-            <article key={entry.name} className="ss-card">
-              <h3 className="ss-h3">{entry.name}</h3>
-              <p>{entry.blurb}</p>
-              <span className="ss-small">{entry.platforms} · {entry.pricing}</span>
-              <span className="chip chip-pending ss-small">待核验</span>
-            </article>
-          ))}
-        </div>
-      ) : null}
-      {section.items?.length ? (
-        <div className="ss-items">
-          {section.items.map((item) => (
-            <div key={item.title}>
-              <h3 className="ss-h3">{item.title}</h3>
-              <p className="ss-body"><Inline text={item.body} /></p>
-            </div>
-          ))}
-        </div>
-      ) : null}
-      {section.steps?.length ? (
-        <ol className="ss-steps">
-          {section.steps.map((step) => (
-            <li key={step.title}>
-              <strong>{step.title}</strong>
-              <p className="ss-body"><Inline text={step.body} /></p>
-            </li>
-          ))}
-        </ol>
-      ) : null}
-      {section.image ? (
-        <figure className="ss-secgap">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={section.image.src} alt={section.image.alt} style={{ maxWidth: "100%", borderRadius: 16 }} />
-          {section.image.caption ? <figcaption className="ss-small">{section.image.caption}</figcaption> : null}
-        </figure>
-      ) : null}
-    </section>
-  );
+  // Prose runs (heading, body, meta, items, steps) are grouped into .ss-measure
+  // columns centred in the container; wide blocks (table, cards, figure) keep
+  // the full content width. Child order follows the content file exactly.
+  const blocks: ReactNode[] = [];
+  let prose: ReactNode[] = [];
+  const flush = () => {
+    if (prose.length) {
+      blocks.push(<div className="ss-measure" key={`m${blocks.length}`}>{prose}</div>);
+      prose = [];
+    }
+  };
+  prose.push(<h2 className="ss-h2" key="h2">{section.title}</h2>);
+  if (section.body) prose.push(<p className="ss-body" key="body"><Inline text={section.body} /></p>);
+  if (section.meta) prose.push(<p className="ss-small" key="meta">{section.meta}</p>);
+  if (section.table) {
+    flush();
+    blocks.push(<div className="ss-secgap" key="table"><DataTable table={section.table} /></div>);
+  }
+  if (section.directory?.length) {
+    flush();
+    blocks.push(
+      <div className="ss-cards" key="dir">
+        {section.directory.map((entry) => (
+          <article key={entry.name} className="ss-card">
+            <h3 className="ss-h3">{entry.name}</h3>
+            <p>{entry.blurb}</p>
+            <span className="ss-small">{entry.platforms} · {entry.pricing}</span>
+            <span className="chip chip-pending ss-small">待核验</span>
+          </article>
+        ))}
+      </div>
+    );
+  }
+  if (section.items?.length) {
+    prose.push(
+      <div className="ss-items" key="items">
+        {section.items.map((item) => (
+          <div key={item.title}>
+            <h3 className="ss-h3">{item.title}</h3>
+            <p className="ss-body"><Inline text={item.body} /></p>
+          </div>
+        ))}
+      </div>
+    );
+  }
+  if (section.steps?.length) {
+    prose.push(
+      <ol className="ss-steps" key="steps">
+        {section.steps.map((step) => (
+          <li key={step.title}>
+            <strong>{step.title}</strong>
+            <p className="ss-body"><Inline text={step.body} /></p>
+          </li>
+        ))}
+      </ol>
+    );
+  }
+  if (section.image) {
+    flush();
+    blocks.push(
+      <figure className="ss-secgap" key="fig">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={section.image.src} alt={section.image.alt} style={{ maxWidth: "100%", borderRadius: 16 }} />
+        {section.image.caption ? <figcaption className="ss-small">{section.image.caption}</figcaption> : null}
+      </figure>
+    );
+  }
+  flush();
+  return <section id={section.id} className="ss-section">{blocks}</section>;
 }
 
 export function FaqBlock({ faq, heading, id }: { faq: { question: string; answer: string }[]; heading: string; id?: string }) {

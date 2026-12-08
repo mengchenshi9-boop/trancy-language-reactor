@@ -6,984 +6,435 @@
   "language": "zh",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor：扩展对比与额度换算",
-    "description": "双语字幕扩展怎么选：Trancy、Language Reactor、Read Frog、Linglass 的平台支持、免费额度与价格对比表，加一个额度换算器，每个格子带核验日期。",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "首页",
-    "role": "home",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "df300154656d36f876bb775005ab5b18a232b8501deafc2da0b4a429f0ef7042",
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:91290e26549d15eed6970b41bf9607f24fc58d3133abceb859b459e905cd9c83",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-08"
-  },
-  {
-    "path": "/youtube-shuangyu-zimu/",
-    "contentKey": "youtube-shuangyu-zimu",
-    "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor：YouTube 双语字幕怎么开",
-    "description": "YouTube 双语字幕怎么开：浏览器扩展安装四步走，五款常用扩展的平台支持对比，以及字幕不出现、不翻译时的排查办法。",
-    "index": true,
-    "canonical": "/youtube-shuangyu-zimu/",
-    "navLabel": "YouTube 双语字幕教程",
-    "role": "guide",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/youtube-shuangyu-zimu/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "39e7b2c7a79b1d7fd5996737ad82b0eadb37c232efa8b16f41d3f8adefc511c0",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:a1ddf25180ef99ff32c77e564b26549a82249ab2de8a3f8706c58d4d42b2e639",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-08"
-  },
-  {
-    "path": "/tuijian/",
-    "contentKey": "tuijian",
-    "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor：双语字幕插件推荐",
-    "description": "不知道双语字幕插件该装哪款？按平台、预算和用法给出推荐：YouTube 选 Language Reactor 或 InterSub，Netflix 对比 Trancy 与 Linglass，免费额度与支持平台于 2026-11-28 逐项核验。",
-    "index": true,
-    "canonical": "/tuijian/",
-    "navLabel": "插件推荐",
-    "role": "tool_adjacent",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/tuijian/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "99923f9335b54ce8f8717c6e75ba2d557e30291cb13e32aa6d62be99f6390817",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:f1825db2e599b845a56f3de818936f4527e9b6497d6843480abe827ad3110027",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-08"
-  },
-  {
-    "path": "/trancy-vs-language-reactor/",
-    "contentKey": "trancy-vs-language-reactor",
-    "title": "双语字幕插件选型：Trancy vs Language Reactor 对比（价格与额度）",
-    "description": "双语字幕插件 Trancy 与 Language Reactor 的会员价格、免费额度和平台支持逐项对比：Premium $3.49/月起，Language Reactor Pro $5.95/月，含核验日期与选型建议。",
-    "index": true,
-    "canonical": "/trancy-vs-language-reactor/",
-    "navLabel": "Trancy vs Language Reactor",
-    "role": "compare",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/trancy-vs-language-reactor/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "afc700db7411e0879a08c673dce7e68d1e8e174775aba38681b8572a5475615c",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:2278bfcc57b5aecd9347acbafab1ef3ddab63fe8d8e9e5872b6a0afb4c318574",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-08"
-  },
-  {
-    "path": "/kuozhan/",
-    "contentKey": "kuozhan",
-    "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor：双语字幕插件有哪些？",
-    "description": "双语字幕插件有哪些？8 款双语字幕扩展档案：Trancy、Language Reactor、沉浸式翻译、Read Frog、Linglass、InterSub、Dualsub、BilingualTube，逐款列出平台支持、免费额度与会员价格，2026-11-28 核验。",
-    "index": true,
-    "canonical": "/kuozhan/",
-    "navLabel": "扩展档案库",
-    "role": "directory",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/kuozhan/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "a4e69860f59a7a97445470ba4cbff06222271ca90533397a67ff2e90249c67f8",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:b2099e7bfb477fbb8c80dd969ac3e8847cae5e3ac88082f3b6f3310ba8b63978",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-08"
-  },
-  {
-    "path": "/methodology/",
-    "contentKey": "methodology",
-    "title": "数据核验方法：每个格子怎么来、何时复核 | 双语字幕扩展选型",
-    "description": "双语字幕扩展对比表的每个数字都来自官方页面。本文说明数据来源、逐格核验方式、复核周期与局限，最近一次全量核验为 2026-11-28。",
-    "index": true,
-    "canonical": "/methodology/",
-    "navLabel": "数据核验方法",
-    "role": "guide",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/methodology/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "e93ba9aab3dab6b28a9ea4aceaa2b419c0435176481322e411f21bfb2a8d4e86",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:a85407f4809ef185b013f0b1bcf278730a6daa004bb5592e9f1bd31718cc797e",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-08"
-  },
-  {
-    "path": "/updates/",
-    "contentKey": "updates",
-    "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor：核验更新日志",
-    "description": "双语字幕扩展的价格与额度会变。这里是本站的核验更新日志：每次复核了哪些官方页面、读到了什么变化，全部标明读取日期。",
-    "index": true,
-    "canonical": "/updates/",
-    "navLabel": "核验更新日志",
-    "role": "article",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/updates/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "6151e2ce916028f26e9c567262f6baed0497d9753a1c25c4b408938ef3f6619e",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:a7f7a20ab92a25e60313fc0d3564ba9956d950b6991b6ec626c5e461f677610c",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-08"
-  },
-  {
-    "path": "/about/",
-    "contentKey": "about",
-    "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor：关于本站",
-    "description": "本站是独立运营的双语字幕插件选型参考：谁在维护、数据怎么核验、利益立场如何声明，都在这一页说清。",
-    "index": true,
-    "canonical": "/about/",
-    "navLabel": "关于本站",
-    "role": "about",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/about/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "a0265f24d25e494b01e923a90c63a63bc5d2469b8b74a2a57e20b60a255bd297",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:c35cb9799a6702b27c53ee9742d94e55929b04987e6267a9c8c48ae5ca10db51",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-08"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor：联系与更正",
-    "description": "发现价格、额度或平台支持数据有误，或对本站内容有建议？通过页面下方的留言表单联系我们，写明页面和数据行即可更快处理。",
-    "index": false,
-    "canonical": "/contact/",
-    "navLabel": "联系与更正",
-    "role": "contact",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "7c4d89c5518f32a90b96c6dc48d332dd09c672491fa61a6ed02d13cd890529e2",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:d68bfa38f6ffb1b5536c0bc5adb8a1fb9379fd6f899e916e4360640fef2a768d",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-08"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor：隐私政策",
-    "description": "本站收集哪些信息、留言表单的数据如何保存与删除、是否使用统计工具，本页一并说明。",
-    "index": false,
-    "canonical": "/privacy/",
-    "navLabel": "隐私政策",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/privacy/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "5003dd7035ec61987500727cac19d52d070d63792a49fe8775354932ddf0e5f9",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:8653a82a21dbfd15407f15f03b2991498a09e7343bfab93555fcba2bb01a3af4",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-08"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor：服务条款",
-    "description": "本站服务条款：独立对比网站的使用范围、免责声明、知识产权与联系方式说明。",
-    "index": false,
-    "canonical": "/terms/",
-    "navLabel": "服务条款",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/terms/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "d7147f721c763f4080899db81d8c131d4099bfa9fe1ca177b335936950b8daee",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:e9b86e9f53bf42234b21a5463ddca78c9a6d8b18a366a94d7a7672ddc1a9cb3e",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-08"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor：扩展对比与额度换算",
+      "description": "双语字幕扩展怎么选：Trancy、Language Reactor、Read Frog、Linglass 的平台支持、免费额度与价格对比表，加一个额度换算器，每个格子带核验日期。",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "首页",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "df300154656d36f876bb775005ab5b18a232b8501deafc2da0b4a429f0ef7042",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:91290e26549d15eed6970b41bf9607f24fc58d3133abceb859b459e905cd9c83",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-08"
+    },
+    {
+      "path": "/youtube-shuangyu-zimu/",
+      "contentKey": "youtube-shuangyu-zimu",
+      "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor：YouTube 双语字幕怎么开",
+      "description": "YouTube 双语字幕怎么开：浏览器扩展安装四步走，五款常用扩展的平台支持对比，以及字幕不出现、不翻译时的排查办法。",
+      "index": true,
+      "canonical": "/youtube-shuangyu-zimu/",
+      "navLabel": "YouTube 双语字幕教程",
+      "role": "guide",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/youtube-shuangyu-zimu/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "39e7b2c7a79b1d7fd5996737ad82b0eadb37c232efa8b16f41d3f8adefc511c0",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:a1ddf25180ef99ff32c77e564b26549a82249ab2de8a3f8706c58d4d42b2e639",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-08"
+    },
+    {
+      "path": "/tuijian/",
+      "contentKey": "tuijian",
+      "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor：双语字幕插件推荐",
+      "description": "不知道双语字幕插件该装哪款？按平台、预算和用法给出推荐：YouTube 选 Language Reactor 或 InterSub，Netflix 对比 Trancy 与 Linglass，免费额度与支持平台于 2026-11-28 逐项核验。",
+      "index": true,
+      "canonical": "/tuijian/",
+      "navLabel": "插件推荐",
+      "role": "tool_adjacent",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/tuijian/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "99923f9335b54ce8f8717c6e75ba2d557e30291cb13e32aa6d62be99f6390817",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:f1825db2e599b845a56f3de818936f4527e9b6497d6843480abe827ad3110027",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-08"
+    },
+    {
+      "path": "/trancy-vs-language-reactor/",
+      "contentKey": "trancy-vs-language-reactor",
+      "title": "双语字幕插件选型：Trancy vs Language Reactor 对比（价格与额度）",
+      "description": "双语字幕插件 Trancy 与 Language Reactor 的会员价格、免费额度和平台支持逐项对比：Premium $3.49/月起，Language Reactor Pro $5.95/月，含核验日期与选型建议。",
+      "index": true,
+      "canonical": "/trancy-vs-language-reactor/",
+      "navLabel": "Trancy vs Language Reactor",
+      "role": "compare",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/trancy-vs-language-reactor/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "afc700db7411e0879a08c673dce7e68d1e8e174775aba38681b8572a5475615c",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:2278bfcc57b5aecd9347acbafab1ef3ddab63fe8d8e9e5872b6a0afb4c318574",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-08"
+    },
+    {
+      "path": "/kuozhan/",
+      "contentKey": "kuozhan",
+      "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor：双语字幕插件有哪些？",
+      "description": "双语字幕插件有哪些？8 款双语字幕扩展档案：Trancy、Language Reactor、沉浸式翻译、Read Frog、Linglass、InterSub、Dualsub、BilingualTube，逐款列出平台支持、免费额度与会员价格，2026-11-28 核验。",
+      "index": true,
+      "canonical": "/kuozhan/",
+      "navLabel": "扩展档案库",
+      "role": "directory",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/kuozhan/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "a4e69860f59a7a97445470ba4cbff06222271ca90533397a67ff2e90249c67f8",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:b2099e7bfb477fbb8c80dd969ac3e8847cae5e3ac88082f3b6f3310ba8b63978",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-08"
+    },
+    {
+      "path": "/methodology/",
+      "contentKey": "methodology",
+      "title": "数据核验方法：每个格子怎么来、何时复核 | 双语字幕扩展选型",
+      "description": "双语字幕扩展对比表的每个数字都来自官方页面。本文说明数据来源、逐格核验方式、复核周期与局限，最近一次全量核验为 2026-11-28。",
+      "index": true,
+      "canonical": "/methodology/",
+      "navLabel": "数据核验方法",
+      "role": "guide",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/methodology/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "e93ba9aab3dab6b28a9ea4aceaa2b419c0435176481322e411f21bfb2a8d4e86",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:a85407f4809ef185b013f0b1bcf278730a6daa004bb5592e9f1bd31718cc797e",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-08"
+    },
+    {
+      "path": "/updates/",
+      "contentKey": "updates",
+      "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor：核验更新日志",
+      "description": "双语字幕扩展的价格与额度会变。这里是本站的核验更新日志：每次复核了哪些官方页面、读到了什么变化，全部标明读取日期。",
+      "index": true,
+      "canonical": "/updates/",
+      "navLabel": "核验更新日志",
+      "role": "article",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/updates/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "6151e2ce916028f26e9c567262f6baed0497d9753a1c25c4b408938ef3f6619e",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:a7f7a20ab92a25e60313fc0d3564ba9956d950b6991b6ec626c5e461f677610c",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-08"
+    },
+    {
+      "path": "/about/",
+      "contentKey": "about",
+      "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor：关于本站",
+      "description": "本站是独立运营的双语字幕插件选型参考：谁在维护、数据怎么核验、利益立场如何声明，都在这一页说清。",
+      "index": true,
+      "canonical": "/about/",
+      "navLabel": "关于本站",
+      "role": "about",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/about/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "a0265f24d25e494b01e923a90c63a63bc5d2469b8b74a2a57e20b60a255bd297",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:c35cb9799a6702b27c53ee9742d94e55929b04987e6267a9c8c48ae5ca10db51",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-08"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor：联系与更正",
+      "description": "发现价格、额度或平台支持数据有误，或对本站内容有建议？通过页面下方的留言表单联系我们，写明页面和数据行即可更快处理。",
+      "index": false,
+      "canonical": "/contact/",
+      "navLabel": "联系与更正",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "7c4d89c5518f32a90b96c6dc48d332dd09c672491fa61a6ed02d13cd890529e2",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:d68bfa38f6ffb1b5536c0bc5adb8a1fb9379fd6f899e916e4360640fef2a768d",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-08"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor：隐私政策",
+      "description": "本站收集哪些信息、留言表单的数据如何保存与删除、是否使用统计工具，本页一并说明。",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "隐私政策",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "5003dd7035ec61987500727cac19d52d070d63792a49fe8775354932ddf0e5f9",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:8653a82a21dbfd15407f15f03b2991498a09e7343bfab93555fcba2bb01a3af4",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-08"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor：服务条款",
+      "description": "本站服务条款：独立对比网站的使用范围、免责声明、知识产权与联系方式说明。",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "服务条款",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "d7147f721c763f4080899db81d8c131d4099bfa9fe1ca177b335936950b8daee",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:e9b86e9f53bf42234b21a5463ddca78c9a6d8b18a366a94d7a7672ddc1a9cb3e",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-08"
+    }
+  ],
   "nav": [
-  {
-    "label": "首页",
-    "href": "/"
-  }
-],
+    {
+      "label": "首页",
+      "href": "/"
+    }
+  ],
   "navGroups": [
-  {
-    "label": "指南",
-    "items": [
-      {
-        "label": "插件推荐",
-        "href": "/tuijian/"
-      },
-      {
-        "label": "Trancy vs Language React",
-        "href": "/trancy-vs-language-reactor/"
-      },
-      {
-        "label": "扩展档案库",
-        "href": "/kuozhan/"
-      },
-      {
-        "label": "YouTube 教程",
-        "href": "/youtube-shuangyu-zimu/"
-      }
-    ]
-  }
-],
+    {
+      "label": "指南",
+      "items": [
+        {
+          "label": "插件推荐",
+          "href": "/tuijian/"
+        },
+        {
+          "label": "Trancy vs Language React",
+          "href": "/trancy-vs-language-reactor/"
+        },
+        {
+          "label": "扩展档案库",
+          "href": "/kuozhan/"
+        },
+        {
+          "label": "YouTube 教程",
+          "href": "/youtube-shuangyu-zimu/"
+        }
+      ]
+    }
+  ],
   "navMore": [],
   "design": {
-  "background": "#eef2ef",
-  "surface": "#ffffff",
-  "text": "#14232b",
-  "accent": "#a31621",
-  "font": "system-ui, sans-serif"
-},
-  "visual": {
-  "layoutArchetype": "字幕条档案式：浅冷地面上一张墨色工具卡与整幅核验对比表交替，长文页以中栏阅读宽度配侧栏实拍或页内索引",
-  "navigationModel": "细页眉：左端双条标 + 站名词标，右端一组文字链接（不超过五条）；手机上一枚 44px 菜单按钮展开同一组链接的抽屉，页",
-  "heroComposition": "首屏左列标题（h1 两行内，40px 档）与一行短导语（18px，一行到两行，不写长句），右列换算器整卡为主体；390p",
-  "radiusFamily": "卡片 16px、控件与按钮 10px、字幕条 12px；照片与表格直切",
-  "buttonGeometry": "主按钮高 46px、左右内边距 26px、10px 圆角、深红实心；未就绪同形降饱和（#C87B82）加 aria-di",
-  "surfaceTreatment": "靠明度分层：冷雾地面、纯白面板，不画外框线、不加投影；输入处用 1.5px 边标出",
-  "backgroundTexture": "无纹理：地面与面板两块纯色平面，视觉重量来自字幕条、表格与实拍",
-  "dataDisplay": "对比表每格一格一事实，格尾小字核验日期与来源链接；结论以双行字幕条呈现；手机上每行变带标签小卡",
-  "iconLanguage": "几乎不用图标：唯一图形是双条品牌标与字幕条母题，外部来源用带下划线文字",
-  "sectionSequence": [
-    "hero-tool",
-    "comparison-table",
-    "how-we-verify",
-    "faq",
-    "closing-action"
-  ],
-  "density": "comfortable",
-  "motion": "subtle",
-  "motionMotifs": [
-    "算一算按下后结论字幕条 200ms 自下淡入",
-    "搜索过滤即时更新，无等待动画"
-  ],
-  "typeScale": 1.33,
-  "headingWeight": 700,
-  "headingCase": "none",
-  "contentMeasure": 48,
-  "maxWidth": 1120,
-  "colors": {
     "background": "#eef2ef",
     "surface": "#ffffff",
     "text": "#14232b",
     "accent": "#a31621",
-    "secondary": "#f5c518",
-    "gradient": {
-      "angle": 165,
-      "from": "#e5d8d6",
-      "to": "#d8b0b1"
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "字幕条档案式：浅冷地面上一张墨色工具卡与整幅核验对比表交替，长文页以中栏阅读宽度配侧栏实拍或页内索引",
+    "navigationModel": "细页眉：左端双条标 + 站名词标，右端一组文字链接（不超过五条）；手机上一枚 44px 菜单按钮展开同一组链接的抽屉，页",
+    "heroComposition": "首屏左列标题（h1 两行内，40px 档）与一行短导语（18px，一行到两行，不写长句），右列换算器整卡为主体；390p",
+    "radiusFamily": "卡片 16px、控件与按钮 10px、字幕条 12px；照片与表格直切",
+    "buttonGeometry": "主按钮高 46px、左右内边距 26px、10px 圆角、深红实心；未就绪同形降饱和（#C87B82）加 aria-di",
+    "surfaceTreatment": "靠明度分层：冷雾地面、纯白面板，不画外框线、不加投影；输入处用 1.5px 边标出",
+    "backgroundTexture": "无纹理：地面与面板两块纯色平面，视觉重量来自字幕条、表格与实拍",
+    "dataDisplay": "对比表每格一格一事实，格尾小字核验日期与来源链接；结论以双行字幕条呈现；手机上每行变带标签小卡",
+    "iconLanguage": "几乎不用图标：唯一图形是双条品牌标与字幕条母题，外部来源用带下划线文字",
+    "sectionSequence": [
+      "hero-tool",
+      "comparison-table",
+      "how-we-verify",
+      "faq",
+      "closing-action"
+    ],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "算一算按下后结论字幕条 200ms 自下淡入",
+      "搜索过滤即时更新，无等待动画"
+    ],
+    "typeScale": 1.33,
+    "headingWeight": 700,
+    "headingCase": "none",
+    "contentMeasure": 48,
+    "maxWidth": 1120,
+    "colors": {
+      "background": "#eef2ef",
+      "surface": "#ffffff",
+      "text": "#14232b",
+      "accent": "#a31621",
+      "secondary": "#f5c518",
+      "gradient": {
+        "angle": 165,
+        "from": "#e5d8d6",
+        "to": "#d8b0b1"
+      },
+      "font": "'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif",
+      "headingFont": "'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif"
     },
-    "font": "'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif",
-    "headingFont": "'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif"
-  },
-  "variantDefaults": {
-    "tool": "整卡白面板 16px 圆角、24px 内边距：输入一排、主按钮一枚、结论字幕条同卡出现；运行前结果区不摆示例；页尾回环动",
-    "faq": "问题 17px 半粗，答案紧随其下，问与答之间 28px，不画分隔线",
-    "footer": "更深一档的墨色整幅收尾：左端双条标与字标，右侧三组链接，底部一行 13px 免责小字",
-    "table": "表头 14px 半粗、正文 15px、行高 56px；只用留白与一条极浅行上线分行；手机上每行变带标签小卡",
-    "hero": "h1 一行到两行（40px 档），紧接一句 18px 导语；无眉标、无徽章、无第二段；390px 上标题两行内、导语一到"
-  },
-  "aestheticDirection": "字幕条档案：冷雾地面上的墨条与金译",
-  "customDialect": {
-    "space": {
-      "related": 1,
-      "group": 1.2,
-      "section": 1.3
+    "variantDefaults": {
+      "tool": "整卡白面板 16px 圆角、24px 内边距：输入一排、主按钮一枚、结论字幕条同卡出现；运行前结果区不摆示例；页尾回环动",
+      "faq": "问题 17px 半粗，答案紧随其下，问与答之间 28px，不画分隔线",
+      "footer": "更深一档的墨色整幅收尾：左端双条标与字标，右侧三组链接，底部一行 13px 免责小字",
+      "table": "表头 14px 半粗、正文 15px、行高 56px；只用留白与一条极浅行上线分行；手机上每行变带标签小卡",
+      "hero": "h1 一行到两行（40px 档），紧接一句 18px 导语；无眉标、无徽章、无第二段；390px 上标题两行内、导语一到"
     },
-    "displayFloorBoost": 1.1,
-    "textureOpacity": 0,
-    "motion": {
-      "duration": 0.9,
-      "distance": 0.8,
-      "ease": "cubic-bezier(0.3,0,0.2,1)"
-    }
-  },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "一行原文，一行译文",
-    "lede": "把八款双语字幕扩展的价格、额度与平台支持算成你自己的成本，两分钟定下装哪款。"
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
-  "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav"
+    "aestheticDirection": "字幕条档案：冷雾地面上的墨条与金译",
+    "customDialect": {
+      "space": {
+        "related": 1,
+        "group": 1.2,
+        "section": 1.3
       },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 5,
-            "children": [
-              {
-                "type": "hero",
-                "variant": "一级标题两行内 + 一句导语，左对齐，不带眉标与徽章",
-                "emphasis": "lead"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 7,
-            "children": [
-              {
-                "type": "tool",
-                "variant": "换算器整卡：三个数字输入一排、深红主按钮「算一算」、结论以双行字幕条落在同卡内，运行前结果区不摆示例",
-                "capability": "quota-calculator"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 12,
-            "children": [
-              {
-                "type": "table",
-                "variant": "核验对比表：每格带核验日期，来源为外链；手机上每行变带标签的小卡",
-                "source": "comparison-table",
-                "mobilePresentation": "cards"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 7,
-            "children": [
-              {
-                "type": "prose",
-                "source": "how-we-verify"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 5,
-            "children": [
-              {
-                "type": "media",
-                "variant": "实拍直切贴栏宽，左下缘一行 13px 说明",
-                "source": "how-we-verify"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "faq",
-        "source": "faq"
-      },
-      {
-        "type": "actions",
-        "variant": "收尾一条：链接回页首换算器，动作词用工具自己的动词「算一算」"
-      },
-      {
-        "type": "footer"
+      "displayFloorBoost": 1.1,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.9,
+        "distance": 0.8,
+        "ease": "cubic-bezier(0.3,0,0.2,1)"
       }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/trancy-vs-language-reactor/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "emphasis": "lead"
-        },
-        {
-          "type": "statusStrip",
-          "variant": "两栏结论各成一条双行字幕条：Trancy 一条、Language Reactor 一条，谁赢写在前",
-          "source": "verdict"
-        },
-        {
-          "type": "table",
-          "source": "price-quota-table",
-          "mobilePresentation": "cards"
-        },
-        {
-          "type": "dataGrid",
-          "variant": "平台支持矩阵：支持方式逐格，装不了的格如实写结构性限制",
-          "source": "platform-support",
-          "mobilePresentation": "cards"
-        },
-        {
-          "type": "cards",
-          "source": "choose-which"
-        },
-        {
-          "type": "faq",
-          "source": "faq"
-        },
-        {
-          "type": "actions",
-          "variant": "收尾：回首页换算器，动作词「算一算我的用量」"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "一行原文，一行译文",
+      "lede": "把八款双语字幕扩展的价格、额度与平台支持算成你自己的成本，两分钟定下装哪款。"
+    },
+    "signatureObject": "",
+    "subjectInventory": []
   },
-  "/tuijian/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "emphasis": "lead"
-        },
-        {
-          "type": "tool",
-          "variant": "推荐筛选：一个平台下拉置顶，选中即按平台过滤候选并给出首选字幕条结论",
-          "capability": "tuijian-filter"
-        },
-        {
-          "type": "cards",
-          "variant": "候选清单：每卡一条首选结论以双行字幕条置顶，支持平台与免费额度随其后",
-          "source": "candidate-list"
-        },
-        {
-          "type": "prose",
-          "source": "how-to-choose"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 7,
-              "children": [
-                {
-                  "type": "cards",
-                  "source": "scenarios"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 5,
-              "children": [
-                {
-                  "type": "media",
-                  "source": "scenarios"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "faq",
-          "source": "faq"
-        },
-        {
-          "type": "actions",
-          "variant": "收尾：回首页换算器"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/kuozhan/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "emphasis": "lead"
-        },
-        {
-          "type": "tool",
-          "variant": "档案库筛选：一个搜索框置顶，全 8 条档案默认全部显示",
-          "capability": "kuozhan-filter"
-        },
-        {
-          "type": "cards",
-          "variant": "档案卡：扩展名、支持平台、免费额度、会员价各占一行，格带核验日期",
-          "source": "card-list"
-        },
-        {
-          "type": "prose",
-          "source": "shouji-duan"
-        },
-        {
-          "type": "prose",
-          "source": "shuju-shixiao"
-        },
-        {
-          "type": "actions",
-          "variant": "收尾：回首页换算器"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/methodology/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "sources"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 7,
-              "children": [
-                {
-                  "type": "prose",
-                  "source": "how-each-cell"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 5,
-              "children": [
-                {
-                  "type": "media",
-                  "source": "how-each-cell"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "prose",
-          "source": "recheck"
-        },
-        {
-          "type": "cards",
-          "source": "limits"
-        },
-        {
-          "type": "prose",
-          "source": "corrections"
-        },
-        {
-          "type": "actions",
-          "variant": "收尾动作指向核验更新日志",
-          "source": "next"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/updates/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "emphasis": "lead"
-        },
-        {
-          "type": "timeline",
-          "variant": "核验日志时间线：每条带读取日期",
-          "source": "2026-11-28-round"
-        },
-        {
-          "type": "prose",
-          "source": "findings-this-round"
-        },
-        {
-          "type": "table",
-          "source": "platform-support-log",
-          "mobilePresentation": "cards"
-        },
-        {
-          "type": "prose",
-          "source": "what-to-watch"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/youtube-shuangyu-zimu/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "emphasis": "lead"
-        },
-        {
-          "type": "steps",
-          "variant": "四步竖排，正文大小的序号在标题前，每步配实拍或示意图",
-          "source": "steps-install"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 7,
-              "children": [
-                {
-                  "type": "prose",
-                  "source": "paichu"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 5,
-              "children": [
-                {
-                  "type": "media",
-                  "source": "steps-install"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "actions",
-          "variant": "收尾：链接去首页换算器，动作词「算一算你的用量」"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/about/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "zhen-me-zuo"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 7,
-              "children": [
-                {
-                  "type": "prose",
-                  "source": "lifa"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 5,
-              "children": [
-                {
-                  "type": "media",
-                  "source": "lifa"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "prose",
-          "source": "bu-zuo-shen-me"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/contact/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "emphasis": "lead"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 6,
-              "children": [
-                {
-                  "type": "prose",
-                  "source": "xie-shenme"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "prose",
-          "source": "ban-bu-liao"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/privacy/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "shouji"
-        },
-        {
-          "type": "prose",
-          "source": "baoliu"
-        },
-        {
-          "type": "prose",
-          "source": "disanfang"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/terms/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "terms-intro"
-        },
-        {
-          "type": "prose",
-          "source": "independent-stance"
-        },
-        {
-          "type": "prose",
-          "source": "content-accuracy"
-        },
-        {
-          "type": "prose",
-          "source": "acceptable-use"
-        },
-        {
-          "type": "prose",
-          "source": "ip"
-        },
-        {
-          "type": "prose",
-          "source": "liability"
-        },
-        {
-          "type": "prose",
-          "source": "changes"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/": {
+  "composition": {
     "root": {
       "type": "shell",
       "children": [
@@ -1073,1153 +524,1717 @@
         }
       ]
     }
-  }
-},
-  "capabilities": [
-  {
-    "id": "kuozhan-filter",
-    "title": "档案库筛选",
-    "summary": "在扩展档案库的 8 条档案里按关键词过滤，逐卡显示平台支持、免费额度与价格",
-    "operation": "dataset-query",
-    "params": {
-      "source": "card-list",
-      "pageSize": 25,
-      "searchColumns": [
-        "0",
-        "1"
-      ]
-    },
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "搜索词只在本浏览器参与过滤，不上传",
-    "inputs": [
-      {
-        "id": "q",
-        "kind": "text",
-        "label": "搜扩展名或平台",
-        "placeholder": "例如 Netflix"
-      }
-    ],
-    "outputs": [
-      {
-        "kind": "table",
-        "label": "匹配的扩展档案"
-      }
-    ],
-    "states": {
-      "idle": "显示全部 8 条档案",
-      "working": "即时过滤，无需等待态",
-      "success": "显示匹配档案并给出匹配数",
-      "error": "无匹配时显示「没有匹配的档案，换个词试试」",
-      "empty": "数据为空时显示核验方法链接"
-    },
-    "validation": [
-      {
-        "id": "q-length",
-        "rule": "长度不超过 40 字",
-        "message": "搜索词太长了"
-      }
-    ],
-    "limits": {
-      "maxInputBytes": 1024,
-      "notes": "纯客户端过滤页面自带数据"
-    },
-    "telemetry": [
-      "task-start",
-      "task-complete"
-    ]
   },
-  {
-    "id": "tuijian-filter",
-    "title": "推荐场景筛选",
-    "summary": "按访客选的平台（YouTube / Netflix / 都用）过滤候选清单，逐条给出该平台的首选扩展与免费额度结论",
-    "operation": "dataset-query",
-    "params": {
-      "source": "candidate-list",
-      "pageSize": 25,
-      "searchColumns": [
-        "0",
-        "1"
+  "routeCompositions": {
+    "/trancy-vs-language-reactor/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "statusStrip",
+            "variant": "两栏结论各成一条双行字幕条：Trancy 一条、Language Reactor 一条，谁赢写在前",
+            "source": "verdict"
+          },
+          {
+            "type": "table",
+            "source": "price-quota-table",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "dataGrid",
+            "variant": "平台支持矩阵：支持方式逐格，装不了的格如实写结构性限制",
+            "source": "platform-support",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "cards",
+            "source": "choose-which"
+          },
+          {
+            "type": "faq",
+            "source": "faq"
+          },
+          {
+            "type": "actions",
+            "variant": "收尾：回首页换算器，动作词「算一算我的用量」"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/tuijian/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "tool",
+            "variant": "推荐筛选：一个平台下拉置顶，选中即按平台过滤候选并给出首选字幕条结论",
+            "capability": "tuijian-filter"
+          },
+          {
+            "type": "cards",
+            "variant": "候选清单：每卡一条首选结论以双行字幕条置顶，支持平台与免费额度随其后",
+            "source": "candidate-list"
+          },
+          {
+            "type": "prose",
+            "source": "how-to-choose"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "cards",
+                    "source": "scenarios"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "media",
+                    "source": "scenarios"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "faq",
+            "source": "faq"
+          },
+          {
+            "type": "actions",
+            "variant": "收尾：回首页换算器"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/kuozhan/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "tool",
+            "variant": "档案库筛选：一个搜索框置顶，全 8 条档案默认全部显示",
+            "capability": "kuozhan-filter"
+          },
+          {
+            "type": "cards",
+            "variant": "档案卡：扩展名、支持平台、免费额度、会员价各占一行，格带核验日期",
+            "source": "card-list"
+          },
+          {
+            "type": "prose",
+            "source": "shouji-duan"
+          },
+          {
+            "type": "prose",
+            "source": "shuju-shixiao"
+          },
+          {
+            "type": "actions",
+            "variant": "收尾：回首页换算器"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/methodology/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "sources"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "how-each-cell"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "media",
+                    "source": "how-each-cell"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "source": "recheck"
+          },
+          {
+            "type": "cards",
+            "source": "limits"
+          },
+          {
+            "type": "prose",
+            "source": "corrections"
+          },
+          {
+            "type": "actions",
+            "variant": "收尾动作指向核验更新日志",
+            "source": "next"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/updates/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "timeline",
+            "variant": "核验日志时间线：每条带读取日期",
+            "source": "2026-11-28-round"
+          },
+          {
+            "type": "prose",
+            "source": "findings-this-round"
+          },
+          {
+            "type": "table",
+            "source": "platform-support-log",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "prose",
+            "source": "what-to-watch"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/youtube-shuangyu-zimu/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "steps",
+            "variant": "四步竖排，正文大小的序号在标题前，每步配实拍或示意图",
+            "source": "steps-install"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "paichu"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "media",
+                    "source": "steps-install"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "actions",
+            "variant": "收尾：链接去首页换算器，动作词「算一算你的用量」"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/about/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "zhen-me-zuo"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "lifa"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "media",
+                    "source": "lifa"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "source": "bu-zuo-shen-me"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 6,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "xie-shenme"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "source": "ban-bu-liao"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "shouji"
+          },
+          {
+            "type": "prose",
+            "source": "baoliu"
+          },
+          {
+            "type": "prose",
+            "source": "disanfang"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "terms-intro"
+          },
+          {
+            "type": "prose",
+            "source": "independent-stance"
+          },
+          {
+            "type": "prose",
+            "source": "content-accuracy"
+          },
+          {
+            "type": "prose",
+            "source": "acceptable-use"
+          },
+          {
+            "type": "prose",
+            "source": "ip"
+          },
+          {
+            "type": "prose",
+            "source": "liability"
+          },
+          {
+            "type": "prose",
+            "source": "changes"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "hero",
+                    "variant": "一级标题两行内 + 一句导语，左对齐，不带眉标与徽章",
+                    "emphasis": "lead"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "tool",
+                    "variant": "换算器整卡：三个数字输入一排、深红主按钮「算一算」、结论以双行字幕条落在同卡内，运行前结果区不摆示例",
+                    "capability": "quota-calculator"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 12,
+                "children": [
+                  {
+                    "type": "table",
+                    "variant": "核验对比表：每格带核验日期，来源为外链；手机上每行变带标签的小卡",
+                    "source": "comparison-table",
+                    "mobilePresentation": "cards"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "how-we-verify"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "media",
+                    "variant": "实拍直切贴栏宽，左下缘一行 13px 说明",
+                    "source": "how-we-verify"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "faq",
+            "source": "faq"
+          },
+          {
+            "type": "actions",
+            "variant": "收尾一条：链接回页首换算器，动作词用工具自己的动词「算一算」"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
+  "capabilities": [
+    {
+      "id": "kuozhan-filter",
+      "title": "档案库筛选",
+      "summary": "在扩展档案库的 8 条档案里按关键词过滤，逐卡显示平台支持、免费额度与价格",
+      "operation": "dataset-query",
+      "params": {
+        "source": "card-list",
+        "pageSize": 25,
+        "searchColumns": [
+          "0",
+          "1"
+        ]
+      },
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "搜索词只在本浏览器参与过滤，不上传",
+      "inputs": [
+        {
+          "id": "q",
+          "kind": "text",
+          "label": "搜扩展名或平台",
+          "placeholder": "例如 Netflix"
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "table",
+          "label": "匹配的扩展档案"
+        }
+      ],
+      "states": {
+        "idle": "显示全部 8 条档案",
+        "working": "即时过滤，无需等待态",
+        "success": "显示匹配档案并给出匹配数",
+        "error": "无匹配时显示「没有匹配的档案，换个词试试」",
+        "empty": "数据为空时显示核验方法链接"
+      },
+      "validation": [
+        {
+          "id": "q-length",
+          "rule": "长度不超过 40 字",
+          "message": "搜索词太长了"
+        }
+      ],
+      "limits": {
+        "maxInputBytes": 1024,
+        "notes": "纯客户端过滤页面自带数据"
+      },
+      "telemetry": [
+        "task-start",
+        "task-complete"
       ]
     },
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "平台选择只在本浏览器参与过滤，不上传",
-    "inputs": [
-      {
-        "id": "platform",
-        "kind": "select",
-        "label": "你主要在哪个平台看",
-        "required": true,
-        "options": [
-          {
-            "value": "youtube",
-            "label": "YouTube"
-          },
-          {
-            "value": "netflix",
-            "label": "Netflix"
-          },
-          {
-            "value": "both",
-            "label": "都用"
-          }
+    {
+      "id": "tuijian-filter",
+      "title": "推荐场景筛选",
+      "summary": "按访客选的平台（YouTube / Netflix / 都用）过滤候选清单，逐条给出该平台的首选扩展与免费额度结论",
+      "operation": "dataset-query",
+      "params": {
+        "source": "candidate-list",
+        "pageSize": 25,
+        "searchColumns": [
+          "0",
+          "1"
         ]
-      }
-    ],
-    "outputs": [
-      {
-        "kind": "table",
-        "label": "该平台的候选与首选结论"
-      }
-    ],
-    "states": {
-      "idle": "显示全部候选",
-      "working": "即时过滤",
-      "success": "显示该平台候选与首选字幕条结论",
-      "error": "无匹配时显示以官网为准的提示",
-      "empty": "数据为空时显示核验方法链接"
-    },
-    "validation": [
-      {
-        "id": "platform-required",
-        "rule": "必须选择平台",
-        "message": "先选你在哪个平台看"
-      }
-    ],
-    "limits": {
-      "maxInputBytes": 1024,
-      "notes": "纯客户端过滤页面自带数据"
-    },
-    "telemetry": [
-      "task-start",
-      "task-complete"
-    ]
-  }
-],
+      },
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "平台选择只在本浏览器参与过滤，不上传",
+      "inputs": [
+        {
+          "id": "platform",
+          "kind": "select",
+          "label": "你主要在哪个平台看",
+          "required": true,
+          "options": [
+            {
+              "value": "youtube",
+              "label": "YouTube"
+            },
+            {
+              "value": "netflix",
+              "label": "Netflix"
+            },
+            {
+              "value": "both",
+              "label": "都用"
+            }
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "table",
+          "label": "该平台的候选与首选结论"
+        }
+      ],
+      "states": {
+        "idle": "显示全部候选",
+        "working": "即时过滤",
+        "success": "显示该平台候选与首选字幕条结论",
+        "error": "无匹配时显示以官网为准的提示",
+        "empty": "数据为空时显示核验方法链接"
+      },
+      "validation": [
+        {
+          "id": "platform-required",
+          "rule": "必须选择平台",
+          "message": "先选你在哪个平台看"
+        }
+      ],
+      "limits": {
+        "maxInputBytes": 1024,
+        "notes": "纯客户端过滤页面自带数据"
+      },
+      "telemetry": [
+        "task-start",
+        "task-complete"
+      ]
+    }
+  ],
   "toolSpecs": [
-  {
-    "id": "quota-calculator",
-    "title": "额度换算器",
-    "jtbd": "把访客填的每周无字幕视频条数、每条分钟数与每月 PDF 页数按 52 周折成每月字幕分钟数 monthlyMinutes = Math.round(videos*minutes*52/12)，再逐家比对官网当页公布的额度与价格，给出「免费档够用 / 哪档最省 / 超出哪档」的结论，每条结论标注核验日期",
-    "inputs": [
-      {
-        "id": "videos",
-        "kind": "number",
-        "label": "每周要看几条无字幕视频",
-        "placeholder": "3",
-        "required": true
+    {
+      "id": "quota-calculator",
+      "title": "额度换算器",
+      "jtbd": "把访客填的每周无字幕视频条数、每条分钟数与每月 PDF 页数按 52 周折成每月字幕分钟数 monthlyMinutes = Math.round(videos*minutes*52/12)，再逐家比对官网当页公布的额度与价格，给出「免费档够用 / 哪档最省 / 超出哪档」的结论，每条结论标注核验日期",
+      "inputs": [
+        {
+          "id": "videos",
+          "kind": "number",
+          "label": "每周要看几条无字幕视频",
+          "placeholder": "3",
+          "required": true
+        },
+        {
+          "id": "minutes",
+          "kind": "number",
+          "label": "每条视频大约多少分钟",
+          "placeholder": "20",
+          "required": true
+        },
+        {
+          "id": "pdf",
+          "kind": "number",
+          "label": "每月要翻译多少页 PDF",
+          "placeholder": "0",
+          "required": true
+        }
+      ],
+      "output": {
+        "label": "五家的档位结论与每月成本",
+        "description": "卡内先出一行汇总：「你每月约 {monthlyMinutes} 分钟字幕时长（{monthlyVideos} 条视频、{pdf} 页 PDF）。已知价格里最省的是 {name}（{price}）。」再逐家给档位结论，每条以双行字幕条呈现并带核验日期"
       },
-      {
-        "id": "minutes",
-        "kind": "number",
-        "label": "每条视频大约多少分钟",
-        "placeholder": "20",
-        "required": true
-      },
-      {
-        "id": "pdf",
-        "kind": "number",
-        "label": "每月要翻译多少页 PDF",
-        "placeholder": "0",
-        "required": true
-      }
+      "acceptance": [
+        {
+          "id": "typical",
+          "given": {
+            "videos": "3",
+            "minutes": "20",
+            "pdf": "0"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "260 分钟"
+            },
+            {
+              "kind": "contains",
+              "value": "13 条"
+            },
+            {
+              "kind": "contains",
+              "value": "Read Frog Pro"
+            },
+            {
+              "kind": "contains",
+              "value": "2.50 美元/月"
+            }
+          ]
+        },
+        {
+          "id": "free-covers",
+          "given": {
+            "videos": "0",
+            "minutes": "20",
+            "pdf": "30"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "免费档够用"
+            },
+            {
+              "kind": "contains",
+              "value": "30 页 PDF"
+            }
+          ]
+        },
+        {
+          "id": "over-ultra",
+          "given": {
+            "videos": "10",
+            "minutes": "30",
+            "pdf": "0"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "1300 分钟"
+            },
+            {
+              "kind": "contains",
+              "value": "超出 Ultra"
+            },
+            {
+              "kind": "contains",
+              "value": "Linglass"
+            }
+          ]
+        },
+        {
+          "id": "pdf-heavy",
+          "given": {
+            "videos": "0",
+            "minutes": "20",
+            "pdf": "400"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "400 页 PDF"
+            },
+            {
+              "kind": "contains",
+              "value": "以官网为准"
+            }
+          ]
+        },
+        {
+          "id": "missing-input",
+          "given": {
+            "videos": "",
+            "minutes": "20",
+            "pdf": "0"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "请填每周要看几条无字幕视频"
+            }
+          ],
+          "expectedState": "error"
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "三个数字只在这个浏览器里参与计算，不上传、不保存，刷新即清空；各家额度是页面自带的静态核验数据，不请求接口"
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [
+      "formula",
+      "dataset-query"
     ],
-    "output": {
-      "label": "五家的档位结论与每月成本",
-      "description": "卡内先出一行汇总：「你每月约 {monthlyMinutes} 分钟字幕时长（{monthlyVideos} 条视频、{pdf} 页 PDF）。已知价格里最省的是 {name}（{price}）。」再逐家给档位结论，每条以双行字幕条呈现并带核验日期"
-    },
-    "acceptance": [
-      {
-        "id": "typical",
-        "given": {
-          "videos": "3",
-          "minutes": "20",
-          "pdf": "0"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "260 分钟"
-          },
-          {
-            "kind": "contains",
-            "value": "13 条"
-          },
-          {
-            "kind": "contains",
-            "value": "Read Frog Pro"
-          },
-          {
-            "kind": "contains",
-            "value": "2.50 美元/月"
-          }
-        ]
-      },
-      {
-        "id": "free-covers",
-        "given": {
-          "videos": "0",
-          "minutes": "20",
-          "pdf": "30"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "免费档够用"
-          },
-          {
-            "kind": "contains",
-            "value": "30 页 PDF"
-          }
-        ]
-      },
-      {
-        "id": "over-ultra",
-        "given": {
-          "videos": "10",
-          "minutes": "30",
-          "pdf": "0"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "1300 分钟"
-          },
-          {
-            "kind": "contains",
-            "value": "超出 Ultra"
-          },
-          {
-            "kind": "contains",
-            "value": "Linglass"
-          }
-        ]
-      },
-      {
-        "id": "pdf-heavy",
-        "given": {
-          "videos": "0",
-          "minutes": "20",
-          "pdf": "400"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "400 页 PDF"
-          },
-          {
-            "kind": "contains",
-            "value": "以官网为准"
-          }
-        ]
-      },
-      {
-        "id": "missing-input",
-        "given": {
-          "videos": "",
-          "minutes": "20",
-          "pdf": "0"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "请填每周要看几条无字幕视频"
-          }
-        ],
-        "expectedState": "error"
-      }
-    ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "三个数字只在这个浏览器里参与计算，不上传、不保存，刷新即清空；各家额度是页面自带的静态核验数据，不请求接口"
-  }
-],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":["formula","dataset-query"],"requiresAuth":false,"requiresBilling":false},
+    "requiresAuth": false,
+    "requiresBilling": false
+  },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": null,
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "30aa773c15c0b0124345b581bcc27c5809085af25c8d497ed0a6d93fedb7d23a",
   "assetPlan": [
-  {
-    "path": "/images/commute-phone.jpg",
-    "subject": "",
-    "purpose": "",
-    "alt": "hero subject",
-    "source": "https://images.pexels.com/photos/38274163/pexels-photo-38274163.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/traveling-by-train-with-scenic-phone-display-38274163/",
-    "license": "pexels-license",
-    "attribution": "GURYAN via Pexels",
-    "kind": "decorative",
-    "role": "hero-subject",
-    "route": "/",
-    "sectionId": null,
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "右缘 200px 竖幅照片带，直切无框，亮度压到 0.85 让墨色工具卡保持主角，底部一行 13px 说明；1100px 以下隐藏",
-    "shape": "竖幅直切，无圆角"
-  },
-  {
-    "path": "/images/verify-notebook.jpg",
-    "subject": "",
-    "purpose": "",
-    "alt": "section media",
-    "source": "https://images.pexels.com/photos/34601/pexels-photo.jpg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/coffee-notebook-writing-computer-34601/",
-    "license": "pexels-license",
-    "attribution": "Negative Space via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/",
-    "sectionId": "how-we-verify",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "直切贴栏宽放在核验方法正文旁，左下缘 13px 说明一行；不套框不加阴影"
-  },
-  {
-    "path": "/images/faq-phone-earbuds.jpg",
-    "subject": "",
-    "purpose": "",
-    "alt": "section media",
-    "source": "https://images.pexels.com/photos/10104833/pexels-photo-10104833.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/photo-of-black-wireless-earphones-on-top-of-a-white-cell-phone-10104833/",
-    "license": "pexels-license",
-    "attribution": "I'm Zion via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/",
-    "sectionId": "faq",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "FAQ 区旁小尺寸直切方图，13px 说明一行，不抢问答的层级",
-    "shape": "方切"
-  },
-  {
-    "path": "/images/stage-night-watch.png",
-    "subject": "",
-    "purpose": "",
-    "alt": "section media",
-    "source": "https://images.pexels.com/photos/4180568/pexels-photo-4180568.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/man-in-checkered-long-sleeve-shirt-wearing-facemask-4180568/",
-    "license": "pexels-license",
-    "attribution": "osama naser via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/youtube-shuangyu-zimu/",
-    "sectionId": "steps-install",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "步骤区旁直切贴栏宽，暗调画面与浅色页面形成一次对比；13px 说明一行"
-  },
-  {
-    "path": "/images/scenarios-sofa.jpg",
-    "subject": "",
-    "purpose": "",
-    "alt": "section media",
-    "source": "https://images.pexels.com/photos/7155738/pexels-photo-7155738.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/man-sitting-on-couch-holding-a-remote-control-7155738/",
-    "license": "pexels-license",
-    "attribution": "Gustavo Fring via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/tuijian/",
-    "sectionId": "scenarios",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "场景卡旁直切贴栏宽小图，13px 说明一行"
-  },
-  {
-    "path": "/images/library-laptop.jpg",
-    "subject": "",
-    "purpose": "",
-    "alt": "section media",
-    "source": "https://images.pexels.com/photos/221043/pexels-photo-221043.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/human-using-laptop-beside-teacup-on-the-wooden-table-221043/",
-    "license": "pexels-license",
-    "attribution": "Pixabay via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/kuozhan/",
-    "sectionId": "card-list",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "卡区上缘直切横幅窄条，13px 说明一行"
-  },
-  {
-    "path": "/images/checklist-notebook.jpg",
-    "subject": "",
-    "purpose": "",
-    "alt": "section media",
-    "source": "https://images.pexels.com/photos/32975354/pexels-photo-32975354.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/hand-marking-tasks-in-notebook-near-keyboard-32975354/",
-    "license": "pexels-license",
-    "attribution": "Jakub Zerdzicki via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/methodology/",
-    "sectionId": "how-each-cell",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "正文旁直切贴栏宽，13px 说明一行"
-  },
-  {
-    "path": "/images/updates-calendar.jpg",
-    "subject": "",
-    "purpose": "",
-    "alt": "section media",
-    "source": "https://images.pexels.com/photos/6172482/pexels-photo-6172482.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/a-person-writing-on-calendar-6172482/",
-    "license": "pexels-license",
-    "attribution": "RDNE Stock project via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/updates/",
-    "sectionId": "2026-11-28-round",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "时间线旁直切小方图，13px 说明一行"
-  },
-  {
-    "path": "/images/about-desk.jpg",
-    "subject": "",
-    "purpose": "",
-    "alt": "section media",
-    "source": "https://images.pexels.com/photos/7683595/pexels-photo-7683595.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/white-ceramic-cup-and-brown-saucer-with-coffee-7683595/",
-    "license": "pexels-license",
-    "attribution": "Mikhail Nilov via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/about/",
-    "sectionId": "lifa",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "立场正文旁直切贴栏宽，13px 说明一行"
-  },
-  {
-    "path": "/images/entities/trancy.svg",
-    "subject": "Trancy",
-    "purpose": "",
-    "alt": "Trancy",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "trancy",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/language-reactor.svg",
-    "subject": "Language Reactor",
-    "purpose": "",
-    "alt": "Language Reactor",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "language-reactor",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/linglass.svg",
-    "subject": "Linglass",
-    "purpose": "",
-    "alt": "Linglass",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "linglass",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/read-frog.svg",
-    "subject": "Read Frog",
-    "purpose": "",
-    "alt": "Read Frog",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "read-frog",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/intersub.svg",
-    "subject": "InterSub",
-    "purpose": "",
-    "alt": "InterSub",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "intersub",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/dualsub.svg",
-    "subject": "Dualsub",
-    "purpose": "",
-    "alt": "Dualsub",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "dualsub",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/bilingualtube.svg",
-    "subject": "BilingualTube",
-    "purpose": "",
-    "alt": "BilingualTube",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "bilingualtube",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/language-reactor-platforms.svg",
-    "subject": "Language Reactor",
-    "purpose": "",
-    "alt": "Language Reactor",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "language-reactor-platforms",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/trancy-platforms.svg",
-    "subject": "Trancy",
-    "purpose": "",
-    "alt": "Trancy",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "trancy-platforms",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/intersub-platforms.svg",
-    "subject": "InterSub",
-    "purpose": "",
-    "alt": "InterSub",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "intersub-platforms",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/dualsub-platforms.svg",
-    "subject": "Dualsub",
-    "purpose": "",
-    "alt": "Dualsub",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "dualsub-platforms",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/bilingualtube-platforms.svg",
-    "subject": "BilingualTube",
-    "purpose": "",
-    "alt": "BilingualTube",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "bilingualtube-platforms",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/trancy-lr-free-tier.svg",
-    "subject": "",
-    "purpose": "",
-    "alt": "entity icon",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "trancy-lr-free-tier",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/trancy-lr-paid-price.svg",
-    "subject": "",
-    "purpose": "",
-    "alt": "entity icon",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "trancy-lr-paid-price",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/trancy-lr-ai-transcription.svg",
-    "subject": "",
-    "purpose": "",
-    "alt": "entity icon",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "trancy-lr-ai-transcription",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/trancy-lr-pdf.svg",
-    "subject": "",
-    "purpose": "",
-    "alt": "entity icon",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "trancy-lr-pdf",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/trancy-lr-ai-tokens.svg",
-    "subject": "",
-    "purpose": "",
-    "alt": "entity icon",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "trancy-lr-ai-tokens",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/immersive-platforms.svg",
-    "subject": "",
-    "purpose": "",
-    "alt": "entity icon",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "immersive-platforms",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/readfrog-platforms.svg",
-    "subject": "Read Frog",
-    "purpose": "",
-    "alt": "Read Frog",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "readfrog-platforms",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/linglass-platforms.svg",
-    "subject": "Linglass",
-    "purpose": "",
-    "alt": "Linglass",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "linglass-platforms",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/rec-language-reactor.svg",
-    "subject": "Language Reactor",
-    "purpose": "",
-    "alt": "Language Reactor",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "rec_language-reactor",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/rec-trancy.svg",
-    "subject": "Trancy",
-    "purpose": "",
-    "alt": "Trancy",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "rec_trancy",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/rec-intersub.svg",
-    "subject": "InterSub",
-    "purpose": "",
-    "alt": "InterSub",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "rec_intersub",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/rec-dualsub.svg",
-    "subject": "Dualsub",
-    "purpose": "",
-    "alt": "Dualsub",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "rec_dualsub",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/rec-bilingualtube.svg",
-    "subject": "BilingualTube",
-    "purpose": "",
-    "alt": "BilingualTube",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "rec_bilingualtube",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/src-trancy-pricing.svg",
-    "subject": "Trancy",
-    "purpose": "",
-    "alt": "Trancy",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "src-trancy-pricing",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/src-lr-home.svg",
-    "subject": "Language Reactor",
-    "purpose": "",
-    "alt": "Language Reactor",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "src-lr-home",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/src-readfrog-home.svg",
-    "subject": "Read Frog",
-    "purpose": "",
-    "alt": "Read Frog",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "src-readfrog-home",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/src-linglass-home.svg",
-    "subject": "Linglass",
-    "purpose": "",
-    "alt": "Linglass",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "src-linglass-home",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/trancy-pricing-2026-11-28.svg",
-    "subject": "Trancy",
-    "purpose": "",
-    "alt": "Trancy",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "trancy-pricing-2026-11-28",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/language-reactor-home-2026-11-28.svg",
-    "subject": "Language Reactor",
-    "purpose": "",
-    "alt": "Language Reactor",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "language-reactor-home-2026-11-28",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/immersivetranslate-pricing-2026-11-28.svg",
-    "subject": "",
-    "purpose": "",
-    "alt": "entity icon",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "immersivetranslate-pricing-2026-11-28",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/readfrog-pricing-2026-11-28.svg",
-    "subject": "Read Frog",
-    "purpose": "",
-    "alt": "Read Frog",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "readfrog-pricing-2026-11-28",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/linglass-home-2026-11-28.svg",
-    "subject": "Linglass",
-    "purpose": "",
-    "alt": "Linglass",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "linglass-home-2026-11-28",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/lr-platforms.svg",
-    "subject": "Language Reactor",
-    "purpose": "",
-    "alt": "Language Reactor",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "lr-platforms",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  }
-],
+    {
+      "path": "/images/commute-phone.jpg",
+      "subject": "",
+      "purpose": "",
+      "alt": "hero subject",
+      "source": "https://images.pexels.com/photos/38274163/pexels-photo-38274163.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/traveling-by-train-with-scenic-phone-display-38274163/",
+      "license": "pexels-license",
+      "attribution": "GURYAN via Pexels",
+      "kind": "decorative",
+      "role": "hero-subject",
+      "route": "/",
+      "sectionId": null,
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "右缘 200px 竖幅照片带，直切无框，亮度压到 0.85 让墨色工具卡保持主角，底部一行 13px 说明；1100px 以下隐藏",
+      "shape": "竖幅直切，无圆角"
+    },
+    {
+      "path": "/images/verify-notebook.jpg",
+      "subject": "",
+      "purpose": "",
+      "alt": "section media",
+      "source": "https://images.pexels.com/photos/34601/pexels-photo.jpg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/coffee-notebook-writing-computer-34601/",
+      "license": "pexels-license",
+      "attribution": "Negative Space via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "how-we-verify",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "直切贴栏宽放在核验方法正文旁，左下缘 13px 说明一行；不套框不加阴影"
+    },
+    {
+      "path": "/images/faq-phone-earbuds.jpg",
+      "subject": "",
+      "purpose": "",
+      "alt": "section media",
+      "source": "https://images.pexels.com/photos/10104833/pexels-photo-10104833.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/photo-of-black-wireless-earphones-on-top-of-a-white-cell-phone-10104833/",
+      "license": "pexels-license",
+      "attribution": "I'm Zion via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "faq",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "FAQ 区旁小尺寸直切方图，13px 说明一行，不抢问答的层级",
+      "shape": "方切"
+    },
+    {
+      "path": "/images/stage-night-watch.png",
+      "subject": "",
+      "purpose": "",
+      "alt": "section media",
+      "source": "https://images.pexels.com/photos/4180568/pexels-photo-4180568.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/man-in-checkered-long-sleeve-shirt-wearing-facemask-4180568/",
+      "license": "pexels-license",
+      "attribution": "osama naser via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/youtube-shuangyu-zimu/",
+      "sectionId": "steps-install",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "步骤区旁直切贴栏宽，暗调画面与浅色页面形成一次对比；13px 说明一行"
+    },
+    {
+      "path": "/images/scenarios-sofa.jpg",
+      "subject": "",
+      "purpose": "",
+      "alt": "section media",
+      "source": "https://images.pexels.com/photos/7155738/pexels-photo-7155738.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/man-sitting-on-couch-holding-a-remote-control-7155738/",
+      "license": "pexels-license",
+      "attribution": "Gustavo Fring via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/tuijian/",
+      "sectionId": "scenarios",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "场景卡旁直切贴栏宽小图，13px 说明一行"
+    },
+    {
+      "path": "/images/library-laptop.jpg",
+      "subject": "",
+      "purpose": "",
+      "alt": "section media",
+      "source": "https://images.pexels.com/photos/221043/pexels-photo-221043.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/human-using-laptop-beside-teacup-on-the-wooden-table-221043/",
+      "license": "pexels-license",
+      "attribution": "Pixabay via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/kuozhan/",
+      "sectionId": "card-list",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "卡区上缘直切横幅窄条，13px 说明一行"
+    },
+    {
+      "path": "/images/checklist-notebook.jpg",
+      "subject": "",
+      "purpose": "",
+      "alt": "section media",
+      "source": "https://images.pexels.com/photos/32975354/pexels-photo-32975354.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/hand-marking-tasks-in-notebook-near-keyboard-32975354/",
+      "license": "pexels-license",
+      "attribution": "Jakub Zerdzicki via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/methodology/",
+      "sectionId": "how-each-cell",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "正文旁直切贴栏宽，13px 说明一行"
+    },
+    {
+      "path": "/images/updates-calendar.jpg",
+      "subject": "",
+      "purpose": "",
+      "alt": "section media",
+      "source": "https://images.pexels.com/photos/6172482/pexels-photo-6172482.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/a-person-writing-on-calendar-6172482/",
+      "license": "pexels-license",
+      "attribution": "RDNE Stock project via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/updates/",
+      "sectionId": "2026-11-28-round",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "时间线旁直切小方图，13px 说明一行"
+    },
+    {
+      "path": "/images/about-desk.jpg",
+      "subject": "",
+      "purpose": "",
+      "alt": "section media",
+      "source": "https://images.pexels.com/photos/7683595/pexels-photo-7683595.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/white-ceramic-cup-and-brown-saucer-with-coffee-7683595/",
+      "license": "pexels-license",
+      "attribution": "Mikhail Nilov via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/about/",
+      "sectionId": "lifa",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "立场正文旁直切贴栏宽，13px 说明一行"
+    },
+    {
+      "path": "/images/entities/trancy.svg",
+      "subject": "Trancy",
+      "purpose": "",
+      "alt": "Trancy",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "trancy",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/language-reactor.svg",
+      "subject": "Language Reactor",
+      "purpose": "",
+      "alt": "Language Reactor",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "language-reactor",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/linglass.svg",
+      "subject": "Linglass",
+      "purpose": "",
+      "alt": "Linglass",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "linglass",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/read-frog.svg",
+      "subject": "Read Frog",
+      "purpose": "",
+      "alt": "Read Frog",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "read-frog",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/intersub.svg",
+      "subject": "InterSub",
+      "purpose": "",
+      "alt": "InterSub",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "intersub",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/dualsub.svg",
+      "subject": "Dualsub",
+      "purpose": "",
+      "alt": "Dualsub",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "dualsub",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/bilingualtube.svg",
+      "subject": "BilingualTube",
+      "purpose": "",
+      "alt": "BilingualTube",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "bilingualtube",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/language-reactor-platforms.svg",
+      "subject": "Language Reactor",
+      "purpose": "",
+      "alt": "Language Reactor",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "language-reactor-platforms",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/trancy-platforms.svg",
+      "subject": "Trancy",
+      "purpose": "",
+      "alt": "Trancy",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "trancy-platforms",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/intersub-platforms.svg",
+      "subject": "InterSub",
+      "purpose": "",
+      "alt": "InterSub",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "intersub-platforms",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/dualsub-platforms.svg",
+      "subject": "Dualsub",
+      "purpose": "",
+      "alt": "Dualsub",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "dualsub-platforms",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/bilingualtube-platforms.svg",
+      "subject": "BilingualTube",
+      "purpose": "",
+      "alt": "BilingualTube",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "bilingualtube-platforms",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/trancy-lr-free-tier.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "trancy-lr-free-tier",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/trancy-lr-paid-price.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "trancy-lr-paid-price",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/trancy-lr-ai-transcription.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "trancy-lr-ai-transcription",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/trancy-lr-pdf.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "trancy-lr-pdf",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/trancy-lr-ai-tokens.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "trancy-lr-ai-tokens",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/immersive-platforms.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "immersive-platforms",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/readfrog-platforms.svg",
+      "subject": "Read Frog",
+      "purpose": "",
+      "alt": "Read Frog",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "readfrog-platforms",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/linglass-platforms.svg",
+      "subject": "Linglass",
+      "purpose": "",
+      "alt": "Linglass",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "linglass-platforms",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/rec-language-reactor.svg",
+      "subject": "Language Reactor",
+      "purpose": "",
+      "alt": "Language Reactor",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "rec_language-reactor",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/rec-trancy.svg",
+      "subject": "Trancy",
+      "purpose": "",
+      "alt": "Trancy",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "rec_trancy",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/rec-intersub.svg",
+      "subject": "InterSub",
+      "purpose": "",
+      "alt": "InterSub",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "rec_intersub",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/rec-dualsub.svg",
+      "subject": "Dualsub",
+      "purpose": "",
+      "alt": "Dualsub",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "rec_dualsub",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/rec-bilingualtube.svg",
+      "subject": "BilingualTube",
+      "purpose": "",
+      "alt": "BilingualTube",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "rec_bilingualtube",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/src-trancy-pricing.svg",
+      "subject": "Trancy",
+      "purpose": "",
+      "alt": "Trancy",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "src-trancy-pricing",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/src-lr-home.svg",
+      "subject": "Language Reactor",
+      "purpose": "",
+      "alt": "Language Reactor",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "src-lr-home",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/src-readfrog-home.svg",
+      "subject": "Read Frog",
+      "purpose": "",
+      "alt": "Read Frog",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "src-readfrog-home",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/src-linglass-home.svg",
+      "subject": "Linglass",
+      "purpose": "",
+      "alt": "Linglass",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "src-linglass-home",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/trancy-pricing-2026-11-28.svg",
+      "subject": "Trancy",
+      "purpose": "",
+      "alt": "Trancy",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "trancy-pricing-2026-11-28",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/language-reactor-home-2026-11-28.svg",
+      "subject": "Language Reactor",
+      "purpose": "",
+      "alt": "Language Reactor",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "language-reactor-home-2026-11-28",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/immersivetranslate-pricing-2026-11-28.svg",
+      "subject": "",
+      "purpose": "",
+      "alt": "entity icon",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "immersivetranslate-pricing-2026-11-28",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/readfrog-pricing-2026-11-28.svg",
+      "subject": "Read Frog",
+      "purpose": "",
+      "alt": "Read Frog",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "readfrog-pricing-2026-11-28",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/linglass-home-2026-11-28.svg",
+      "subject": "Linglass",
+      "purpose": "",
+      "alt": "Linglass",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "linglass-home-2026-11-28",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/lr-platforms.svg",
+      "subject": "Language Reactor",
+      "purpose": "",
+      "alt": "Language Reactor",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "lr-platforms",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
   "recipeCss": ":root{--background:#EEF2EF;--surface:#FFFFFF;--text:#14232B;--accent:#A31621;--secondary:#F5C518;--ink-soft:#47565E;--edge:#5F7076;--line:#D7DEDA;--radius-card:16px;--radius-control:10px;--font-han:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif}html{background:var(--background);color:var(--text);font-family:var(--font-han);font-size:17px;line-height:1.75}h1,h2,h3{font-weight:700;line-height:1.3;letter-spacing:0;text-wrap:balance}p,li,figcaption{text-wrap:pretty}a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.subtitle-bar{background:var(--text);color:#fff;border-radius:12px;padding:14px 18px}.subtitle-bar .orig{color:#fff;font-size:16px;line-height:1.6}.subtitle-bar .trans{color:var(--secondary);font-size:15px;line-height:1.6}button,input,select,textarea{border-radius:var(--radius-control)}button{min-height:46px}.btn-primary{background:var(--accent);color:#fff;border:none;padding:12px 26px}.btn-primary:hover{background:#8C1220}.btn-primary:active{background:#770F1B}.btn-primary[aria-disabled='true']{background:#C87B82;cursor:not-allowed}input,select,textarea{min-height:46px;background:var(--surface);border:1.5px solid var(--edge)}input:hover,select:hover,textarea:hover{border-color:#3F4F55}figcaption,.small{font-size:13px}@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}",
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "kuozhan-filter",
-    "tuijian-filter",
-    "quota-calculator"
+    "executableCapabilityIds": [
+      "kuozhan-filter",
+      "tuijian-filter",
+      "quota-calculator"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700&display=swap"
   ],
-  "authE2E": false,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700&display=swap"],
   "ogImage": "/images/commute-phone.jpg",
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "选型工具",
-    "links": [
-      {
-        "label": "首页换算器",
-        "href": "/"
-      },
-      {
-        "label": "插件推荐",
-        "href": "/tuijian/"
-      },
-      {
-        "label": "Trancy vs Language Reactor",
-        "href": "/trancy-vs-language-reactor/"
-      },
-      {
-        "label": "扩展档案库",
-        "href": "/kuozhan/"
-      }
-    ]
-  },
-  {
-    "title": "教程与数据",
-    "links": [
-      {
-        "label": "YouTube 双语字幕教程",
-        "href": "/youtube-shuangyu-zimu/"
-      },
-      {
-        "label": "数据核验方法",
-        "href": "/methodology/"
-      },
-      {
-        "label": "核验更新日志",
-        "href": "/updates/"
-      }
-    ]
-  },
-  {
-    "title": "关于与信任",
-    "links": [
-      {
-        "label": "关于本站",
-        "href": "/about/"
-      },
-      {
-        "label": "联系与更正",
-        "href": "/contact/"
-      },
-      {
-        "label": "隐私政策",
-        "href": "/privacy/"
-      },
-      {
-        "label": "服务条款",
-        "href": "/terms/"
-      }
-    ]
+    {
+      "title": "选型工具",
+      "links": [
+        {
+          "label": "首页换算器",
+          "href": "/"
+        },
+        {
+          "label": "插件推荐",
+          "href": "/tuijian/"
+        },
+        {
+          "label": "Trancy vs Language Reactor",
+          "href": "/trancy-vs-language-reactor/"
+        },
+        {
+          "label": "扩展档案库",
+          "href": "/kuozhan/"
+        }
+      ]
+    },
+    {
+      "title": "教程与数据",
+      "links": [
+        {
+          "label": "YouTube 双语字幕教程",
+          "href": "/youtube-shuangyu-zimu/"
+        },
+        {
+          "label": "数据核验方法",
+          "href": "/methodology/"
+        },
+        {
+          "label": "核验更新日志",
+          "href": "/updates/"
+        }
+      ]
+    },
+    {
+      "title": "关于与信任",
+      "links": [
+        {
+          "label": "关于本站",
+          "href": "/about/"
+        },
+        {
+          "label": "联系与更正",
+          "href": "/contact/"
+        },
+        {
+          "label": "隐私政策",
+          "href": "/privacy/"
+        },
+        {
+          "label": "服务条款",
+          "href": "/terms/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "本站为独立对比参考，与 Trancy、Language Reactor、Read Frog、Linglass、Netflix、YouTube 等无任何隶属或赞助关系；价格与额度以各家官网当日页面为准。",
+  "analyticsTags": {
+    "ga4": "G-2KF4WW25Z5"
   }
-],
-  "footerNote": "本站为独立对比参考，与 Trancy、Language Reactor、Read Frog、Linglass、Netflix、YouTube 等无任何隶属或赞助关系；价格与额度以各家官网当日页面为准。"
 }
