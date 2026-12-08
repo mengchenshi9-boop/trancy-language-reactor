@@ -1,0 +1,88 @@
+{
+ "collection": "extensions",
+ "observedAt": "2026-12-08T03:33:16.346Z",
+ "recordCount": 5,
+ "records": [
+  {
+   "name": "Language Reactor",
+   "fields": {
+    "supported-sites": "Netflix、YouTube",
+    "subtitle-handling": "免费版使用平台自带字幕；Pro 可对 Netflix 音轨做语音识别，给 YouTube 做增强语音识别字幕，并提供机器翻译",
+    "learning-features": "点字幕里的词看释义，有 AI 词典 Lexa；存下的词在听力练习 PhrasePump 里再次出现",
+    "word-review": "点词查词；免费版只能在 PhrasePump 里存词，其他地方存词和导出到 Anki 需要 Pro",
+    "no-subtitle-solution": "语音识别（Pro）",
+    "open-source": "否",
+    "pricing": "免费版加 Pro 订阅，Pro 可免费试用",
+    "browsers": "只有 Chrome（桌面）",
+    "extra": "另有一个网页版，可导入文章和书来读",
+    "suitable-for": "主要看 Netflix、已经在用 Anki 的人",
+    "youtube": "Netflix"
+   },
+   "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
+  },
+  {
+   "name": "Trancy",
+   "fields": {
+    "supported-sites": "YouTube、Netflix、Disney+、TED、Coursera、Udemy 等",
+    "subtitle-handling": "翻译平台自带字幕，免费版用谷歌翻译，也可自选翻译服务，付费档可用大模型；无字幕的 YouTube 视频可用 AI 字幕转写（Premium）；免费版就能下载双语字幕",
+    "learning-features": "鼠标悬停字幕即可查词，可存单词和句子（免费版有数量上限），有闪卡练习；存下的内容同步到学习中心，按 FSRS 安排复习",
+    "no-subtitle-solution": "AI 字幕（Premium）",
+    "open-source": "否",
+    "pricing": "免费版加 Premium 订阅；AI 字幕、AI 语法分析、视频总结等在 Premium 里",
+    "browsers": "Chrome、Edge、Firefox、Safari，也支持 Brave 和 Arc",
+    "apps": "另有 iPhone 和安卓 App，可看 YouTube 双语字幕",
+    "extra": "除浏览器插件外，还有手机 App 和桌面应用",
+    "suitable-for": "想在多个视频平台上看、在手机上也想继续学的人",
+    "youtube": "Netflix、Disney+ 等"
+   },
+   "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
+  },
+  {
+   "name": "InterSub",
+   "fields": {
+    "supported-sites": "YouTube、Netflix、Prime Video、HBO Max、Disney+、Crunchyroll、TED 等，以及 Coursera、Udemy 等课程网站",
+    "subtitle-handling": "使用播放器自带字幕轨，包括 YouTube 自带的字幕翻译（这部分免费）；没有你的语言的字幕轨时，付费 AI 字幕翻译可翻译原文那一行；不会从音频生成字幕",
+    "learning-features": "鼠标悬停弹出词典并暂停视频；查过的词自动存进单词本",
+    "word-review": "可在 Telegram 机器人里按间隔重复复习，也可同步到 Anki（同步整个单词本需付费）",
+    "no-subtitle-solution": "不支持",
+    "open-source": "否",
+    "pricing": "免费版可无限使用双语字幕，但不含 AI 字幕翻译，查词次数每月有上限；另有按量购买和 Premium 订阅",
+    "browsers": "Chrome、Edge、Firefox",
+    "extra": "桌面浏览器插件，配一个网页版单词本，还有 Telegram 机器人帮你复习",
+    "suitable-for": "看的平台多、平台本身就有现成字幕的人",
+    "youtube": "Netflix、Prime Video 等"
+   },
+   "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
+  },
+  {
+   "name": "Dualsub",
+   "fields": {
+    "supported-sites": "只有 YouTube；2026 年 11 月的 2.72.0 版不再支持爱奇艺国际版、Viki、优酷、WeTV 等，更早已不再支持 Netflix 和 Disney+",
+    "subtitle-handling": "使用视频自带字幕，原文只支持英文；免费翻译只能译成简体中文，译成其他语言要用付费的 Pro 翻译；从 2.73.0 版起不能再同时显示两条原文字幕",
+    "learning-features": "官网没有提到查词或存词",
+    "open-source": "否",
+    "pricing": "插件免费，译成简体中文以外的语言要付费",
+    "browsers": "Chrome、Edge、Firefox",
+    "interface": "界面简单",
+    "suitable-for": "只看英文 YouTube 视频、只要中文翻译、不需要学习功能的人",
+    "youtube": "无"
+   },
+   "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
+  },
+  {
+   "name": "BilingualTube",
+   "fields": {
+    "supported-sites": "只有 YouTube",
+    "subtitle-handling": "使用 YouTube 的字幕；有官方翻译时优先用官方翻译，没有时调用翻译服务",
+    "translation-engines": "默认用不需要 API key 的谷歌翻译，可换成微软翻译，或填自己的 OpenAI（或兼容服务）API key",
+    "learning-features": "没有",
+    "open-source": "是，GPL-3.0",
+    "pricing": "Chrome、Edge、Firefox 版免费；Safari 版是 Mac App Store 上的付费 App",
+    "browsers": "Chrome、Edge、Firefox、Safari",
+    "suitable-for": "只想要一个轻量、开源的 YouTube 双语字幕插件的人",
+    "youtube": "无"
+   },
+   "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
+  }
+ ]
+}

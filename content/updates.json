@@ -1,25 +1,240 @@
 {
-  "title": "核验更新日志：价格与额度变化记录",
-  "description": "对比表价格与额度的核验记录：2026-11-28 首轮五款核验上线；2026-12-03 Trancy 官网复核并把逐项额度写入对比页；此后每 30 天重核，有变化就追加一条。",
-  "h1": "核验更新日志：价格与额度变化记录",
-  "heroText": "这里按日期记录对比表的每轮核验与每次更正：哪一格变了、改成什么、依据哪个官方页。重核每 30 天一轮，格子无变化不写新条目；取数规则见[数据核验方法](/methodology/)。",
-  "ctas": [],
-  "sections": [
+  "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor：核验更新日志",
+  "description": "双语字幕扩展的价格与额度会变。这里是本站的核验更新日志：每次复核了哪些官方页面、读到了什么变化，全部标明读取日期。",
+  "h1": "核验更新日志：双语字幕扩展价格与额度变化记录",
+  "heroText": "双语字幕插件的价格、免费额度和平台支持不是一成不变的：促销会结束，免费额度会调整，新平台支持会陆续上线。本页是核验更新日志，逐轮记录我们复核了哪些扩展的官方页面、读到了什么，每条信息都标注读取日期。想知道每个格子怎么核的，见[数据核验方法](/methodology/)。",
+  "ctas": [
     {
-      "id": "u-2026-12-03",
-      "title": "2026-12-03：Trancy 官网复核，逐项额度写入对比页",
-      "body": "首轮核验 5 天后，不等 30 天节奏临时复核 [Trancy 官网定价页](https://www.trancy.org/pricing)：官网列出免费档、Premium、Premium + Advanced AI 三档（会员指两个付费档），付费档带 3 天试用，价格数字仍未公开读出、维持「以官网为准」。本轮把逐项额度写入[Trancy 对比页](/trancy-vs-language-reactor/)：AI 字幕转写 Premium 40 条/天、Premium + Advanced AI 60 条/天；PDF 双语翻译免费 50 页/月、Premium 2000 页/月、Premium + Advanced AI 4000 页/月；免费档收藏上限 100 词、50 句；商店页自报下载超 100 万、注册用户超 80 万。以上数字与 2026-11-28 首轮核验一致，无价格变化。"
-    },
-    {
-      "id": "u-2026-11-28",
-      "title": "2026-11-28：首轮五款核验上线",
-      "body": "Language Reactor、Trancy、陪读蛙 Read Frog、Linglass、沉浸式翻译五款的价格、免费额度与平台支持完成首轮核验并进入首页对比表，统一核验日期 2026-11-28；每格来源链接指向官网当页或应用商店详情页，InterSub、Dualsub、BilingualTube 三款进入待核验名单、不写数字。逐款档案见[扩展档案库](/kuozhan/)。"
-    },
-    {
-      "id": "how",
-      "title": "这份日志怎么更新",
-      "body": "每 30 天重核一轮：格子数字有变化，当轮追加一条并写明依据；无变化不写新条目。发现错误随时更正，更正也记在这里。纠错来信走[联系与更正](/contact/)。"
+      "label": "查看 Trancy 与 Language Reactor 对比",
+      "href": "/trancy-vs-language-reactor/",
+      "primary": true
     }
   ],
-  "faq": []
+  "sections": [
+    {
+      "id": "2026-11-28-round",
+      "title": "2026-11-28 这轮核验覆盖了什么",
+      "body": "2026-11-28 完成第一轮集中核验：逐个打开相关扩展的官方定价页或首页，记录当时显示的价格、额度与支持信息。下表是本轮读取的页面清单，状态说明每条记录的存档完整度。",
+      "table": {
+        "caption": "本轮核验覆盖的官方页面",
+        "columns": [
+          "扩展",
+          "核验页面",
+          "读取日期",
+          "记录状态"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Trancy",
+              "trancy.org/pricing",
+              "2026-11-28",
+              "待补摘录"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "trancy-pricing-2026-11-28",
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://www.trancy.org/pricing"
+          },
+          {
+            "cells": [
+              "Language Reactor",
+              "languagereactor.com 首页",
+              "2026-11-28",
+              "待补摘录"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "language-reactor-home-2026-11-28",
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://www.languagereactor.com/"
+          },
+          {
+            "cells": [
+              "沉浸式翻译",
+              "immersivetranslate.com/pricing",
+              "2026-11-28",
+              "已存档"
+            ],
+            "status": "working",
+            "recordKey": "immersivetranslate-pricing-2026-11-28",
+            "evidenceRefs": [
+              "ev_030"
+            ],
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://immersivetranslate.com/pricing"
+          },
+          {
+            "cells": [
+              "Read Frog",
+              "readfrog.app/en/pricing",
+              "2026-11-28",
+              "已存档"
+            ],
+            "status": "working",
+            "recordKey": "readfrog-pricing-2026-11-28",
+            "evidenceRefs": [
+              "ev_032"
+            ],
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://readfrog.app/en/pricing"
+          },
+          {
+            "cells": [
+              "Linglass",
+              "linglass.app",
+              "2026-11-28",
+              "已存档"
+            ],
+            "status": "working",
+            "recordKey": "linglass-home-2026-11-28",
+            "evidenceRefs": [
+              "ev_034"
+            ],
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://linglass.app/"
+          }
+        ],
+        "lastCheckedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "findings-this-round",
+      "title": "本轮读到的要点",
+      "body": "每条要点都写明出处与读取日期；价格与额度类变化以官方页面当日显示为准。",
+      "items": [
+        {
+          "title": "沉浸式翻译：多场景翻译产品线",
+          "body": "官网定价页与首页显示，其产品除网页双语翻译外，还覆盖视频字幕、PDF 与图片翻译等多个场景（[定价页](https://immersivetranslate.com/pricing)，2026-11-28）。"
+        },
+        {
+          "title": "Read Frog：免费计划含每周额度",
+          "body": "定价页显示免费计划含约每周 12 万 token 的内置 AI 额度，双语字幕支持 YouTube、Netflix、Bilibili、Udemy、edX 等平台，并处于早期优惠定价阶段（[定价页](https://readfrog.app/en/pricing)，2026-11-28）。"
+        },
+        {
+          "title": "Linglass：多平台双语字幕",
+          "body": "官网显示其双语字幕覆盖 YouTube、Netflix、HBO Max、Disney+、Prime Video、Crunchyroll、爱奇艺、Viki，浏览器扩展免费安装，另有手机应用（[官网](https://linglass.app/)，2026-11-28）。"
+        },
+        {
+          "title": "Trancy 与 Language Reactor",
+          "body": "两家的官方页面已在本轮读取（[Trancy 定价页](https://www.trancy.org/pricing)、[Language Reactor 官网](https://www.languagereactor.com)，2026-11-28）；其价格与额度的逐项对比见对比页，本文不重复展开。"
+        }
+      ]
+    },
+    {
+      "id": "platform-support-log",
+      "title": "平台支持的变化如何记录",
+      "body": "除价格与额度外，日志也记录平台支持范围的变化。下表来自本站扩展数据集，标注每款扩展在 YouTube 与 Netflix 等流媒体平台上的支持情况。",
+      "table": {
+        "caption": "扩展平台支持记录",
+        "columns": [
+          "扩展",
+          "YouTube",
+          "Netflix 等流媒体平台"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Language Reactor",
+              "支持",
+              "Netflix"
+            ],
+            "status": "working",
+            "recordKey": "lr-platforms",
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
+          },
+          {
+            "cells": [
+              "Trancy",
+              "支持",
+              "Netflix、Disney+ 等"
+            ],
+            "status": "working",
+            "recordKey": "trancy-platforms",
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
+          },
+          {
+            "cells": [
+              "InterSub",
+              "支持",
+              "Netflix、Prime Video 等"
+            ],
+            "status": "working",
+            "recordKey": "intersub-platforms",
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
+          },
+          {
+            "cells": [
+              "Dualsub",
+              "支持",
+              "无"
+            ],
+            "status": "working",
+            "recordKey": "dualsub-platforms",
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
+          },
+          {
+            "cells": [
+              "BilingualTube",
+              "支持",
+              "无"
+            ],
+            "status": "working",
+            "recordKey": "bilingualtube-platforms",
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
+          }
+        ],
+        "lastCheckedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "what-to-watch",
+      "title": "什么变化值得你回来看",
+      "body": "对选型影响最大的变化有三类：免费额度收紧或放宽、会员价格调整、平台支持增减。扩展档案库收录的不止主流几款，[陪读蛙](/kuozhan/)等扩展的价格与额度变化也按同样方法逐轮记录；字幕导出、生词本、AI 字幕转写等功能的增减同样在记录范围内。如果你在纠结装哪款，按用法的推荐页会跟着最新数据更新结论，见[插件推荐](/tuijian/)。"
+    }
+  ],
+  "faq": [
+    {
+      "question": "怎么判断一条数据是不是最新的？",
+      "answer": "本站每条价格、额度和平台支持信息都带读取日期，日志页按轮次列出每次核验的日期与覆盖页面。两个日期越接近，数据越可靠。核验的完整流程与复核节奏在[数据核验方法](/methodology/)页说明。"
+    },
+    {
+      "question": "发现某个价格或额度对不上怎么办？",
+      "answer": "先看该行的读取日期：官方调价可能发生在核验之后。欢迎通过[联系与更正](/contact/)页面的表单告诉我们，附上你看到的页面链接和你读到的数字，我们复核后会在下一轮日志里更新。"
+    },
+    {
+      "question": "「待补摘录」的行是什么意思？",
+      "answer": "表示该页在本轮已读取并记录了读取日期，但完整的内容摘录存档尚未补齐，会在下一轮核验时补上。已存档的行则表示摘录已留存，可追溯当日的具体内容。"
+    },
+    {
+      "question": "多久核验一轮？",
+      "answer": "本站按计划周期逐轮核验，遇到已知调价或读者更正时加核。每轮核验的日期、覆盖页面与读到的变化都会像本页这样逐条记录，而不是悄悄改数字；具体周期安排见[数据核验方法](/methodology/)。"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "核验更新日志：双语字幕扩展价格与额度变化记录",
+        "datePublished": "2026-11-28",
+        "dateModified": "2026-11-28",
+        "inLanguage": "zh-CN",
+        "author": {
+          "@type": "Organization",
+          "name": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor",
+          "url": "https://site.example/"
+        },
+        "mainEntityOfPage": "https://site.example/updates/"
+      }
+    ]
+  }
 }

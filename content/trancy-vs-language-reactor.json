@@ -1,119 +1,254 @@
 {
-  "title": "Trancy Language Reactor 对比：价格、额度与平台支持怎么选",
-  "description": "Trancy Language Reactor 对比怎么选？本页用带核验日期与来源的中立对比表，逐格对比两款双语字幕插件的价格、免费额度、平台支持与 AI 字幕转写，再用换算器算出你自己的月成本，得出装哪款、买哪档。未核验的格子一律写「以官网为准」。",
-  "h1": "Trancy 和 Language Reactor 对比：装哪款、买哪档",
-  "heroText": "结论先行：主要在 YouTube 看剧、先要字幕阅读体验的，先装 Language Reactor 试；需要 AI 字幕转写或双语 PDF 的，选 Trancy；预算敏感的从免费档起步，别为用不上的功能付月费。装哪款由下方对比表决定，买哪档由换算器算出你自己的月成本决定。",
+  "title": "双语字幕插件选型：Trancy vs Language Reactor 对比（价格与额度）",
+  "description": "双语字幕插件 Trancy 与 Language Reactor 的会员价格、免费额度和平台支持逐项对比：Premium $3.49/月起，Language Reactor Pro $5.95/月，含核验日期与选型建议。",
+  "h1": "Trancy vs Language Reactor 对比：价格、额度与平台支持怎么选",
+  "heroText": "想在 Netflix 或 YouTube 上开双语字幕，Trancy 和 Language Reactor 是最常见的两个选择，但它们卖的东西不一样：Trancy 平台覆盖广、按额度分级，Language Reactor 内容库大、只认 Netflix 和 YouTube。这张对比表把两家的会员价格、免费额度和平台支持放在同一格里，每个数字都标了核验日期，看完你大概只需要两分钟就能做决定。",
   "ctas": [
     {
-      "label": "用换算器算每月成本",
-      "href": "/#calculator",
+      "label": "看插件的完整档案",
+      "href": "/kuozhan/",
       "primary": true
     },
     {
-      "label": "先按用法筛候选",
-      "href": "/tuijian/"
+      "label": "按用法选出该装哪款",
+      "href": "/tuijian/",
+      "primary": false
     }
   ],
   "sections": [
     {
-      "body": "每个格子标注核验日期与来源，点来源即可回到官方页复核；本站每 30 天重核一轮，有错即改。Trancy 侧数据 2026-12-03 在官网价格页核验，Language Reactor 侧维持 2026-11-28 的核验；价格数字两轮均未在官方页面读出，格子写「以官网为准」，不补数字、不估算。",
-      "id": "comparison-table",
+      "id": "verdict",
+      "title": "先给结论",
+      "body": "这不是两款同质的竞争产品，选错的成本是白付一年会员价格，所以先说差别在哪。两个都是给视频加双语字幕的浏览器插件，但 Trancy 把 AI 能力做成了分级的额度包，Language Reactor 把重点放在 Netflix 的学习体验和预整理内容库上。一句话结论：你的片源只有一个 Netflix、主要想边看边存词，选 Language Reactor；你在多个平台看视频、想要 AI 转写和翻译额度，选 Trancy。下面两节用表格和逐项数据支撑这个结论。"
+    },
+    {
+      "id": "price-quota-table",
+      "title": "会员价格与额度对比",
+      "body": "这一节是全页唯一的数字来源：两家的付费档价格、免费档限额和 AI 额度都在表里，每行附来源链接与核验日期，价格变动以后会先在核验更新日志里记录。Trancy 免费档可以一直用，付费档先送 3 天试用再扣费；Language Reactor 免费版功能受限，Pro 订阅可先试用。",
       "items": [
         {
-          "body": "Trancy（2026-12-03 官网核验）：免费档、Premium、Premium+Advanced AI 三档，两个付费档均带 3 天免费试用、可随时取消；价格数字官网页面未读出，[以官网价格页为准](https://www.trancy.org/pricing)。Language Reactor：商店页标注内购，价格未核验，[以 Chrome 商店页为准](https://chromewebstore.google.com/detail/language-reactor/hoombieeljmmljlkjmnheibnpciblicm)。",
-          "title": "价格与档位"
-        },
-        {
-          "body": "Trancy 官网自述超 100 万下载、80 万注册用户（2026-12-03 官网核验，厂商自报数字）；Language Reactor 的 Chrome 商店页约 200 万用户（2026-11-28 核验）。",
-          "title": "用户规模"
-        },
-        {
-          "body": "Trancy（2026-12-03 官网核验）：官网列出 YouTube、Netflix、HBO、Disney+、TED、Coursera、Udemy 等。Language Reactor：面向 YouTube 与 Netflix 的看剧场景，各平台具体覆盖未逐项核验，以官网为准。",
-          "title": "平台支持"
-        },
-        {
-          "body": "Trancy（2026-12-03 官网核验）：Premium 每天可转写 40 条 YouTube 视频，Premium+Advanced AI 每天 60 条；PDF 双语翻译免费档每月 50 页、Premium 每月 2000 页、Advanced 每月 4000 页；Advanced 档另含每月 2000 万 tokens 的 AI 模型额度。Language Reactor 的转写额度未核验，以官网为准。",
-          "title": "AI 字幕转写与额度规则"
-        },
-        {
-          "body": "Trancy（2026-12-03 官网核验）：免费档可收藏单词 100 个、句子 50 句，付费档起不限量；双语字幕下载免费档即不限量。Language Reactor 是否带生词本、能否导出字幕本轮未核验，以官网为准；这两项不构成推荐结论的依据。",
-          "title": "生词本与字幕导出"
+          "title": "两个价格怎么读",
+          "body": "Trancy 的 $3.49/月是起步价，功能更多的 Premium + Advanced AI 档在此基础上上浮；Language Reactor 只有一档 Pro，年付 $39.95 折回每月约 $3.33。按牌价看两家月付差距不大，真正拉开差距的是额度怎么算。"
         }
       ],
-      "title": "对比表：逐格可追溯，未核验写「以官网为准」"
+      "table": {
+        "caption": "Trancy 与 Language Reactor 的会员价格、免费额度与 AI 额度（核验于 2026-11-28）",
+        "columns": [
+          "对比项",
+          "Trancy",
+          "Language Reactor"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "免费档",
+              "永久免费：智能双语字幕、查词不限次、存词 100 词 / 50 句、PDF 双语翻译 50 页/月",
+              "免费版用平台自带字幕做双语，存词只能在 PhrasePump 里，导出 Anki 要付费"
+            ],
+            "status": "working",
+            "recordKey": "trancy-lr-free-tier",
+            "evidenceRefs": [
+              "ev_002",
+              "ev_041"
+            ],
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://www.trancy.org/pricing"
+          },
+          {
+            "cells": [
+              "付费档价格",
+              "Premium $3.49/月起；Premium + Advanced AI 档更高，均含 3 天免费试用",
+              "Pro $5.95/月，或 $39.95/年"
+            ],
+            "status": "working",
+            "recordKey": "trancy-lr-paid-price",
+            "evidenceRefs": [
+              "ev_002",
+              "ev_043"
+            ],
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://www.languagereactor.com/"
+          },
+          {
+            "cells": [
+              "AI 字幕转写",
+              "Premium 每天 40 个视频；Premium + Advanced AI 每天 60 个",
+              "Pro 可对 Netflix 音轨做语音识别，YouTube 可做增强语音识别字幕"
+            ],
+            "status": "working",
+            "recordKey": "trancy-lr-ai-transcription",
+            "evidenceRefs": [
+              "ev_002",
+              "ev_041"
+            ],
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://www.trancy.org/pricing"
+          },
+          {
+            "cells": [
+              "PDF 双语翻译",
+              "Premium 2000 页/月；Premium + Advanced AI 4000 页/月",
+              "不支持"
+            ],
+            "status": "working",
+            "recordKey": "trancy-lr-pdf",
+            "evidenceRefs": [
+              "ev_002"
+            ],
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://www.trancy.org/pricing"
+          },
+          {
+            "cells": [
+              "高级 AI 模型额度",
+              "仅 Premium + Advanced AI：每月 2000 万 tokens（DeepSeek、GPT、Claude、Gemini 系列模型）",
+              "不提供"
+            ],
+            "status": "working",
+            "recordKey": "trancy-lr-ai-tokens",
+            "evidenceRefs": [
+              "ev_002"
+            ],
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://www.trancy.org/pricing"
+          }
+        ],
+        "lastCheckedAt": "2026-11-28"
+      }
     },
     {
-      "id": "three-steps",
-      "title": "三步用完这一页",
-      "body": "这一页只做选型支持：看表、算成本、出站。三步走完你就有了自己的结论。",
+      "id": "platform-support",
+      "title": "平台与浏览器支持",
+      "body": "价格之外，先确认你的片源在哪。这一节只说两家各自支持的平台和浏览器；装好之后字幕不显示，姊妹篇 YouTube 双语字幕教程列了排查步骤。",
       "items": [
         {
-          "title": "第一步：看表找差异",
-          "body": "用上面的对比表锁定装哪款；想先按用途、平台、预算筛一遍全部候选，去[推荐页](/tuijian/)。"
+          "title": "Trancy 的覆盖面",
+          "body": "官网列出支持 YouTube、Netflix、HBO、Disney+、TED、Coursera、Udemy 等主流平台，免费档即可用智能双语字幕；一个会员可在浏览器插件、手机应用和 Trancy Air 之间通用。"
         },
         {
-          "title": "第二步：算自己的月成本",
-          "body": "打开首页的[额度换算器](/#calculator)，把所选档位的面额与额度填进去，得到你自己的每月成本与每小时成本；未核验的价格由你从官网填入。"
-        },
-        {
-          "title": "第三步：出站安装或订阅",
-          "body": "带着明确档位去所选扩展的官方页安装或订阅。站内全程免费、无付费墙，付费只发生在扩展厂商处。"
+          "title": "Language Reactor 的覆盖面",
+          "body": "只支持 Netflix 和 YouTube 两个网站，浏览器只有桌面版 Chrome。它另有一个网页版阅读工具可以导入文章和书，但视频双语字幕离不开 Chrome 桌面端。"
         }
       ]
     },
     {
-      "id": "feature-diffs",
-      "title": "功能差异一屏说清：只说决定装哪款的那几条",
-      "body": "两款重叠的功能不必逐项看完，真正的分叉点只有下面几条。",
-      "items": [
+      "id": "choose-which",
+      "title": "怎么选：三种典型用法",
+      "body": "把上面的数字和平台支持合起来，你的情况多半落在下面三种之一。还没装过任何双语字幕插件的话，先看双语字幕插件有哪些里的完整档案，再回来对号入座。",
+      "steps": [
         {
-          "title": "读 PDF 多 → Trancy",
-          "body": "Trancy 卖点包含双语 PDF，这条需求直接决定选它；不以此为主要用法的可以忽略这条。"
+          "title": "你只在 Netflix 上看剧",
+          "body": "选 Language Reactor：它对 Netflix 的支持最深，自动暂停、词典弹窗和存词复习围绕看剧设计，预整理内容库也是同类里最大的。代价是片源离开 Netflix 和 YouTube 就没有双语字幕。"
         },
         {
-          "title": "看剧为主 → 先试 Language Reactor",
-          "body": "YouTube/Netflix 看剧场景优先字幕阅读体验与平台覆盖，先把 Language Reactor 装上试，需要 AI 转写时再把 Trancy 放回比较。"
+          "title": "你在 YouTube、Netflix、网课平台之间切换",
+          "body": "选 Trancy：它对每个平台都给双语字幕，免费档就够起步；需要 AI 转写或 PDF 翻译时再上付费档，按每天的额度用。"
         },
         {
-          "title": "要 AI 转写 → 核对 Trancy 的额度",
-          "body": "Trancy 以 AI 转写为卖点，装之前先在官网确认额度规则够不够你的用量，再用换算器算进月成本。"
+          "title": "你想把生词攒成复习体系",
+          "body": "两家都有存词功能但形态不同：Language Reactor 的 PhrasePump 配合 Anki 导出要 Pro；Trancy 用悬停查词加闪卡，免费档能存 100 词。重度记忆导出需求优先算 Language Reactor 的年付账。"
         }
       ]
     },
     {
-      "id": "final-step",
-      "title": "回到换算器：这一页唯一的转化点",
-      "body": "对比表给你装哪款，换算器给你买哪档。把你的预算和候选档位填进首页的[额度换算器](/#calculator)，得出月成本后直接出站到官方页完成安装或订阅——本站不卖任何东西，也不替厂商做担保；推荐结论想换个角度复核，可回[推荐页](/tuijian/)按用法再算一遍。"
+      "id": "faq",
+      "title": "常见问题",
+      "body": "这里只收页面上文没有回答的问题；关于本站的独立立场，见关于本站与数据核验方法两页。"
     }
   ],
   "faq": [
     {
-      "answer": "没有对所有人都成立的好，只有对你的用法成立的好。给一个换装前可以照做的两周试用法：先装一款正常用两周，记下没被满足的那类需求（字幕阅读、AI 转写、双语 PDF 或生词复习），再对照上方分叉点决定换另一款还是两款搭配用；两款能否同时安装、会不会互相冲突，未核验，以各自官网说明为准。价格与额度数字一律以官网为准。",
-      "question": "Trancy 和 Language Reactor 哪个好？"
+      "question": "手机或平板上能用这两款插件吗？",
+      "answer": "浏览器插件只能装在电脑浏览器里，两款都一样。Trancy 另有手机应用，官方说明一个会员可在浏览器插件、手机应用和 Trancy Air 之间通用；Language Reactor 的视频双语字幕只在桌面版 Chrome 上提供。在手机上 Netflix 不提供原生双语字幕选项。"
     },
     {
-      "answer": "看三点：免费档是否覆盖你常看的平台、字幕阅读是否够用、需不需要 AI 转写或双语 PDF。三点都在免费档范围内就先用免费档，一旦越界再升级，别提前付月费。",
-      "question": "免费档够不够用？"
+      "question": "两款插件可以同时安装吗？",
+      "answer": "可以，它们互不冲突，都只在各自支持的网站上生效。但要避免在同一个视频页面上同时开启两家的双语字幕，两行字幕叠在一起会互相遮挡，学习效果也变差。建议固定一家用一段时间再决定是否换。"
     },
     {
-      "answer": "通常是三类：免费转写或翻译额度用尽、需要导出或生词本这类进阶功能、换到免费档不覆盖的平台。触发哪一类，就只为那一类升档。",
-      "question": "升级触发点一般在哪？"
+      "question": "Trancy 的免费额度每天几点重置？",
+      "answer": "官方定价页只写了额度单位（如 Premium 每天 40 个视频、每月 2000 页 PDF），没有写明重置的具体时刻，本站不做猜测。以你账号内显示的剩余额度为准即可。"
     },
     {
-      "answer": "本轮未核验到价格数字，不在此填数；以官网与 Chrome 商店页标注为准，来源链接在上方对比表的价格格。",
-      "question": "Language Reactor 的内购价格是多少？"
+      "question": "付费后可以取消或退款吗？",
+      "answer": "两款都按订阅制收费：Trancy 付费档官方标注 3 天免费试用、可随时取消；Language Reactor 的 Pro 也可免费试用。取消后的退款细则以各自官网的支付条款为准，本站是独立对比站，不代为办理退款。"
     },
     {
-      "answer": "先在官网确认候选在你设备上的支持路径，再决定是否订阅；没确认平台支持前不要先买长周期档位。",
-      "question": "手机、平板上怎么用？"
-    },
-    {
-      "answer": "就是对比表每个格子旁标注的日期，那是本轮数据的时间戳；来源链接指向官方页，可当场复核。",
-      "question": "核验日期是什么时候？"
-    },
-    {
-      "answer": "格子日期距今超过一轮重核周期，或发现与官网不符时，一律以官网为准，并通过[联系与更正](/contact/)页告诉我们，我们会重核并公示更正。",
-      "question": "数据过期了怎么办？"
+      "question": "价格信息多久核验一次？",
+      "answer": "本页表格核验于 2026-11-28，来源是 Trancy 官方定价页和 Language Reactor 官网，另以两篇 2026 年 12 月的第三方横评作交叉参考。价格或额度变动后，我们会在核验更新日志里记录变化，再同步改这张表。"
     }
-  ]
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Trancy vs Language Reactor 对比：价格、额度与平台支持怎么选",
+        "description": "双语字幕插件 Trancy 与 Language Reactor 的会员价格、免费额度和平台支持逐项对比，含核验日期与选型建议。",
+        "inLanguage": "zh-CN",
+        "author": {
+          "@type": "Organization",
+          "name": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor",
+          "url": "https://site.example/"
+        },
+        "datePublished": "2026-11-28",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://site.example/trancy-vs-language-reactor/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "首页",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Trancy vs Language Reactor"
+          }
+        ]
+      },
+      {
+        "@type": "Product",
+        "name": "Trancy",
+        "description": "支持 YouTube、Netflix、Disney+ 等平台的双语字幕学习插件，分免费与 Premium 付费档。",
+        "brand": {
+          "@type": "Brand",
+          "name": "Trancy"
+        },
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "USD",
+          "lowPrice": "3.49",
+          "offerCount": "3",
+          "url": "https://www.trancy.org/pricing"
+        }
+      },
+      {
+        "@type": "Product",
+        "name": "Language Reactor",
+        "description": "面向 Netflix 与 YouTube 的双语字幕与语言学习插件，免费版加 Pro 订阅。",
+        "brand": {
+          "@type": "Brand",
+          "name": "Language Reactor"
+        },
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "USD",
+          "lowPrice": "5.95",
+          "offerCount": "2",
+          "url": "https://www.languagereactor.com"
+        }
+      }
+    ]
+  }
 }

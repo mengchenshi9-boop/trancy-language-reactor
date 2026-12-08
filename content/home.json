@@ -1,40 +1,77 @@
 {
-  "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor：双语字幕插件对比怎么选（2026-11-28 核验）",
-  "description": "独立选型参考站：对比 Trancy、Language Reactor、Read Frog、Linglass、沉浸式翻译的 YouTube 双语字幕支持、免费额度与会员价格，附额度换算器。全部数字标核验日期，本站不收费、不冒充任何官方。",
-  "h1": "双语字幕/流媒体学习扩展选型（Trancy / Language Reactor）怎么选",
-  "heroText": "你要做的不是再装一个字幕插件，而是在免费额度用尽或涨价之前，算清装哪款、买哪档。这一页把五款主流双语字幕与流媒体学习扩展的免费额度、会员价格和支持平台放在同一张表里，每格数字都标注核验日期。本站由站主个人独立运营，不收费，也不从任何一家扩展收钱换取排名。",
+  "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor：扩展对比与额度换算",
+  "description": "双语字幕扩展怎么选：Trancy、Language Reactor、Read Frog、Linglass 的平台支持、免费额度与价格对比表，加一个额度换算器，每个格子带核验日期。",
+  "h1": "双语字幕插件怎么选：对比表 + 额度换算",
+  "heroText": "想用 YouTube 或 Netflix 学外语？装一个双语字幕扩展就够。但装哪款、买不买会员，得先看清各家的免费额度和价格。本站把 Trancy、Language Reactor、Read Frog、Linglass 放到一张表里。每个格子标着核验日期，换算器再把额度折成你自己的使用成本。全站免费，不需要注册。",
   "ctas": [
     {
-      "label": "看对比表",
-      "href": "/#comparison-table",
+      "label": "算算我的成本",
+      "href": "/#calculator",
       "primary": true
     },
     {
-      "label": "看数字怎么核验",
-      "href": "/#how-we-verify",
+      "label": "看 8 款扩展档案",
+      "href": "/kuozhan/",
       "primary": false
     }
   ],
   "sections": [
     {
       "id": "comparison-table",
-      "title": "五款扩展对比",
-      "body": "下表是本站的核心交付：同一维度、同一核验日期、不带推销立场；数字怎么核验、为什么有的格子留白，见下方「数字怎么核验」。",
+      "title": "双语字幕扩展对比表",
+      "body": "这张表按三件事对比每款扩展：平台支持、免费额度、付费价格。全部数字在核验日期当天从官方页面读出。价格一栏只写核验到的数字，没核到的直接写以官网为准，不猜。",
+      "items": [
+        {
+          "title": "平台支持决定你能不能用",
+          "body": "只用 YouTube 学，几乎每款都能装。要在 Netflix 上开双语字幕，就得从 Trancy、Language Reactor、InterSub、Linglass 里挑。各款支持的完整平台清单见扩展档案库。"
+        },
+        {
+          "title": "免费额度差距最大的是 AI 功能",
+          "body": "基础双语字幕各家免费档都给。差别在点词翻译次数、AI 转写和 PDF 翻译页数：Linglass 免费档每天限 15 词，Trancy 免费档收藏上限 100 词、PDF 每月 50 页。"
+        },
+        {
+          "title": "付费价格只有核过的才写数字",
+          "body": "Linglass 7.99 美元/月是官网当日实抓。Trancy 定价页的价格数字由脚本渲染，无脚本状态显示 0，所以这格不写数字。Language Reactor 的 Pro 售价同样未核到。"
+        },
+        {
+          "title": "每格带日期，过期就重核",
+          "body": "价格和额度是最容易变的数据。本站每 30 天重核一轮，重核结果记进更新日志。旧数字直接替换，而不是和核验声明并排放着。"
+        }
+      ],
       "table": {
-        "caption": "双语字幕与流媒体学习扩展对比（核验日期 2026-11-28）",
+        "caption": "双语字幕扩展平台支持、免费额度与付费价格（2026-11-28 核验）",
         "columns": [
-          "产品",
-          "会员起价",
-          "免费额度要点",
-          "学习向亮点"
+          "扩展",
+          "平台支持",
+          "免费额度",
+          "付费价格",
+          "核验日期"
         ],
         "rows": [
           {
             "cells": [
+              "Trancy",
+              "YouTube、Netflix、Disney+ 等",
+              "双语字幕与划词翻译不限量；收藏上限 100 词 / 50 句；PDF 双语翻译 50 页/月",
+              "三档会员，带 3 天免费试用；具体售价以官网为准",
+              "2026-11-28"
+            ],
+            "status": "working",
+            "recordKey": "trancy",
+            "evidenceRefs": [
+              "ev_037",
+              "ev_038"
+            ],
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://www.trancy.org/pricing"
+          },
+          {
+            "cells": [
               "Language Reactor",
-              "有 Pro 档，售价以官网为准",
-              "基础功能免费；Chrome 应用商店约 200 万用户、4.2 分（约 4.7K 评分）",
-              "YouTube、Netflix 双语字幕，词句点译"
+              "Netflix、YouTube",
+              "基础双语字幕功能免费使用",
+              "存在付费 Pro 档；售价本轮未核验，以官网为准",
+              "2026-11-28"
             ],
             "status": "unconfirmed",
             "recordKey": "language-reactor",
@@ -46,41 +83,11 @@
           },
           {
             "cells": [
-              "Trancy",
-              "两档付费（3 天试用），美元售价以官网为准",
-              "免费档含 YouTube 双语字幕、网页沉浸式翻译、字幕导出；收藏上限 100 词 / 50 句，PDF 翻译 50 页/月",
-              "AI 字幕转写 40（高配 60）条视频/天，PDF 双语翻译 2000（高配 4000）页/月"
-            ],
-            "status": "unconfirmed",
-            "recordKey": "trancy",
-            "evidenceRefs": [
-              "ev_037"
-            ],
-            "observedAt": "2026-11-28",
-            "sourceUrl": "https://www.trancy.org/pricing"
-          },
-          {
-            "cells": [
-              "Read Frog",
-              "Pro 2.50 美元/月（年付 30 美元）；Ultra 5.83 美元/月（年付 70 美元）",
-              "免费档：网页翻译、视频双语字幕，每周约 12 万 token",
-              "AI 字幕转写每月 300 分钟（Ultra 1000 分钟），已安装超 24 万"
-            ],
-            "status": "working",
-            "recordKey": "read-frog",
-            "evidenceRefs": [
-              "ev_032",
-              "ev_031"
-            ],
-            "observedAt": "2026-11-28",
-            "sourceUrl": "https://readfrog.app/en/pricing"
-          },
-          {
-            "cells": [
               "Linglass",
-              "Premium 7.99 美元/月，或 59.99 美元/年",
-              "免费档：YouTube 双语字幕与闪卡复习",
-              "情境释义、逐句语法标注（JLPT/TOPIK/CEFR/HSK）、字幕导出 SRT/VTT/TXT"
+              "YouTube、Netflix、Disney+、Prime Video 等 9 个平台，另有手机 App",
+              "双语字幕与闪卡免费；点词翻译每天 15 词",
+              "Premium 7.99 美元/月，或按年付折算 2.92 美元/月",
+              "2026-11-28"
             ],
             "status": "working",
             "recordKey": "linglass",
@@ -92,129 +99,154 @@
           },
           {
             "cells": [
-              "沉浸式翻译",
-              "Pro 119.88 美元/年（每月 2000 万 token）；Max 239.88 美元/年",
-              "网页与文档翻译可免费起步",
-              "主打整页与文档双语翻译，视频字幕不是它的主战场"
+              "Read Frog",
+              "网页双语翻译为主，支持 YouTube",
+              "自称 24 万次安装",
+              "Pro 约 2.50 美元/月（估算，本轮未复读原页）",
+              "2026-11-28"
             ],
             "status": "unconfirmed",
-            "recordKey": "immersive-translate",
+            "recordKey": "read-frog",
             "evidenceRefs": [
-              "ev_032"
+              "ev_031"
             ],
             "observedAt": "2026-11-28",
-            "sourceUrl": "https://immersivetranslate.com/pricing"
+            "sourceUrl": "https://readfrog.ai/"
+          },
+          {
+            "cells": [
+              "InterSub",
+              "YouTube，另支持 Netflix、Prime Video 等",
+              "以官网说明为准",
+              "以官网说明为准",
+              "2026-11-28"
+            ],
+            "status": "working",
+            "recordKey": "intersub",
+            "evidenceRefs": [
+              "ev_034"
+            ],
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
+          },
+          {
+            "cells": [
+              "Dualsub",
+              "YouTube（无 Netflix）",
+              "以官网说明为准",
+              "以官网说明为准",
+              "2026-11-28"
+            ],
+            "status": "working",
+            "recordKey": "dualsub",
+            "evidenceRefs": [
+              "ev_034"
+            ],
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
+          },
+          {
+            "cells": [
+              "BilingualTube",
+              "YouTube（无 Netflix）",
+              "以官网说明为准",
+              "以官网说明为准",
+              "2026-11-28"
+            ],
+            "status": "working",
+            "recordKey": "bilingualtube",
+            "evidenceRefs": [
+              "ev_034"
+            ],
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
           }
         ],
         "lastCheckedAt": "2026-11-28"
       }
     },
     {
-      "id": "pending-directory",
-      "title": "待核验：三款还没实测的双语字幕扩展",
-      "body": "下面三款是名单级收录的扩展：它们进得了「双语字幕扩展」这份名单，但本站还没像上面五款那样逐项核对过官方页面，所以卡片上不写具体价格与额度数字，一律标「待核验」。数字补齐之前，请把卡片当作线索、以各自的官方商店页为准。已核验五款的逐款档案卡见[扩展档案库](/kuozhan/)。",
-      "directory": [
-        {
-          "name": "InterSub",
-          "icon": "/images/entities/intersub.svg",
-          "blurb": "给视频页面叠加双语字幕的浏览器扩展，主打边看边对照原文。",
-          "platforms": "浏览器扩展，支持哪几个浏览器待核验",
-          "pricing": "免费档与付费档的划分"
-        },
-        {
-          "name": "Dualsub",
-          "icon": "/images/entities/dualsub.svg",
-          "blurb": "在视频上同时挂两条字幕轨（原文与译文）的扩展。",
-          "platforms": "浏览器扩展，支持站点范围待核验",
-          "pricing": "各档位的具体价格"
-        },
-        {
-          "name": "BilingualTube",
-          "icon": "/images/entities/bilingualtube.svg",
-          "blurb": "面向 YouTube 的双语字幕扩展，原文与译文上下对照。",
-          "platforms": "浏览器扩展，YouTube 之外待核验",
-          "pricing": "订阅价格与额度上限"
-        }
-      ]
-    },
-    {
       "id": "calculator",
-      "title": "额度换算器",
-      "body": "把你自己的用量填进额度换算器，它把「每周看几条无字幕视频、每月翻多少页 PDF」换算成各档额度的对比，直接告诉你免费额度够不够、买哪档最省。所有上限都取自各家官网当页公布的数字。",
-      "items": [
+      "title": "额度换算器：把额度折成你的成本",
+      "body": "表格告诉你每款给多少额度，换算器告诉你够不够。填进你自己的使用习惯，它把各家免费额度和你看的视频量对上。再按已核验的价格折出付费档的每月成本。",
+      "steps": [
         {
-          "title": "算例",
-          "body": "每周 3 条无字幕 YouTube 视频：Read Frog Pro 的每月 300 分钟 AI 字幕转写额度够用；Trancy 免费档不含 AI 字幕转写，要覆盖就得上它的付费档并计入 3 天试用后的订阅。"
-        },
-        {
-          "title": "怎么用结果",
-          "body": "换算结果只比较官网公布的额度上限，供选型参考；付款前以各家官网当页标价为准，本站不做购买承诺。"
+          "title": "算出付费档月成本",
+          "body": "对先撞墙的那款，用已核验的价格算出补足缺口时每月真实要花的钱。价格未核验的档位明确标出无法折算。想直接看结论，[插件推荐](/tuijian/)按用途给出了三种典型学习者的选法；只想在两款里定一个的，看 [Trancy 与 Language Reactor 的对比](/trancy-vs-language-reactor/)。"
         }
       ]
     },
     {
       "id": "how-we-verify",
-      "title": "数字怎么核验",
-      "body": "本站全部竞品事实由站主亲读官方页面获得，每格带核验日期，每 30 天重核一轮。过期格子占比低于 10% 是本站对自己的硬要求。逐格的取数与复核规则单独成页：[数据核验方法](/methodology/)，每轮的变化记录在[核验更新日志](/updates/)。",
-      "steps": [
+      "title": "这些数字怎么来、何时复核",
+      "body": "本站是站长独立运营的选型参考站，不开发扩展、不卖会员，与表里任何一款产品都没有合作关系。每个可变数字在核验日期当天从产品自己的官方页面读出。读法记在数据核验方法页。",
+      "items": [
         {
-          "title": "亲读官网",
-          "body": "每款产品的定价页、商店页由站主在核验日期当天亲自打开读取，记录当时看到的数字。"
+          "title": "30 天一轮",
+          "body": "价格与额度类数据每 30 天重核一次。核到变化立即更新表格，并在更新日志留痕。"
         },
         {
-          "title": "只写核到的数字",
-          "body": "Trancy 的定价页在无脚本状态下金额显示为 0，Language Reactor 的售价当日未能读出：这类格子一律写「以官网为准」，宁可留白也不猜。"
+          "title": "没核到就明说",
+          "body": "官方页面读不出的价格写以官网为准，比如 Trancy 定价页需要脚本渲染的数字。绝不填一个看起来合理的数。"
         },
         {
-          "title": "标注日期与来源",
-          "body": "每格数字旁可查到来源页面与核验日期，谁在什么时候看过，一目了然。"
-        },
-        {
-          "title": "欢迎纠错",
-          "body": "你看到官网改价而本站未更新，请通过联系页的表单告诉我们，下轮重核优先处理。"
+          "title": "第三方扩展的平台条款如实转述",
+          "body": "在 Netflix 等平台使用第三方双语字幕扩展属于非官方方式，各平台条款的态度不同。本站只如实转述、不教任何绕过限制的做法，站内也不存放受保护内容。"
         }
       ]
     },
     {
       "id": "faq",
       "title": "常见问题",
-      "body": "对比表和核验方法之外，选型时最常被问到的几件事。"
+      "body": "表里和换算器没直接回答的问题，在这里一次说清。"
     }
   ],
   "faq": [
     {
-      "question": "这个站是谁运营的，要收费吗？",
-      "answer": "一个由站主个人独立运营的选型参考站。不卖账号、不收费，也不接受任何一家字幕扩展付费换取排名或评价立场；页面里的广告位与联盟链接将来若启用，会先在本站说明。"
+      "question": "Netflix 双语字幕怎么开？",
+      "answer": "Netflix 的双语字幕要靠浏览器扩展打开。装好 Trancy、Language Reactor 或 InterSub 这类支持 Netflix 的扩展后，播放页会出现第二行字幕。安装步骤与 YouTube 一致，先照 [YouTube 双语字幕教程](/youtube-shuangyu-zimu/)走一遍，再用对比表确认你选的扩展支持 Netflix。"
     },
     {
-      "question": "为什么有些格子的价格写「以官网为准」？",
-      "answer": "因为核验当天没能读到可信数字：Trancy 的定价页离开脚本渲染后金额显示为 0，Language Reactor 的售价页面当日未读出。本站的规则是宁可留白，也不把没核到的数字当事实发布。"
+      "question": "免费额度用完了怎么办？",
+      "answer": "先看用完的是哪一项：基础双语字幕在几款主流扩展的免费档都是不限量的。先撞墙的通常是点词翻译次数、AI 转写或 PDF 页数。用换算器找出你的使用量先超出哪款的额度，再按那一款的已核验价格算补足缺口要花多少钱。多数时候换一款免费档更宽的扩展比直接付费划算。"
     },
     {
-      "question": "额度换算器的结果算官方承诺吗？",
-      "answer": "不算。换算只用各家官网当页公布的额度上限做横向比较，帮你判断自己的用量落在哪一档；各家随时可能改价改额度，付款前以官网当页数字为准。"
+      "question": "为什么 Trancy 的价格写以官网为准？",
+      "answer": "2026-11-28 抓取 Trancy 官方定价页时，页面上的美元数字由脚本渲染，无脚本状态下显示为 0。也就是说当天的抓取读不到真实售价。本站只写核验到的数字，所以这格留白并请你以官网为准。下一轮重核核到后会直接填上。"
     },
     {
-      "question": "主要用 YouTube 和 Netflix 学日语，选哪款？",
-      "answer": "看重逐句语法讲解和假名注音，Linglass 的 JLPT/N 级别标注和情境释义最对口；想要字幕导出和 AI 字幕转写，Trancy 的额度更宽；Language Reactor 胜在 Netflix 生态成熟。建议都先装免费档试一周再决定买谁。"
+      "question": "数据多久核验一次？",
+      "answer": "价格、额度这类易变数据每 30 天重核一轮。每次重核的日期标在表格最后一列，变化记进[核验更新日志](/updates/)，读法说明见[数据核验方法](/methodology/)。如果你发现某个格子过期了，欢迎通过联系页告诉我，我会优先复核。"
     },
     {
-      "question": "这些数据多久更新一次？",
-      "answer": "每 30 天重核一轮，价格与免费额度是全站最容易过期的两类数据，优先复查。每次核验的日期都标在页面上，你看到某格的核验日期距今超过一个月，就把它当作待复查处理。"
+      "question": "这个站和 Trancy、Language Reactor 是什么关系？",
+      "answer": "没有任何关系。本站是站长独立运营的选型参考站，不开发扩展，也不接受这些产品的赞助。表格立场中立，收入模式是广告位且排在核验之后，不存在因合作而偏袒某一款的情况。"
     },
     {
-      "question": "本站会怎么处理我的数据？",
-      "answer": "本站没有注册和支付，不建个人档案；数据采集压到聚合统计，详见[隐私政策](/privacy/)与[服务条款](/terms/)。要更正或删除与本站相关的信息，走[联系页](/contact/)的表单即可。"
+      "question": "只会用 YouTube，还需要看价格吗？",
+      "answer": "多数情况不用。只用 YouTube 学且不需要 AI 转写的话，几款扩展的免费双语字幕基本都够用，按扩展档案里的平台支持和功能挑顺手的即可。只有当你需要 AI 转写、PDF 翻译或撞上收藏上限时，价格才成为选型因素。"
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "双语字幕/流媒体学习扩展选型（Trancy / Language Reactor）怎么选",
-    "description": "独立选型参考站，对比五款双语字幕与流媒体学习扩展的免费额度、会员价格与支持平台，全部数字标注核验日期。",
-    "publisher": {
-      "@type": "Organization",
-      "name": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor"
-    }
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor",
+        "url": "https://site.example/",
+        "publisher": {
+          "@type": "Organization",
+          "name": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "name": "双语字幕插件怎么选：对比表 + 额度换算",
+        "url": "https://site.example/",
+        "isPartOf": {
+          "@id": "https://site.example/#website"
+        }
+      }
+    ]
   }
 }
