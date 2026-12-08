@@ -70,6 +70,8 @@ export type SiteStrings = {
   brandAlt: string;
   /** 常见问题的栏目标题：给内容文件里不带 faq 分节的页面用。 */
   faqHeading: string;
+  /** 页尾回到首页工具的链接文字。 */
+  toolClose: string;
   tool: ToolStrings;
   contact: ContactStrings;
 };
@@ -83,6 +85,7 @@ const zh: SiteStrings = {
   brandShort: "双语字幕选型",
   brandAlt: "站标",
   faqHeading: "常见问题",
+  toolClose: "回首页，用额度换算器算一算我的成本",
   tool: {
     videosLabel: "每周要看几条无字幕视频",
     minutesLabel: "每条视频大约多少分钟",

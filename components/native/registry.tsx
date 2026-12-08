@@ -4,6 +4,18 @@ import type { Route, SiteConfig } from "../../lib/site-config";
 
 import type { PageContent } from "../../lib/content";
 
+import { HomePage } from "./HomePage";
+import { AboutPage } from "./AboutPage";
+import { ContactPage } from "./ContactPage";
+import { KuozhanPage } from "./KuozhanPage";
+import { MethodologyPage } from "./MethodologyPage";
+import { PrivacyPage } from "./PrivacyPage";
+import { TermsPage } from "./TermsPage";
+import { TrancyVsPage } from "./TrancyVsPage";
+import { TuijianPage } from "./TuijianPage";
+import { UpdatesPage } from "./UpdatesPage";
+import { YoutubeGuidePage } from "./YoutubeGuidePage";
+
 // AUTO-COMPOSED by the per-route native authoring pass — entries are
 // merged per route from each accepted patch; hand edits are overwritten.
 // An unregistered route renders the deterministic composition.
@@ -14,5 +26,17 @@ export type NativeRouteProps = {
   config: SiteConfig;
 };
 
-export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {};
+export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
+  "/": HomePage,
+  "/about/": AboutPage,
+  "/contact/": ContactPage,
+  "/kuozhan/": KuozhanPage,
+  "/methodology/": MethodologyPage,
+  "/privacy/": PrivacyPage,
+  "/terms/": TermsPage,
+  "/trancy-vs-language-reactor/": TrancyVsPage,
+  "/tuijian/": TuijianPage,
+  "/updates/": UpdatesPage,
+  "/youtube-shuangyu-zimu/": YoutubeGuidePage,
+};
 

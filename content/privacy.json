@@ -1,29 +1,50 @@
 {
-  "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor：隐私政策",
-  "description": "本站收集哪些信息、留言表单的数据如何保存与删除、是否使用统计工具，本页一并说明。",
+  "title": "隐私政策 — 双语字幕 流媒体学习扩展选型 Trancy Language Reactor",
+  "description": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor 的隐私政策：数据实践、承诺与联系方式。",
   "h1": "隐私政策",
-  "heroText": "本站尽量少收集数据：浏览页面不留个人信息；只有当你通过留言表单联系我们时，我们才会保存你填写的内容。",
+  "heroText": "本页说明 双语字幕 流媒体学习扩展选型 Trancy Language Reactor 的隐私政策。最后更新见页脚版权年份；实践如有变更会先更新本页。",
   "ctas": [],
   "sections": [
     {
-      "id": "shouji",
-      "title": "我们收集什么",
-      "body": "仅限你主动通过留言表单提交的内容：留言正文以及你自愿留下的联系方式，用于回复与更正核对。我们不要求注册账号，也不在页面上追踪你的点击行为。"
+      "id": "data-categories-aggregate-usage-contact-email",
+      "title": "我们收集哪些数据",
+      "body": "本站处理以下类别的数据：usage（来源：server；用途：aggregate page/interaction counts to decide which comparisons to refresh；保留：aggregate only; no device identifiers stored；处理方：first party (static hosting/CDN)；法律依据：legitimate interest）；email（来源：form；用途：reply to visitor questions and data corrections；保留：reply then delete; archived at most 12 months；处理方：first party mailbox；法律依据：consent；需同意）；none（来源：browser；用途：quota converter computes locally; no upload or storage；保留：not retained；处理方：first party；法律依据：not_applicable）。超出所述范围的个人数据不会被收集。"
     },
     {
-      "id": "baoliu",
-      "title": "保存与删除",
-      "body": "留言内容只用于处理你提出的事项，处理完成后不再用于其他目的。你随时可以再发一条留言请求删除之前的信息，我们会照做。"
+      "id": "processors-hosting-cdn",
+      "title": "数据处理方",
+      "body": "处理这些数据的一方：first party (static hosting/CDN)：usage；first party mailbox：email；first party：none。除此之外，数据不会提供给其他任何一方。"
     },
     {
-      "id": "disanfang",
-      "title": "第三方服务",
-      "body": "本站托管在平台提供的基础设施上，服务运行会产生基本的服务器日志；插件厂商（如 Trancy、Language Reactor）各自的隐私政策适用于它们自己的产品，本站政策不覆盖你安装扩展后的使用行为。"
+      "id": "retention",
+      "title": "数据保留",
+      "body": "各类数据的保留期限：usage：aggregate only; no device identifiers stored；email：reply then delete; archived at most 12 months；none：not retained。期限届满后数据会被删除。"
+    },
+    {
+      "id": "rights-and-contact",
+      "title": "你的权利",
+      "body": "你有权了解、更正或要求删除与你相关的数据。通过本站页面提供的联系渠道提出请求，运营者会在合理时限内回应。"
+    },
+    {
+      "id": "cookie-tracking-disclosure-section-no-cookies-ag",
+      "title": "Cookie 与追踪",
+      "body": "本站不使用非必要 Cookie，因此无需 Cookie 同意横幅。如未来引入分析或广告 Cookie，将先行更新本政策并按所述机制征求同意。 为了解哪些页面对访客有用，正式站会以汇总方式统计页面浏览和点击次数。统计不使用 Cookie、不使用访客或会话标识、不读取或写入你设备上的任何存储，各次记录互不关联，也无法关联到你本人；浏览器发送“请勿跟踪”或“全球隐私控制”信号时不会被统计。"
+    },
+    {
+      "id": "non-affiliation",
+      "title": "非官方声明",
+      "body": "本站是独立的非官方资料站，与其所介绍的产品或商标持有者无从属、赞助或背书关系。所有商标归其各自持有者所有。"
+    },
+    {
+      "id": "your-files",
+      "title": "你的文件",
+      "body": "在你设备上运行的处理不会上传任何文件。本站只匿名记录每次处理的概况（如时长、格式、是否成功），不记录文件内容或文件名。"
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "隐私政策"
+    "name": "隐私政策",
+    "dateModified": "2026-12-08"
   }
 }
