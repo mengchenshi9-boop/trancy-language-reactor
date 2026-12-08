@@ -63,17 +63,6 @@ export type PageSection = {
   video?: PageVideo;
   table?: PageTable;
   steps?: { title: string; body: string; image?: PageImage }[];
-  /** List-level entries the site has not measured yet: name + icon + what it
-   *  does, with every number still marked 待核验 (never a made-up figure). */
-  directory?: {
-    name: string;
-    icon: string;
-    blurb: string;
-    platforms: string;
-    pricing: string;
-  }[];
-  /** One-line provenance stamp for archive cards (核验日期 · 复核状态). */
-  meta?: string;
 };
 
 export type PageContent = {

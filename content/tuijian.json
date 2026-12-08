@@ -1,255 +1,210 @@
 {
-  "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor：双语字幕插件推荐",
-  "description": "不知道双语字幕插件该装哪款？按平台、预算和用法给出推荐：YouTube 选 Language Reactor 或 InterSub，Netflix 对比 Trancy 与 Linglass，免费额度与支持平台于 2026-11-28 逐项核验。",
-  "h1": "双语字幕插件推荐：按你的用法选",
-  "heroText": "想边看剧边学语言，先确认你主要看哪个平台：只看 YouTube，装 [Language Reactor](https://www.languagereactor.com) 或 InterSub 就够用；要看 Netflix，Trancy、Language Reactor、InterSub 都支持；还要看 Disney+、爱奇艺、Viki 等平台，[Linglass](https://linglass.com) 覆盖最广。定下候选后，用[首页的对比表和额度换算](/)确认免费额度是否够你的用量。下面按平台、预算、学习功能三步给出完整推荐。",
+  "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor｜双语字幕插件推荐怎么选",
+  "description": "双语字幕插件推荐按平台、预算和学法三个维度给结论：Netflix、YouTube、多平台各选哪款，免费额度够不够，会员价格值不值，先看结论再用换算器算自己的成本。",
+  "h1": "双语字幕插件推荐：按平台、预算和学法选",
+  "heroText": "看剧学语言的人面对的不是「哪款最好」，而是「哪款配我的平台、预算和学法」。这一页先给结论：主要看 Netflix 的人优先看 Language Reactor，想在多个平台和手机上继续学的人优先看 Trancy，只是想要中文翻译的人用免费的就够了。选完以后，回到首页的额度换算器，填自己的每月观看小时数，算出候选扩展在你用量下的每月成本。",
   "ctas": [
     {
-      "label": "查看对比表和额度换算",
+      "label": "算我的每月成本",
       "href": "/",
       "primary": true
     },
     {
-      "label": "先看 YouTube 安装教程",
-      "href": "/youtube-shuangyu-zimu/",
+      "label": "看 8 款扩展档案",
+      "href": "/kuozhan/",
       "primary": false
     }
   ],
   "sections": [
     {
       "id": "candidate-list",
-      "title": "推荐清单：五款扩展先看支持平台",
-      "body": "这张清单按 2026-11-28 的核验结果列出五款主流双语字幕扩展。先用下表确认每款能陪你到哪些平台，再挑出两三款进入下一节的三步筛选。",
+      "title": "候选名单：五款值得先看的扩展",
+      "body": "下面五款是本站从主流双语字幕扩展里先筛出来的候选，覆盖了 Netflix、YouTube 和更多平台三种使用面。完整名单见 [扩展大全](/kuozhan/)；每一行的价格与免费额度数据，都按核验方法页的规则定期核对，看过的来源与日期写在 [核验方法](/methodology/) 里。",
       "items": [
         {
-          "title": "Read Frog：网页阅读为主，顺带视频",
-          "body": "免费档提供每周约 12 万 tokens 的内置 AI 额度，双语字幕支持 YouTube、Netflix、Bilibili、Udemy 和 edX，网页翻译和 PDF 阅读也在同一款里（[Read Frog 官网，2026-11-28 读](https://readfrog.ai)）。边读文章边看视频的人可以两款分工。"
+          "title": "两款头部扩展的差异在平台",
+          "body": "Trancy 覆盖的平台比 [Language Reactor](https://www.languagereactor.com)（2026-11-28 读）多，后者只有桌面 Chrome，但它的 Pro 能对 Netflix 音轨做语音识别，给无字幕内容出字幕。"
         },
         {
-          "title": "Linglass：平台覆盖最广",
-          "body": "支持 YouTube、Netflix、HBO Max、Disney+、Prime Video、Crunchyroll、爱奇艺和 Viki，浏览器扩展之外还有 iPhone、iPad、Android 应用，可学 16 种语言、翻译成 23 种（[Linglass 官网，2026-11-28 读](https://linglass.com)）。多平台会员、常在手机上看剧的人优先考虑。"
-        },
-        {
-          "title": "沉浸式翻译：网页翻译加 ai 字幕转写",
-          "body": "主打网页双语翻译，也提供视频双语字幕与 ai 字幕转写功能，适合读外文网页为主、偶尔给无字幕视频生成字幕的人（[沉浸式翻译官网](https://immersivetranslate.com)）。与逐词精学类扩展是两种用法，不必二选一。"
-        },
-        {
-          "title": "价格与额度去哪里查",
-          "body": "表中只列平台支持；每款的免费额度、会员价格和换算后的每小时成本，在[首页对比表](/)里逐项列出。八款扩展的完整档案，包括本页未展开的小众插件，见[扩展档案库](/kuozhan/)。"
-        }
-      ],
-      "steps": [
-        {
-          "title": "安装前确认两件事",
-          "body": "第一步，确认插件支持你的浏览器：Language Reactor、Trancy、Read Frog、沉浸式翻译都提供 Chrome 版，Linglass 另外覆盖 Edge、Firefox、Brave 和 Opera（[Linglass 官网，2026-11-28 读](https://linglass.com)）。第二步，确认你有对应平台的正式订阅：这类扩展在 Netflix、Disney+ 等平台上读取的是你自己账号播放页面上的字幕，不提供内容本身，没有订阅时对应功能用不了。"
+          "title": "免费档的边界各不相同",
+          "body": "InterSub 的双语字幕免费无限用，但查词次数每月有上限；Dualsub 免费只译简体中文；Trancy 免费版存单词和句子有数量上限。"
         }
       ],
       "table": {
-        "caption": "双语字幕扩展平台支持一览（核验于 2026-11-28）",
+        "caption": "五款候选扩展对照（核验日期 2026-11-28）",
         "columns": [
           "扩展",
-          "YouTube",
-          "Netflix",
-          "其他流媒体",
-          "一句话推荐"
+          "平台支持",
+          "学习功能",
+          "收费方式",
+          "适合谁"
         ],
         "rows": [
           {
             "cells": [
               "Language Reactor",
-              "支持",
-              "支持",
-              "无",
-              "YouTube 和 Netflix 两边都要学习功能的首选"
+              "Netflix、YouTube",
+              "点词查词、AI 词典、PhrasePump 复习；语音识别字幕在 Pro 里",
+              "免费版加 Pro 订阅，Pro 可免费试用",
+              "主要看 Netflix、已经在用 Anki 的人"
             ],
             "status": "working",
-            "recordKey": "language-reactor-platforms",
+            "recordKey": "language-reactor",
             "observedAt": "2026-11-28",
             "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
           },
           {
             "cells": [
               "Trancy",
-              "支持",
-              "支持",
-              "Disney+ 等",
-              "Netflix 重度观众，常换平台看剧"
+              "YouTube、Netflix、Disney+、TED、Coursera 等多个平台",
+              "悬停查词、存词与闪卡、FSRS 复习；AI 字幕转写在付费档",
+              "免费版加 Premium 订阅",
+              "想在多个平台看、手机上也想继续学的人"
             ],
             "status": "working",
-            "recordKey": "trancy-platforms",
+            "recordKey": "trancy",
             "observedAt": "2026-11-28",
             "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
           },
           {
             "cells": [
               "InterSub",
-              "支持",
-              "支持",
-              "Prime Video 等",
-              "同时订阅 Prime Video 的学习者"
+              "YouTube、Netflix、Prime Video、HBO Max、Disney+、Crunchyroll、TED",
+              "悬停查词自动进单词本，Telegram 机器人复习",
+              "双语字幕免费无限用，查词次数每月有上限",
+              "看的平台多、平台本身就有现成字幕的人"
             ],
             "status": "working",
-            "recordKey": "intersub-platforms",
+            "recordKey": "intersub",
             "observedAt": "2026-11-28",
             "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
           },
           {
             "cells": [
               "Dualsub",
-              "支持",
-              "无",
-              "无",
-              "只在 YouTube 用、想要轻量插件"
+              "只有 YouTube",
+              "无学习功能，只做双语字幕显示",
+              "插件免费，译成简体中文以外的语言要付费",
+              "只看英文视频、只要中文翻译的人"
             ],
             "status": "working",
-            "recordKey": "dualsub-platforms",
+            "recordKey": "dualsub",
             "observedAt": "2026-11-28",
             "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
           },
           {
             "cells": [
               "BilingualTube",
-              "支持",
-              "无",
-              "无",
-              "只在 YouTube 用，作为备选"
+              "只有 YouTube",
+              "无学习功能",
+              "Chrome、Edge、Firefox 版免费；Safari 版是付费 App",
+              "只想要一个轻量开源插件的人"
             ],
             "status": "working",
-            "recordKey": "bilingualtube-platforms",
+            "recordKey": "bilingualtube",
             "observedAt": "2026-11-28",
             "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
           }
         ],
-        "lastCheckedAt": null
+        "lastCheckedAt": "2026-11-28"
       }
     },
     {
       "id": "how-to-choose",
-      "title": "三步筛选：平台、预算、学习功能",
-      "body": "五款都试一遍不现实，按这三步筛，通常两步内就能锁定一款。每一步都只用一个判断标准，避免装完又卸。",
+      "title": "怎么选：四个问题依次问自己",
+      "body": "不用背对比表。按下面四步走，大多数人在第三步就有了答案。",
       "steps": [
         {
-          "title": "第一步：按平台收窄到两三款",
-          "body": "回到上面的支持表，划掉不支持你常用平台的候选。只看 YouTube 的，保留 Language Reactor、Dualsub、BilingualTube 任选其一再看下一层；看 Netflix 的，Trancy、Language Reactor、InterSub 三款都在场；有 Disney+、HBO Max、爱奇艺或 Viki 需求的，Linglass 几乎是唯一全覆盖的选择。这一步淘汰最多，别急着比价格。"
+          "title": "第一步：列出你真的会看的平台",
+          "body": "只看 YouTube 的人不需要多平台支持，免费的 BilingualTube 或 Dualsub 就够；Netflix 用户往下看第二、三步；同时开 Disney+、Coursera 的人直接把范围缩到 Trancy 和 InterSub。平台的完整支持情况在 [扩展大全](/kuozhan/) 每款档案里。"
         },
         {
-          "title": "第二步：按预算核对免费额度",
-          "body": "先把每款的免费档额度换算成你每周的使用量：按每句查一词估算够用几天，自己算一遍比看广告语直观，各家免费额度在[首页对比表](/)里逐项列出。Trancy 与 Language Reactor 的会员价格逐项对比放在 [Trancy vs Language Reactor 页](/trancy-vs-language-reactor/)，两款的定价口径不同，直接看换算结果更公平。额度接近的候选，留给第三步决定。"
+          "title": "第二步：确认免费额度够不够",
+          "body": "每款扩展的免费档能做的事不同：有的免费无限出双语字幕但限制查词次数，有的限制存词数量，有的语音识别等 AI 功能只在付费档。如果你只是想看懂剧情，免费档多半够；想查词、存词、复习，就要看各家的会员价格了。"
         },
         {
-          "title": "第三步：按学习功能定型",
-          "body": "问自己想怎么学：要逐词点查、加生词本、回看句子，选语言学习功能最完整的那款；要整句对照翻译，逐词功能弱一点的轻量款也够；无字幕的搬运视频需要 ai 字幕转写来生成字幕，只有带 AI 转写的扩展能满足（[沉浸式翻译官网](https://immersivetranslate.com)）。学习功能越多通常越占额度，按真实用法取用，不必买最大档。"
+          "title": "第三步：按学法挑功能",
+          "body": "以查词和复习为核心的人，看谁家的生词本和复习安排顺你的习惯：Language Reactor 的词可以进 Anki，Trancy 用 FSRS 安排复习，InterSub 在 Telegram 机器人里复习。只要翻译、不做笔记的人，学习功能可以直接忽略，选免费轻量的。"
         },
         {
-          "title": "第四步：装两款试一周",
-          "body": "把筛剩的两款都装上，各用几天。判断标准很具体：字幕加载是否稳定、点词翻译速度、生词导出格式你是否会用。一周后卸掉不趁手的那款，浏览器扩展卸载干净，不留后台负担。正式使用中遇到字幕不显示，按 [YouTube 双语字幕教程](/youtube-shuangyu-zimu/)里的排查顺序处理。"
+          "title": "第四步：用换算器把候选算到自己的用量",
+          "body": "候选剩两三款时，回 [首页](/) 的额度换算器，填每月观看小时数，它会算出每款在你用量下的每月成本和每小时成本，并标出哪些免费档已经够用。数字是否最新，见 [数据更新日志](/updates/)。"
         }
-      ],
-      "image": {
-        "src": "/images/diagram-free-vs-paid.svg",
-        "alt": "免费档与付费档能力差别的示意",
-        "caption": "筛选第二步的口径：基础双语字幕各家免费档都有，差距集中在点词、AI 转写和 PDF。"
-      }
+      ]
     },
     {
       "id": "scenarios",
-      "title": "五种用法，直接对号入座",
-      "body": "如果你不想逐步筛，直接找和你用法最像的那一段。每段给出推荐结果和理由，省下比较时间。",
-      "steps": [
+      "title": "按场景直接拿结论",
+      "body": "六种最常见的观看场景，每一种直接给推荐和理由。",
+      "items": [
         {
-          "title": "场景一：通勤刷 YouTube 学英语",
-          "body": "推荐 Language Reactor。它的逐词点查和句子重读在 YouTube 上最成熟，配合生词本形成看剧到复习的闭环。若你只想要字幕对照、不需要学习面板，Dualsub 更轻。装好后按 [YouTube 教程](/youtube-shuangyu-zimu/)的步骤开启双语字幕，几分钟就能用起来。"
+          "title": "我主要看 Netflix 学英语",
+          "body": "先试 Language Reactor：它是围绕 Netflix 设计的，Pro 还能给音轨做语音识别字幕。担心会员价格的话，先在 Pro 免费试用里度过一个追剧周期，再决定要不要订阅。"
         },
         {
-          "title": "场景二：Netflix 周末追剧",
-          "body": "推荐 Trancy 或 Language Reactor：两款都完整支持 Netflix（核验于 2026-11-28）。区别在额度和 AI 功能的取舍，逐项对比见 [Trancy vs Language Reactor 页](/trancy-vs-language-reactor/)。你已有订阅，只需装一款扩展，播放页会自动出现双语字幕。"
+          "title": "我在 YouTube 之外还想追 Disney+ 和 Coursera",
+          "body": "Trancy 是这组里平台覆盖最广的，还有手机 App 和桌面应用，通勤时也能复习存下的词。无字幕的 YouTube 视频靠它的 AI 字幕转写（Premium 功能）补字幕。"
         },
         {
-          "title": "场景三：多平台会员，平台常换",
-          "body": "推荐 Linglass。YouTube、Netflix、HBO Max、Disney+、Prime Video、Crunchyroll、爱奇艺、Viki 一款全包，还有手机应用让平板和手机也能用（[Linglass 官网，2026-11-28 读](https://linglass.com)）。与其每个平台装一款扩展，不如统一用一款，生词也归在一个地方。"
+          "title": "我看的平台多，但平台自己就有字幕",
+          "body": "选 InterSub。它直接用播放器自带的字幕轨，双语字幕免费无限用，你只需要付查词的钱，甚至免费档就够。"
         },
         {
-          "title": "场景四：外文网页阅读为主，视频为辅",
-          "body": "推荐 Read Frog 或沉浸式翻译：以读为主的人，逐词精学功能用不上，不必为此付费。Read Frog 能顺带看 YouTube、Netflix、Bilibili、Udemy 和 edX 的双语字幕，沉浸式翻译强在整页对照和 ai 字幕转写（[沉浸式翻译官网](https://immersivetranslate.com)）；两者的免费额度数字，在上面清单和[首页对比表](/)里都查得到。"
+          "title": "我只想要中英对照，不做任何笔记",
+          "body": "Dualsub 或 BilingualTube，两款都不用注册账号。Dualsub 的免费翻译只译成简体中文；BilingualTube 开源，Firefox 和 Chrome 版免费。只看英文视频的话，选型到此结束。"
         },
         {
-          "title": "场景五：价格敏感，只想先免费用",
-          "body": "先从免费档用起：Read Frog 和 Linglass 的免费档都能长期用（各家免费范围以官网当前标注为准，[Language Reactor 官网，2026-11-28 读](https://www.languagereactor.com)）。把免费的用出习惯，再看额度是否逼你升级，[首页的额度换算](/)帮你把各家额度折成同一单位再比。付费前先读[数据核验方法](/methodology/)，确认价格是最近一次核验的数字。"
+          "title": "我更常读网页和文章，偶尔看视频",
+          "body": "双语字幕扩展之外，网页整页翻译类工具更合用：[Read Frog](https://readfrog.ai)（2026-11-28 读）做网页双语翻译，也支持视频双语字幕。这类工具和视频字幕扩展的取舍见对比页。"
+        },
+        {
+          "title": "我追的剧没有中文字幕",
+          "body": "看平台：YouTube 上的无字幕视频，Trancy（Premium）和 InterSub 的付费 AI 字幕翻译都能生成；Netflix 的无字幕音轨目前只有 Language Reactor Pro 做语音识别。生成质量各家不同，先用试用期验证你的剧。"
         }
-      ],
-      "image": {
-        "src": "/images/diagram-dual-subtitles.svg",
-        "alt": "播放器里一行原文一行译文的双语字幕示意",
-        "caption": "五种场景最后都是同一件事：播放器里出现一行原文、一行译文。"
-      }
+      ]
     },
     {
       "id": "faq",
-      "title": "推荐清单常见问题",
-      "body": "下面是本页没展开、但选型时会卡住的问题。价格与额度数字均以 2026-11-28 核验为准。"
+      "title": "推荐页常见问题",
+      "body": "下面是这页没有展开的几个问题。"
     }
   ],
   "faq": [
     {
-      "question": "哪款双语字幕插件能完全免费用？",
-      "answer": "没有一款无限免费，但有两款免费档可长期用：Read Frog 免费档每周约 12 万 tokens 内置 AI 额度，Linglass 免费安装即用。免费用量超过免费档范围后，才需要考虑会员；哪项功能收费、额度多少，以 2026-11-28 核验的[对比页](/trancy-vs-language-reactor/)为准。"
+      "question": "双语字幕插件推荐里，Trancy 和 Language Reactor 到底怎么选？",
+      "answer": "两条路：只看 Netflix、习惯把生词导进 Anki 的人选 Language Reactor；想在 YouTube、Netflix、Disney+ 等更多平台看，并且希望在手机上继续复习的人选 Trancy。两家的会员价格和功能逐项对比在 Trancy 对比 Language Reactor 页，有完整的表格，不在这页重复。"
     },
     {
-      "question": "Trancy 和 Language Reactor 到底选哪个？",
-      "answer": "两款都支持 YouTube 和 Netflix，选择取决于额度与 AI 功能的取舍，而不是平台。Trancy 的平台面更宽，Language Reactor 的学习面板更专注。逐项价格、免费额度和换算对比都在 Trancy vs Language Reactor 页，带着你的每周用量去看，五分钟能定。"
+      "question": "免费档真的够用吗，还是必须买会员？",
+      "answer": "取决于你要不要学习功能。只想看懂剧情：InterSub 的双语字幕免费无限用，Dualsub 免费版也够，可以一直不付费。要查词、存词、复习：免费档普遍有上限，比如 Trancy 免费版存词有数量限制、InterSub 每月查词次数有上限。把候选填进首页换算器，它会直接告诉你哪个免费档在你的用量下已经够用。"
     },
     {
-      "question": "手机上能用这些双语字幕插件吗？",
-      "answer": "多数是桌面浏览器扩展，手机浏览器装不了。Linglass 是例外，提供 iPhone、iPad 和 Android 应用（2026-11-28 核验），适合在手机和平板上看剧。其余几款请留在电脑上用，手机端字幕方案另找应用类产品，本站不推荐未核验的。"
+      "question": "没有官方字幕的视频也能用这些扩展吗？",
+      "answer": "能，但要付费档的 AI 能力。YouTube 上无字幕的视频，Trancy 的 Premium 和 InterSub 的付费 AI 字幕翻译可以生成字幕；Netflix 的无字幕音轨目前只有 Language Reactor Pro 做语音识别。这类 AI 字幕转写由机器生成，专有名词和人名可能出错，追剧前先用一两集验证。"
     },
     {
-      "question": "这份推荐清单多久更新一次？",
-      "answer": "价格与平台支持在每次核验后更新，最近一次是 2026-11-28。每次改了哪个格子、改成了什么，[核验更新日志](/updates/)逐条记录；核验的口径和判断规则见[数据核验方法](/methodology/)。发现某项数字过期，可通过[联系页](/contact/)提交更正。"
+      "question": "这些推荐的数据多久更新一次，来源是什么？",
+      "answer": "扩展的支持平台、功能边界和收费方式都来自各家官网和公开介绍页，核验日期和来源写在核验方法页，每一次改动记录在更新日志里。价格和额度类信息变动较快，付款前请以扩展官网当时的标价为准；页面上未核验的格子会标注「以官网为准」。"
     },
     {
-      "question": "装了插件但字幕不显示，是插件选错了吗？",
-      "answer": "多数情况不是。先按 [YouTube 双语字幕教程](/youtube-shuangyu-zimu/)的排查顺序处理：检查视频是否有官方字幕、刷新播放页、确认扩展已对当前站点启用。排查仍无效再考虑换款。本站立场与利益声明见[关于本站](/about/)，推荐不收厂商费用。"
+      "question": "手机和平板上能用这些扩展吗？",
+      "answer": "浏览器扩展只在桌面浏览器里运行，手机和平板的浏览器装不了。想通勤时继续复习，目前只有 Trancy 有手机 App 和桌面应用，能把存下的词带到手机上；手机版 Netflix 和 YouTube 目前没有任何扩展能加双语字幕，追剧和查词仍以桌面浏览器为主。各端支持情况写在扩展大全的每款档案里。"
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Article",
-        "headline": "双语字幕插件推荐：按你的用法选",
-        "description": "按平台、预算和用法推荐双语字幕扩展，2026-11-28 核验。",
-        "inLanguage": "zh-CN",
-        "author": {
-          "@type": "Organization",
-          "name": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor"
-        },
-        "publisher": {
-          "@type": "Organization",
-          "name": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor"
-        },
-        "dateModified": "2026-11-28",
-        "mainEntityOfPage": {
-          "@type": "WebPage",
-          "@id": "https://site.example/tuijian/"
-        }
-      },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "首页",
-            "item": "https://site.example/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "插件推荐",
-            "item": "https://site.example/tuijian/"
-          }
-        ]
-      }
-    ]
+    "@type": "Article",
+    "headline": "双语字幕插件推荐：按平台、预算和学法选",
+    "description": "按平台、预算和学法三个维度给出双语字幕扩展的结论式推荐，并连到额度换算器。",
+    "inLanguage": "zh-CN",
+    "author": {
+      "@type": "Organization",
+      "name": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor"
+    },
+    "mainEntityOfPage": "https://site.example/tuijian/"
   }
 }

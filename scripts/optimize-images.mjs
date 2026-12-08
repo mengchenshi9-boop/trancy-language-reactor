@@ -41,7 +41,7 @@ async function loadSharp() {
   }
 }
 
-async function collectSources(directory, relativePath, out, extensions = SOURCE_EXTENSIONS) {
+async function collectSources(directory, relativePath, out) {
   let entries;
   try {
     entries = await readdir(directory, { withFileTypes: true });
@@ -52,8 +52,8 @@ async function collectSources(directory, relativePath, out, extensions = SOURCE_
     const childRelative = relativePath ? `${relativePath}/${entry.name}` : entry.name;
     if (entry.isDirectory()) {
       if (!relativePath && entry.name === DERIVED_DIR) continue;
-      await collectSources(join(directory, entry.name), childRelative, out, extensions);
-    } else if (entry.isFile() && extensions.has(extname(entry.name).toLowerCase())) {
+      await collectSources(join(directory, entry.name), childRelative, out);
+    } else if (entry.isFile() && SOURCE_EXTENSIONS.has(extname(entry.name).toLowerCase())) {
       out.push(childRelative);
     }
   }
@@ -133,25 +133,6 @@ if (sharp) {
     } catch (error) {
       console.warn(`optimize-images: skipped ${publicSrc}: ${error?.message ?? error}`);
     }
-  }
-}
-// Vector assets (entity marks, the pending-verify stamp, the diagrams) need no
-// encoding, but they are part of the site's image inventory, so each gets a
-// manifest entry (dimensions from its viewBox, no derived variants). The
-// renderer's imageDerivatives() only ever consumes entries that carry variants.
-const vectorSources = [];
-await collectSources(IMAGES_ROOT, "", vectorSources, new Set([".svg"]));
-for (const relativeSource of vectorSources.sort((left, right) => left.localeCompare(right, "en"))) {
-  const publicSrc = `/images/${relativeSource}`;
-  try {
-    const text = await readFile(join(IMAGES_ROOT, ...relativeSource.split("/")), "utf8");
-    const viewBox = text.match(/viewBox="\s*0\s+0\s+([\d.]+)\s+([\d.]+)\s*"/);
-    const width = viewBox ? Math.round(Number(viewBox[1])) : 0;
-    const height = viewBox ? Math.round(Number(viewBox[2])) : 0;
-    if (!width || !height) continue;
-    manifest[publicSrc] = { width, height, variants: [] };
-  } catch (error) {
-    console.warn(`optimize-images: skipped ${publicSrc}: ${error?.message ?? error}`);
   }
 }
 const sorted = Object.fromEntries(

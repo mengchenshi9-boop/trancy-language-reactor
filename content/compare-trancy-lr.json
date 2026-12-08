@@ -1,0 +1,257 @@
+{
+  "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor｜Trancy 与 Language Reactor 怎么选：价格额度功能对比",
+  "description": "Trancy 和 Language Reactor 都是双语字幕插件，但价格、额度和支持的网站差别不小。逐项对比会员价格、免费额度、平台支持和学习功能，看完就能决定装哪款。",
+  "h1": "Trancy 与 Language Reactor 怎么选：价格额度功能对比",
+  "heroText": "两款都是给视频加双语字幕、边看边查词的浏览器插件，但它们不是同一类产品：Trancy 覆盖更多网站、也有手机 App；Language Reactor 深耕 Netflix 和 YouTube，配 Anki 更顺。这一页把两者的会员价格、免费额度、平台支持和学习功能逐项摆在一起，你按自己的观看习惯对号入座即可。价格数字以各官网当日页面为准，没能核验到的金额一律标注「以官网为准」，完整的数据来源见[核验方法](/methodology/)。",
+  "ctas": [
+    {
+      "label": "回到 8 款扩展对比与额度换算",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "看安装步骤",
+      "href": "/youtube-shuangyu-zimu/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "verdict",
+      "title": "先说结论",
+      "body": "先给一句可执行的判断，再看明细。",
+      "items": [
+        {
+          "title": "主要看 Netflix，且已用 Anki",
+          "body": "选 Language Reactor。它对 Netflix 的支持最深，存下的词直接进 Anki 复习，整套流程不用换工具。只有 Chrome 桌面版，介意的话回到上一条。"
+        },
+        {
+          "title": "想多平台、多设备",
+          "body": "选 Trancy。YouTube、Netflix、Disney+、TED、Coursera、Udemy 都能用，Chrome、Edge、Firefox、Safari 都有扩展，还有手机 App 和桌面应用，同一个账号同步。"
+        },
+        {
+          "title": "只想先免费试试",
+          "body": "两款都有免费版：Trancy 免费档功能已够日常看视频；Language Reactor 免费版用平台自带字幕，Pro 可免费试用后再付。"
+        }
+      ]
+    },
+    {
+      "id": "price-quota-table",
+      "title": "会员价格与免费额度",
+      "body": "两款都走「免费版加付费订阅」的路子，差异在免费额度的宽紧和付费档锁住什么。金额以各官网当日页面为准，本站未能核验的金额标注「以官网为准」。",
+      "table": {
+        "caption": "Trancy 与 Language Reactor 会员价格与额度对比（核验日期 2026-11-28）",
+        "columns": [
+          "对比项",
+          "Trancy",
+          "Language Reactor"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "付费档",
+              "Premium 与 Premium + Advanced AI（3 天免费试用，可随时取消）",
+              "Pro 订阅，可免费试用"
+            ],
+            "status": "working",
+            "recordKey": "trancy-lr-paid",
+            "evidenceRefs": [
+              "ev_044"
+            ],
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://www.trancy.org/pricing"
+          },
+          {
+            "cells": [
+              "具体会员价格",
+              "以官网为准（官网页面按月/年切换展示）",
+              "以官网为准"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "trancy-lr-price",
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://www.trancy.org/pricing"
+          },
+          {
+            "cells": [
+              "导出到 Anki",
+              "不支持官方 Anki 导出",
+              "存词和导出 Anki 需要 Pro"
+            ],
+            "status": "working",
+            "recordKey": "trancy-lr-anki",
+            "evidenceRefs": [
+              "ev_044"
+            ],
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://www.languagereactor.com/"
+          }
+        ],
+        "lastCheckedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "platform-support",
+      "title": "平台与浏览器支持",
+      "body": "决定你能不能在常看的网站和常用的浏览器里用上双语字幕插件，先查这张表再决定。想看另外几款轻量插件，[扩展大全](/kuozhan/)里逐个列了档案。",
+      "table": {
+        "caption": "平台与浏览器支持对比",
+        "columns": [
+          "支持项",
+          "Trancy",
+          "Language Reactor"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "视频平台",
+              "YouTube、Netflix、Disney+、TED、Coursera、Udemy 等",
+              "Netflix、YouTube"
+            ],
+            "status": "working",
+            "recordKey": "trancy-lr-sites",
+            "evidenceRefs": [
+              "ev_044"
+            ],
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://www.trancy.org/pricing"
+          },
+          {
+            "cells": [
+              "浏览器",
+              "Chrome、Edge、Firefox、Safari，也支持 Brave 和 Arc",
+              "只有 Chrome（桌面）"
+            ],
+            "status": "working",
+            "recordKey": "trancy-lr-browsers",
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
+          },
+          {
+            "cells": [
+              "浏览器之外",
+              "另有手机 App 和桌面应用，账号通用",
+              "另有网页版，可导入文章和书来读"
+            ],
+            "status": "working",
+            "recordKey": "trancy-lr-beyond",
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
+          }
+        ],
+        "lastCheckedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "choose-which",
+      "title": "按你的情况选",
+      "body": "把结论拆成三个问题，答案落在哪边就选哪边。拿不定主意的，也可以回到首页的[8 款扩展对比与额度换算](/)，填自己的观看时长算成本。",
+      "steps": [
+        {
+          "title": "你主要在哪些平台看？",
+          "body": "只在 Netflix 和 YouTube 之间看，两款都覆盖，往下看第二问。常看 Disney+、TED 或课程平台，Trancy 是两者中唯一覆盖的。"
+        },
+        {
+          "title": "你在什么设备上学？",
+          "body": "只在电脑上用 Chrome，两款都行。用 Edge、Firefox、Safari，或想在手机上接着学，Trancy 有对应客户端；Language Reactor 只有桌面 Chrome 扩展加一个网页版。"
+        },
+        {
+          "title": "你靠什么复习生词？",
+          "body": "已经用 Anki 的，Language Reactor 的 Pro 能把存下的词导进去。不用 Anki、想要应用内闪卡和按遗忘曲线安排的复习，Trancy 的学习中心就是为此设计的。"
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "常见问题",
+      "body": "这里是上文没有覆盖到的问题；装好后怎么在 YouTube 上开双语字幕，见[YouTube 双语字幕怎么开](/youtube-shuangyu-zimu/)。",
+      "items": [
+        {
+          "title": "两款都是双语字幕插件，装一个就够吗？",
+          "body": "看你的习惯。只看 YouTube，轻量插件就够；两款主力里，Trancy 适合多平台多设备，Language Reactor 适合 Netflix 加 Anki。两款都装也可以，但字幕样式会互相覆盖，建议先装一款用一周。"
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Trancy 和 Language Reactor 哪个免费额度更大？",
+      "answer": "日常看视频都用不完 Trancy 的免费档：智能双语字幕和查词、整句翻译不设限，只有存单词（100 个）和存句子（50 个）有数量上限。Language Reactor 免费版能用双语字幕和点词查词，但存词只能在 PhrasePump 里进行，导出 Anki 等动作要 Pro。以看视频为主、复习要求不高的，免费版都够。"
+    },
+    {
+      "question": "两款的具体会员价格是多少？",
+      "answer": "两款官网都按月付或年付切换展示价格，且会随促销调整，本站不在页面上写死某个金额，请以 Trancy 与 Language Reactor 官网当日标价为准。结构上两款一致：都有免费版，付费按订阅收取，Trancy 两个付费档均有 3 天免费试用且可随时取消。本站的额度换算器可按你填的金额算每小时成本。"
+    },
+    {
+      "question": "Netflix 双语字幕两款都能开吗？",
+      "answer": "都能。Trancy 翻译 Netflix 平台自带的字幕轨来生成双语字幕；Language Reactor 免费版同样使用平台自带字幕，Pro 还能对 Netflix 音轨做语音识别。两者都不绕过 Netflix 的访问限制，需要你已有自己的 Netflix 账号和相应字幕。安装步骤见本站的 YouTube 双语字幕姊妹篇，流程相同。"
+    },
+    {
+      "question": "换浏览器或换设备，学的记录会丢吗？",
+      "answer": "Trancy 的扩展、手机 App 和桌面应用共用一个账号，存下的词句和学习中心同步；只在 Trancy 免费版内使用也如此。Language Reactor 只有桌面 Chrome 扩展，另有一个可导入文章的网页版，换浏览器或设备意味着记录不跟随。所以多设备学习者选 Trancy 更省事。"
+    },
+    {
+      "question": "无字幕的视频怎么办？",
+      "answer": "两款各有办法，但都在付费档里。Trancy 的 AI 字幕给没有字幕的 YouTube 视频生成字幕，Premium 每天最多处理 40 条视频；Language Reactor 的语音识别属于 Pro 功能。如果你常看的视频平台本身没有你要的语言字幕轨，这也是决定付费档的重要理由。"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://site.example/trancy-vs-language-reactor/",
+        "name": "Trancy 与 Language Reactor 怎么选：价格额度功能对比",
+        "publisher": {
+          "@type": "Organization",
+          "name": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Trancy 和 Language Reactor 哪个免费额度更大？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "日常看视频都用不完 Trancy 的免费档：智能双语字幕和查词、整句翻译不设限，只有存单词（100 个）和存句子（50 个）有数量上限。Language Reactor 免费版能用双语字幕和点词查词，但存词只能在 PhrasePump 里进行，导出 Anki 等动作要 Pro。以看视频为主、复习要求不高的，免费版都够。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "两款的具体会员价格是多少？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "两款官网都按月付或年付切换展示价格，且会随促销调整，本站不在页面上写死某个金额，请以 Trancy 与 Language Reactor 官网当日标价为准。结构上两款一致：都有免费版，付费按订阅收取，Trancy 两个付费档均有 3 天免费试用且可随时取消。本站的额度换算器可按你填的金额算每小时成本。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Netflix 双语字幕两款都能开吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "都能。Trancy 翻译 Netflix 平台自带的字幕轨来生成双语字幕；Language Reactor 免费版同样使用平台自带字幕，Pro 还能对 Netflix 音轨做语音识别。两者都不绕过 Netflix 的访问限制，需要你已有自己的 Netflix 账号和相应字幕。安装步骤见本站的 YouTube 双语字幕姊妹篇，流程相同。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "换浏览器或换设备，学的记录会丢吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Trancy 的扩展、手机 App 和桌面应用共用一个账号，存下的词句和学习中心同步；只在 Trancy 免费版内使用也如此。Language Reactor 只有桌面 Chrome 扩展，另有一个可导入文章的网页版，换浏览器或设备意味着记录不跟随。所以多设备学习者选 Trancy 更省事。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "无字幕的视频怎么办？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "两款各有办法，但都在付费档里。Trancy 的 AI 字幕给没有字幕的 YouTube 视频生成字幕，Premium 每天最多处理 40 条视频；Language Reactor 的语音识别属于 Pro 功能。如果你常看的视频平台本身没有你要的语言字幕轨，这也是决定付费档的重要理由。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

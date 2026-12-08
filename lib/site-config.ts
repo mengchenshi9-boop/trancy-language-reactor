@@ -199,19 +199,8 @@ export type SiteConfig = {
   footerNote?: string | null;
   /** The site's own domain mailbox (hello@domain), set at build once it is live; null before launch. */
   contactEmail?: string | null;
-  // The owner's measurement tags, kept current by Shipsite from the owner's
-  // settings. Measurement tags are injected by the platform layer at serve
-  // time; the site's code never renders a script element itself. This key is
-  // data only (the platform reads it; the CSP host list derives from it) —
-  // never a hard-coded or environment-inlined id — so an id change needs no
-  // edit here.
-  analyticsTags?: {
-    ga4?: string;
-    clarity?: string;
-    cloudflare?: string;
-    gtm?: string;
-    plausible?: { src?: string; domain?: string };
-  } | null;
+  /** Search Console HTML-meta content. The home page emits it; absent when the site has none. */
+  googleSiteVerification?: string | null;
 };
 
 export const siteConfig = rawSiteConfig as unknown as SiteConfig;

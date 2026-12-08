@@ -1,132 +1,119 @@
 {
-  "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor：双语字幕插件有哪些？",
-  "description": "双语字幕插件有哪些？8 款双语字幕扩展档案：Trancy、Language Reactor、沉浸式翻译、Read Frog、Linglass、InterSub、Dualsub、BilingualTube，逐款列出平台支持、免费额度与会员价格，2026-11-28 核验。",
-  "h1": "双语字幕插件有哪些？8 款双语字幕扩展档案（价格、额度、平台支持）",
-  "heroText": "这一页把目前主流的双语字幕插件收进一份档案库：每款记录它支持哪些视频平台、免费额度有多少、会员价格是多少。你想按用法选，而不是逐个翻官网，可以先看[双语字幕插件推荐](/tuijian/)；只想快速看结论，[首页的对比表](/)一张表说完。",
+  "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor｜双语字幕插件有哪些：8 款主流扩展档案",
+  "description": "双语字幕插件有哪些？本页收录 8 款主流双语字幕插件的完整档案：平台支持、字幕方案、价格模式和适合人群，逐款标注核验来源与日期。",
+  "h1": "双语字幕插件大全：8 款主流扩展档案",
+  "heroText": "想把看剧变成学习，第一步是选对插件。双语字幕插件有哪些值得装？这份目录收录 8 款主流扩展的完整档案：每款支持哪些平台、怎么处理字幕、免费和付费怎么分、适合谁用，数据逐条标注来源与核验日期。想先算清自己的用量成本，可以在[首页的额度换算器](/)里填每月观看小时数直接对比；要按场景选，读[选型推荐页](/tuijian/)。",
   "ctas": [
     {
-      "label": "看首页对比表",
+      "label": "去首页算我的每月成本",
       "href": "/",
       "primary": true
     },
     {
-      "label": "按用法选插件",
-      "href": "/tuijian/",
+      "label": "看 Trancy 与 Language Reactor 的详细对比",
+      "href": "/trancy-vs-language-reactor/",
       "primary": false
     }
   ],
   "sections": [
     {
       "id": "card-list",
-      "title": "8 款双语字幕扩展档案",
-      "body": "每张卡片记录这款插件在双语字幕之外多给什么、免费档给多少、会员价格是多少；它支持哪些平台放在[下方平台支持表](#pingtai-zhichi)里统一看。两款头部产品的取舍另有一篇：[Trancy 与 Language Reactor 对比](/trancy-vs-language-reactor/)。",
+      "title": "8 款主流双语字幕扩展档案",
+      "body": "下表按平台支持的广度排序列出全部 8 款。前 5 款的档案来自对各家官网与产品页的逐项核验，后 3 款来自其官网首页与定价页摘录；每行标注核验日期，价格与额度会变，以官网为准。",
       "items": [
         {
-          "title": "Trancy",
-          "body": "学习向双语字幕扩展的代表之一，围绕视频内容做逐句学习。会员价格与免费额度以[官方定价页](https://www.trancy.org/pricing)为准，本站 2026-11-28 打开核验。"
-        },
-        {
-          "title": "Language Reactor",
-          "body": "老牌双语字幕扩展，主打 Netflix 与 YouTube 上的双语字幕学习。价格与额度见[官网](https://www.languagereactor.com)，2026-11-28 核验。"
-        },
-        {
-          "title": "InterSub",
-          "body": "支持 Netflix、Prime Video 等流媒体平台的字幕学习扩展，平台范围见下表。价格与额度以官网为准，2026-11-28 核验。"
-        },
-        {
-          "title": "Dualsub",
-          "body": "轻量选择，只服务 YouTube 双语字幕，不覆盖流媒体平台。适合只想在 YouTube 上加一行母语字幕的观众。"
-        },
-        {
-          "title": "BilingualTube",
-          "body": "同样只做 YouTube 双语字幕的小型扩展。功能面窄，装哪个先看它的商店页当前说明，再决定。"
-        },
-        {
-          "title": "沉浸式翻译（Immersive Translate）",
-          "body": "[官网](https://immersivetranslate.com/)称全球超 3000 万用户在用。双语字幕覆盖 YouTube、Netflix、Prime Video 等 100 多个视频平台，没有字幕的视频也能转写翻译；基础双语翻译免费可用。[定价页](https://immersivetranslate.com/pricing)2026-11-28 核验。"
-        },
-        {
-          "title": "Read Frog",
-          "body": "免费档每周约 12 万内置 AI 额度，双语字幕覆盖 YouTube、X、Netflix、Bilibili、Udemy、edX；付费 Pro 档年付折合每月 2.50 美元，含每月 300 分钟 [AI 字幕转写](https://readfrog.ai)与无限生词卡复习。2026-11-28 核验。"
-        },
-        {
-          "title": "Linglass",
-          "body": "YouTube 双语字幕免费，免费档每天 15 个词的场景翻译额度；Premium 每月 7.99 美元或年付 69.99 美元（约每月 2.92 美元）。字幕可[导出](https://linglass.com)为 SRT/VTT/TXT。2026-11-28 核验。"
+          "title": "平台支持是第一道筛选",
+          "body": "先看你常看的平台在不在支持名单里：只在 YouTube 看视频的人和以 Netflix 为主的人，合适的名单完全不同。每款的具体平台支持见上表第二列。"
         }
       ],
       "table": {
-        "caption": "平台支持：8 款插件分别在哪里能开双语字幕（2026-11-28 核验）",
+        "caption": "8 款双语字幕扩展档案（核验日期 2026-11-28）",
         "columns": [
-          "插件",
-          "YouTube",
-          "流媒体平台"
+          "扩展",
+          "平台支持",
+          "字幕方案",
+          "价格模式",
+          "适合谁"
         ],
         "rows": [
           {
             "cells": [
               "Language Reactor",
-              "支持",
-              "Netflix"
+              "Netflix、YouTube",
+              "用平台自带字幕；Pro 可对 Netflix 音轨做语音识别字幕，给 YouTube 做增强语音识别字幕",
+              "免费版加 Pro 订阅",
+              "主要看 Netflix、已经在用 Anki 的人"
             ],
             "status": "working",
-            "recordKey": "language-reactor-platforms",
+            "recordKey": "language-reactor",
             "observedAt": "2026-11-28",
-            "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
+            "sourceUrl": "https://www.languagereactor.com/"
           },
           {
             "cells": [
               "Trancy",
-              "支持",
-              "Netflix、Disney+ 等"
+              "YouTube、Netflix、Disney+、TED、Coursera、Udemy 等",
+              "翻译平台自带字幕，免费版用谷歌翻译，付费档可用大模型；无字幕的 YouTube 视频可用 AI 字幕转写（Premium）",
+              "免费版加 Premium 订阅",
+              "想在多个视频平台上看、在手机上也想继续学的人"
             ],
             "status": "working",
-            "recordKey": "trancy-platforms",
+            "recordKey": "trancy",
             "observedAt": "2026-11-28",
-            "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
+            "sourceUrl": "https://www.trancy.org/pricing"
           },
           {
             "cells": [
               "InterSub",
-              "支持",
-              "Netflix、Prime Video 等"
+              "YouTube、Netflix、Prime Video、HBO Max、Disney+、Crunchyroll、TED",
+              "用播放器自带字幕轨，含 YouTube 自带翻译；无字幕轨时的 AI 字幕翻译付费",
+              "免费版无限双语字幕，查词次数每月有上限；另有按量购买和 Premium 订阅",
+              "看的平台多、平台本身就有现成字幕的人"
             ],
             "status": "working",
-            "recordKey": "intersub-platforms",
+            "recordKey": "intersub",
             "observedAt": "2026-11-28",
             "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
           },
           {
             "cells": [
               "Dualsub",
-              "支持",
-              "无"
+              "仅 YouTube",
+              "用视频自带字幕，原文只支持英文；免费翻译只译成简体中文，2.73.0 版起有变化",
+              "插件免费，译成简体中文以外的语言要付费",
+              "只看英文 YouTube 视频、只要中文翻译的人"
             ],
             "status": "working",
-            "recordKey": "dualsub-platforms",
+            "recordKey": "dualsub",
             "observedAt": "2026-11-28",
             "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
           },
           {
             "cells": [
               "BilingualTube",
-              "支持",
-              "无"
+              "仅 YouTube",
+              "用 YouTube 字幕，有官方翻译时优先用官方翻译",
+              "Chrome、Edge、Firefox 版免费开源；Safari 版是付费 App",
+              "只想要轻量、开源 YouTube 双语字幕插件的人"
             ],
             "status": "working",
-            "recordKey": "bilingualtube-platforms",
+            "recordKey": "bilingualtube",
             "observedAt": "2026-11-28",
             "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
           },
           {
             "cells": [
               "沉浸式翻译",
-              "支持",
-              "YouTube、Netflix、Prime Video 等 100+ 平台"
+              "网页、PDF、视频字幕、图片等多场景",
+              "双语对照翻译，字幕是它的场景之一",
+              "免费额度加 Pro 订阅",
+              "想一个插件同时覆盖网页阅读和视频的人"
             ],
             "status": "working",
-            "recordKey": "immersive-platforms",
+            "recordKey": "immersive-translate",
             "evidenceRefs": [
-              "ev_029"
+              "ev_029",
+              "ev_030"
             ],
             "observedAt": "2026-11-28",
             "sourceUrl": "https://immersivetranslate.com/"
@@ -134,64 +121,101 @@
           {
             "cells": [
               "Read Frog",
-              "支持",
-              "YouTube、X、Netflix、Bilibili、Udemy、edX"
+              "YouTube、X、Netflix、Bilibili、Udemy、edX",
+              "内置 AI 的双语字幕与网页双语翻译",
+              "免费计划含每周约 12 万 tokens 的内置 AI；更多用量走付费",
+              "网页阅读和视频学习都想用 AI 的人"
             ],
             "status": "working",
-            "recordKey": "readfrog-platforms",
+            "recordKey": "read-frog",
             "evidenceRefs": [
+              "ev_031",
               "ev_032"
             ],
             "observedAt": "2026-11-28",
-            "sourceUrl": "https://readfrog.ai/"
+            "sourceUrl": "https://readfrog.app/en/pricing"
           },
           {
             "cells": [
               "Linglass",
-              "支持",
-              "Netflix、HBO Max、Disney+、Prime Video、Crunchyroll、iQIYI、Viki"
+              "YouTube、Netflix、HBO Max、Disney+、Prime Video、Crunchyroll、爱奇艺国际版、Viki",
+              "点词即译的场景化双语字幕",
+              "浏览器插件免费安装，另有 iPhone/iPad 与 Android App",
+              "在多个流媒体平台看剧、还想在手机上学的人"
             ],
             "status": "working",
-            "recordKey": "linglass-platforms",
+            "recordKey": "linglass",
             "evidenceRefs": [
-              "ev_033"
+              "ev_033",
+              "ev_034"
             ],
             "observedAt": "2026-11-28",
-            "sourceUrl": "https://linglass.com/"
+            "sourceUrl": "https://linglass.app/"
           }
         ],
-        "lastCheckedAt": null
-      },
-      "image": {
-        "src": "/images/stage-night-watch.png",
-        "alt": "在夜间观看流媒体视频的观众",
-        "credit": "osama naser via Pexels",
-        "sourceUrl": "https://www.pexels.com/photo/man-in-checkered-long-sleeve-shirt-wearing-facemask-4180568/"
+        "lastCheckedAt": "2026-11-28"
       }
     },
     {
-      "id": "shouji-duan",
-      "title": "手机上能不能用",
-      "body": "浏览器扩展装在电脑浏览器里，手机端的支持差别很大，挑之前值得确认。",
+      "id": "how-to-choose",
+      "title": "怎么从这份名单里挑",
+      "body": "档案卡的四个字段就是筛选顺序，按下面三步走，多数人能缩到两三个候选。",
       "items": [
         {
-          "title": "有独立 App 的两款",
-          "body": "Linglass 提供 iPhone、iPad 和 Android 应用，App 里能看 YouTube 双语字幕、复习生词，流媒体平台仍在浏览器扩展里。沉浸式翻译在 iOS 与 Android 上也有客户端。"
+          "title": "第一步：平台支持过滤",
+          "body": "用上表的平台列排除不覆盖你的平台的扩展。要注意的是支持广度和深度常有取舍：覆盖 8 个平台的 InterSub 依赖各平台自带字幕轨，只做 Netflix 的 Language Reactor 则在音轨识别上做得更深。"
         },
         {
-          "title": "只装浏览器的",
-          "body": "Read Frog 的扩展支持 Chrome、Edge、Firefox，笔记与生词卡复习在它的网页端进行。其余几款按官网当前说明，以电脑浏览器扩展为主。"
+          "title": "第二步：字幕方案对齐你的视频",
+          "body": "你常看的视频有没有现成字幕，直接决定要不要为 AI 字幕转写付费：有官方字幕的剧，免费档往往够用；无字幕的小众视频，只有带 AI 字幕的付费档能覆盖，比如 Trancy 的 Premium。"
+        },
+        {
+          "title": "第三步：用价格和额度收口",
+          "body": "两三个候选确定后，把你的每月观看小时数填进首页的额度换算器，算出每款在该用量下的每月成本，免费档够用的会被直接标出来。具体会员价格与免费额度的逐项数字在[首页对比表](/)。"
         }
       ]
     },
     {
-      "id": "shuju-shixiao",
-      "title": "档案的核验与更新",
-      "body": "本页数字统一在 2026-11-28 打开各官方页核验；每个格子的来源与做法记录在[数据核验方法](/methodology/)。价格与额度之后发生变化，会记入[核验更新日志](/updates/)，你在[联系页](/contact/)提交更正同样有效。本站独立运营，与上述任何插件无关，立场说明见[关于本站](/about/)。"
+      "id": "faq-anchor",
+      "title": "关于这份档案的常见问题",
+      "body": "挑扩展时问得最多的几个问题，档案表没有覆盖的在这里回答。",
+      "items": [
+        {
+          "title": "这份名单怎么维护",
+          "body": "各扩展的价格、平台和功能会变，本站按[核验方法页](/methodology/)写明的来源与规则定期复核，每次变动记入[更新日志](/updates/)；表格里过期的数据会标注状态，不会与「已核验」的混在一起。"
+        },
+        {
+          "title": "档案卡里的价格数字在哪看",
+          "body": "本页只给每款的价格模式（免费档加订阅、按量购买等），具体金额和免费额度的逐项数字集中在首页对比表，两边不重复列，避免改价时对不上。"
+        },
+        {
+          "title": "开源的扩展有哪些",
+          "body": "BilingualTube 以 GPL-3.0 协议开源，Chrome、Edge、Firefox 版免费；其余 7 款均为闭源产品。开源与否不影响字幕质量，但意味着代码可被独立检查。"
+        },
+        {
+          "title": "没有字幕的视频怎么办",
+          "body": "少数付费档提供 AI 字幕转写：Trancy 的 Premium 可给无字幕的 YouTube 视频生成字幕，Language Reactor 的 Pro 可识别 Netflix 音轨，InterSub 的 AI 字幕翻译只在平台没有你的语言的字幕轨时启用。其他扩展对此不支持，只能换有字幕的内容。"
+        }
+      ]
+    },
+    {
+      "id": "start",
+      "title": "从名单到装上",
+      "body": "挑好候选，就回到具体的安装与开启步骤。",
+      "items": [
+        {
+          "title": "YouTube 观看者",
+          "body": "YouTube 的安装步骤、各扩展在 YouTube 上的实测差异，见 [YouTube 双语字幕指南](/youtube-shuangyu-zimu/)。"
+        },
+        {
+          "title": "Netflix 观看者",
+          "body": "以 Netflix 为主的选型取舍，见 [Trancy 与 Language Reactor 对比](/trancy-vs-language-reactor/)。"
+        }
+      ]
     },
     {
       "id": "extensions-directory",
-      "title": "扩展档案库",
+      "title": "扩展大全",
       "body": "",
       "table": {
         "columns": [
@@ -215,7 +239,7 @@
               "ev_041"
             ],
             "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions",
-            "observedAt": "2026-12-08"
+            "observedAt": "2026-12-08T03:33:16.346Z"
           },
           {
             "cells": [
@@ -230,7 +254,7 @@
               "ev_041"
             ],
             "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions",
-            "observedAt": "2026-12-08"
+            "observedAt": "2026-12-08T03:33:16.346Z"
           },
           {
             "cells": [
@@ -245,7 +269,7 @@
               "ev_041"
             ],
             "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions",
-            "observedAt": "2026-12-08"
+            "observedAt": "2026-12-08T03:33:16.346Z"
           },
           {
             "cells": [
@@ -260,7 +284,7 @@
               "ev_041"
             ],
             "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions",
-            "observedAt": "2026-12-08"
+            "observedAt": "2026-12-08T03:33:16.346Z"
           },
           {
             "cells": [
@@ -275,29 +299,29 @@
               "ev_041"
             ],
             "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions",
-            "observedAt": "2026-12-08"
+            "observedAt": "2026-12-08T03:33:16.346Z"
           }
         ],
-        "lastCheckedAt": "2026-12-08"
+        "lastCheckedAt": "2026-12-08T03:33:16.346Z"
       }
     }
   ],
   "faq": [
     {
-      "question": "为什么 Trancy、Language Reactor 的卡片上没有写具体价格？",
-      "answer": "两款头部产品的价格档位多、且会随促销变动，本站把它们放进专门的对比页逐档核验，而不是在档案里给一个可能过期的数字。具体金额与免费额度的换算，见 Trancy 与 Language Reactor 对比页和首页的额度换算工具。"
+      "question": "双语字幕插件有哪些是免费的？",
+      "answer": "多数扩展都有免费档：InterSub 免费版可无限使用双语字幕但查词每月有上限，BilingualTube 在 Chrome、Edge、Firefox 上完全免费且开源，Dualsub 免费但只译成简体中文。Language Reactor、Trancy、Read Frog 等的免费档功能有边界，更完整的能力在付费档。逐款免费额度数字见[首页对比表](/)。"
     },
     {
-      "question": "这些档案多久更新一次？价格变了怎么办？",
-      "answer": "每次核验后，变化的价格与额度记入更新日志，注明变化前后的数字和核验日期。如果你发现某个数字和官方页对不上，可以通过联系页提交更正，附上官方页链接即可，本站复核后更新。"
+      "question": "哪款扩展支持的平台最多？",
+      "answer": "档案表按平台支持广度排序：Linglass 覆盖 YouTube、Netflix、HBO Max、Disney+、Prime Video、Crunchyroll、爱奇艺国际版和 Viki 共 8 个平台，InterSub 和 Trancy 也覆盖多个主流平台。但支持广不等于字幕深，覆盖广的扩展大多依赖平台自带字幕轨。"
     },
     {
-      "question": "InterSub、Dualsub、BilingualTube 这些小众插件可靠吗？",
-      "answer": "本页对它们的记录限于平台支持范围，来自公开的平台支持盘点，2026-11-28 核验；功能细节与安全评价不在这次核验范围内。安装任何扩展前，建议先看它在应用商店的最新说明与权限列表。"
+      "question": "这些插件安全吗，会不会动我的账号？",
+      "answer": "它们是浏览器扩展，只在你打开的视频页面上叠加翻译字幕层，不代付、不代登录流媒体平台，你需要自己的正常视频会员。挑开源的（如 BilingualTube）可以让代码被公开检查；闭源产品则以官网说明和商店页为准。"
     },
     {
-      "question": "我只想在 YouTube 上开双语字幕，该看哪篇？",
-      "answer": "看 YouTube 双语字幕教程：从安装扩展到字幕没出现的排查，一步步写。装好之后想换个学习效率更高的插件，再回到推荐页按用法选。"
+      "question": "档案数据多久更新一次？",
+      "answer": "每次复核都在核验方法页写明来源与规则，变动记录在更新日志里。价格和平台支持随时可能变，本页标注的是 2026-11-28 的核验结果，付费前请以各家官网为准。"
     }
   ],
   "schema": {
@@ -305,9 +329,8 @@
     "@graph": [
       {
         "@type": "Article",
-        "headline": "双语字幕插件有哪些？8 款双语字幕扩展档案（价格、额度、平台支持）",
-        "description": "8 款双语字幕扩展的档案：平台支持、免费额度与会员价格，2026-11-28 核验。",
-        "inLanguage": "zh-CN",
+        "headline": "双语字幕插件大全：8 款主流扩展档案",
+        "description": "8 款主流双语字幕扩展的平台支持、字幕方案、价格模式与适合人群档案。",
         "author": {
           "@type": "Organization",
           "name": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor"
@@ -317,43 +340,18 @@
           "name": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor",
           "url": "https://site.example/"
         },
-        "datePublished": "2026-11-28",
-        "mainEntityOfPage": "https://site.example/kuozhan/"
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
+        "about": [
           {
-            "@type": "Question",
-            "name": "为什么 Trancy、Language Reactor 的卡片上没有写具体价格？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "两款头部产品的价格档位多、且会随促销变动，本站把它们放进专门的对比页逐档核验。具体金额与免费额度的换算，见对比页和首页的额度换算工具。"
-            }
+            "@type": "SoftwareApplication",
+            "name": "Trancy",
+            "applicationCategory": "BrowserApplication",
+            "url": "https://www.trancy.org"
           },
           {
-            "@type": "Question",
-            "name": "这些档案多久更新一次？价格变了怎么办？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "变化的价格与额度记入更新日志，注明变化前后的数字和核验日期。发现数字和官方页对不上，可通过联系页提交更正，复核后更新。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "InterSub、Dualsub、BilingualTube 这些小众插件可靠吗？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "本页记录限于平台支持范围，来自公开盘点，2026-11-28 核验；功能细节与安全评价不在核验范围内。安装前建议查看应用商店的最新说明与权限列表。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "我只想在 YouTube 上开双语字幕，该看哪篇？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "看 YouTube 双语字幕教程：从安装扩展到排查，一步步写。之后想换效率更高的插件，回到推荐页按用法选。"
-            }
+            "@type": "SoftwareApplication",
+            "name": "Language Reactor",
+            "applicationCategory": "BrowserApplication",
+            "url": "https://www.languagereactor.com"
           }
         ]
       }

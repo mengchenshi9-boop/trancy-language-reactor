@@ -1,0 +1,270 @@
+{
+  "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor｜YouTube 双语字幕怎么开",
+  "description": "YouTube 双语字幕怎么开：浏览器插件安装四步走，7 款主流扩展在 YouTube 上的平台支持、无字幕方案与学习功能对比，帮你选对再装。",
+  "h1": "YouTube 双语字幕怎么开：安装步骤与扩展对比",
+  "heroText": "YouTube 双语字幕要靠浏览器插件来开：播放器一次只显示一条字幕轨，插件做的就是把原文和译文两条字幕叠在画面上。装好插件后，点开视频右下角的设置选好原文语言，再点插件按钮开启双语字幕即可，全程几分钟。具体步骤和各扩展的差异都在下面。",
+  "ctas": [
+    {
+      "label": "看 8 款扩展价格额度对比",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "按平台和预算选",
+      "href": "/tuijian/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "install-steps",
+      "title": "四步装好双语字幕",
+      "body": "以免费的陪读蛙为例（其他插件的按钮位置略有不同，思路一样）：",
+      "steps": [
+        {
+          "title": "在浏览器应用商店安装插件",
+          "body": "用 Chrome 或 Edge 打开浏览器应用商店，搜索插件名，点「添加至 …」完成安装。陪读蛙有 Chrome、Edge、Firefox 和 Safari 版；Dualsub、BilingualTube、沉浸式翻译也有多浏览器版本。"
+        },
+        {
+          "title": "确认视频有字幕",
+          "body": "双语字幕翻译的是视频自带的字幕轨。打开一个播放器右下角带 CC 字幕图标的视频；没有字幕轨的视频要走 AI 转写，见下面的无字幕方案。"
+        },
+        {
+          "title": "在播放器里打开双语字幕",
+          "body": "视频加载后，点画面里的插件按钮（陪读蛙的按钮是一只小青蛙），原文字幕下方就多出一行中文翻译。"
+        },
+        {
+          "title": "设置每次自动开启",
+          "body": "想以后不用每次点，就进插件的字幕设置把「自动开启」打开。陪读蛙还能单独调原文字幕和译文字幕的样式。"
+        }
+      ],
+      "image": {
+        "src": "/images/library-laptop.jpg",
+        "alt": "在笔记本电脑前看视频学习外语的场景",
+        "credit": "Pixabay via Pexels",
+        "sourceUrl": "https://www.pexels.com/photo/human-using-laptop-beside-teacup-on-the-wooden-table-221043/"
+      }
+    },
+    {
+      "id": "extension-compare",
+      "title": "7 款扩展在 YouTube 上的差异",
+      "body": "都能在 YouTube 上开双语字幕，差别在支持的平台、没有字幕时的方案和学习功能。各款的价格和免费额度对比与额度换算，见首页的 8 款扩展对比；数据核验于 2026-11-28，来源见 [核验方法](/methodology/)。",
+      "table": {
+        "caption": "支持 YouTube 双语字幕的主流扩展（核验于 2026-11-28）",
+        "columns": [
+          "扩展",
+          "YouTube 以外平台",
+          "没有字幕时",
+          "查词与复习",
+          "浏览器"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "陪读蛙",
+              "B 站、Netflix 等",
+              "AI 字幕转写（免费版可用）",
+              "存词到生词本，自动生成词单、闪卡复习，可导出 Anki",
+              "Chrome、Edge、Firefox、Safari（还有手机版）"
+            ],
+            "status": "working",
+            "recordKey": "readfrog-blog-peiduwa",
+            "evidenceRefs": [
+              "ev_044"
+            ],
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
+          },
+          {
+            "cells": [
+              "Language Reactor",
+              "Netflix",
+              "AI 转写（Pro）",
+              "点词查释义，AI 词典 Lexa，PhrasePump 听力复习；存词与导出 Anki 需 Pro",
+              "仅桌面 Chrome"
+            ],
+            "status": "working",
+            "recordKey": "readfrog-blog-lr",
+            "evidenceRefs": [
+              "ev_044"
+            ],
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
+          },
+          {
+            "cells": [
+              "沉浸式翻译",
+              "任意网页",
+              "AI 字幕转写（Pro）",
+              "不专注查词，主打双语对照，鼠标悬停显示翻译，可定制译文风格",
+              "Chrome、Edge、Firefox、Safari（还有手机版）"
+            ],
+            "status": "working",
+            "recordKey": "readfrog-blog-immersive",
+            "evidenceRefs": [
+              "ev_044"
+            ],
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
+          },
+          {
+            "cells": [
+              "Trancy",
+              "Netflix、Disney+、TED、Coursera、Udemy 等",
+              "AI 字幕转写（Premium）",
+              "悬停查词，存词句到学习中心按 FSRS 复习，有闪卡",
+              "Chrome、Edge、Firefox、Safari，也支持 Brave 和 Arc（还有手机 App）"
+            ],
+            "status": "working",
+            "recordKey": "readfrog-blog-trancy",
+            "evidenceRefs": [
+              "ev_044"
+            ],
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
+          },
+          {
+            "cells": [
+              "InterSub",
+              "Netflix、Prime Video、HBO Max、Disney+、Crunchyroll、TED",
+              "不支持",
+              "悬停词典自动暂停并存词，Telegram 机器人复习，整本同步 Anki 需付费",
+              "Chrome、Edge、Firefox"
+            ],
+            "status": "working",
+            "recordKey": "readfrog-blog-intersub",
+            "evidenceRefs": [
+              "ev_044"
+            ],
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
+          },
+          {
+            "cells": [
+              "Dualsub",
+              "无（仅 YouTube）",
+              "不支持",
+              "无",
+              "Chrome、Edge、Firefox"
+            ],
+            "status": "working",
+            "recordKey": "readfrog-blog-dualsub",
+            "evidenceRefs": [
+              "ev_044"
+            ],
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
+          },
+          {
+            "cells": [
+              "BilingualTube",
+              "无（仅 YouTube）",
+              "不支持",
+              "无",
+              "Chrome、Edge、Firefox 版免费；Safari 版是付费 App"
+            ],
+            "status": "working",
+            "recordKey": "readfrog-blog-bilingualtube",
+            "evidenceRefs": [
+              "ev_044"
+            ],
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
+          }
+        ],
+        "lastCheckedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "pick-one",
+      "title": "怎么选",
+      "body": "只看英文视频、只要中文对照，轻量的 Dualsub、BilingualTube 就够；顺带在 B 站、Netflix 看并想把生词管起来，陪读蛙最省心；多平台通吃、手机上也要学，看 Trancy 或 InterSub；主要在 Netflix 上学英语，先读 [Trancy 与 Language Reactor 的对比](/trancy-vs-language-reactor/)。装好前不确定，先各装免费版试一周，谁的存在感最低就留谁。"
+    },
+    {
+      "id": "closing-cta",
+      "title": "选好了就去装",
+      "body": "想先算清订阅成本，用首页的额度换算器算一算。"
+    }
+  ],
+  "faq": [
+    {
+      "question": "手机上能用 YouTube 双语字幕吗？",
+      "answer": "能，但分两条路。iPhone 上可以用带此功能的 App，比如陪读蛙的移动版或 Trancy 的 iPhone App；安卓上可以用带此功能的 Firefox 加对应插件，例如 Dualsub 或沉浸式翻译的 Firefox 版。YouTube 官方 App 里装不了这类插件，也不提供同屏双语。"
+    },
+    {
+      "question": "两个字幕插件可以同时装吗？",
+      "answer": "可以同时装，但看同一个视频时只开一个。两个插件同时开会出现上下两层译文，字幕互相遮挡。选型阶段可以都装着轮流试，试用结束后在浏览器扩展管理页把不用的那个停用即可。"
+    },
+    {
+      "question": "YouTube 自带的自动翻译不就是双语字幕吗？",
+      "answer": "不是。播放器一次只显示一条字幕轨，开了自动翻译就只有译文一行，看不到原文，也不支持两条字幕同屏。双语字幕插件做的事正是把原文和译文两条轨叠在一起显示，这是它们存在的理由。"
+    },
+    {
+      "question": "视频没有字幕怎么办？",
+      "answer": "没有字幕轨的视频，靠插件用语音识别生成字幕，也就是 AI 转写，各款都放在付费档里：陪读蛙的免费版可用其 AI 字幕，Language Reactor 在 Pro 里，沉浸式翻译在 Pro 里，Trancy 在 Premium 里。InterSub、Dualsub 和 BilingualTube 不支持，只能等官方字幕。"
+    },
+    {
+      "question": "能把双语字幕下载成字幕文件吗？",
+      "answer": "几款支持下载的都导出 SRT 等常见格式，规则各不相同：陪读蛙可分别下载原文或双语字幕文件；Trancy 免费版支持下载；沉浸式翻译的部分导出在 Pro 档。各档的定价和免费额度，用首页的额度换算器按你的用量算最直观。"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": [
+      "Article",
+      "FAQPage"
+    ],
+    "headline": "YouTube 双语字幕怎么开：安装步骤与扩展对比",
+    "inLanguage": "zh-CN",
+    "author": {
+      "@type": "Organization",
+      "name": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor"
+    },
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "手机上能用 YouTube 双语字幕吗？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "能，但分两条路。iPhone 上可以用带此功能的 App，比如陪读蛙的移动版或 Trancy 的 iPhone App；安卓上可以用带此功能的 Firefox 加对应插件，例如 Dualsub 或沉浸式翻译的 Firefox 版。YouTube 官方 App 里装不了这类插件，也不提供同屏双语。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "两个字幕插件可以同时装吗？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "可以同时装，但看同一个视频时只开一个。两个插件同时开会出现上下两层译文，字幕互相遮挡。选型阶段可以都装着轮流试，试用结束后在浏览器扩展管理页把不用的那个停用即可。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "YouTube 自带的自动翻译不就是双语字幕吗？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "不是。播放器一次只显示一条字幕轨，开了自动翻译就只有译文一行，看不到原文，也不支持两条字幕同屏。双语字幕插件做的事正是把原文和译文两条轨叠在一起显示，这是它们存在的理由。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "视频没有字幕怎么办？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "没有字幕轨的视频，靠插件用语音识别生成字幕，也就是 AI 转写，各款都放在付费档里：陪读蛙的免费版可用其 AI 字幕，Language Reactor 在 Pro 里，沉浸式翻译在 Pro 里，Trancy 在 Premium 里。InterSub、Dualsub 和 BilingualTube 不支持，只能等官方字幕。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "能把双语字幕下载成字幕文件吗？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "几款支持下载的都导出 SRT 等常见格式，规则各不相同：陪读蛙可分别下载原文或双语字幕文件；Trancy 免费版支持下载；沉浸式翻译的部分导出在 Pro 档。各档的定价和免费额度，用首页的额度换算器按你的用量算最直观。"
+        }
+      }
+    ]
+  }
+}
