@@ -22,6 +22,7 @@ const overflow = [];
 const consoleErrors = [];
 const failedRequests = [];
 const siteEvents = [];
+const siteEventNames = [];
 let failed = false;
 function mark(name, ok, detail = "") {
   controls.push({ name, ok, detail: String(detail).slice(0, 120) });
@@ -43,6 +44,10 @@ page.on("response", (res) => {
   if (res.url().startsWith(origin) && res.status() >= 400) failedRequests.push(`${res.url()} -> ${res.status()}`.slice(0, 160));
   if (res.url().startsWith(origin + "/api/_site/events") && res.request().method() === "POST") {
     siteEvents.push(res.status());
+    try {
+      const body = JSON.parse(res.request().postData() ?? "{}");
+      for (const e of body.events ?? []) if (e && e.name) siteEventNames.push(String(e.name));
+    } catch { /* a body we cannot read does not change the status check */ }
   }
 });
 
@@ -135,13 +140,17 @@ const pdfSize = readFileSync(pdfPath).byteLength;
 mark("pdf export", pdfHead === "%PDF-" && pdfSize > 1200, `${pdfDownload.suggestedFilename()} ${pdfHead} ${pdfSize}B`);
 
 // The site's own event reporting: page_view, task_start, task_complete and
-// export each POST to /api/_site/events. After the run and the download the
-// endpoint must have been called and must never have answered 4xx/5xx (this
+// export each land in /api/_site/events (EventBeacon batches them, so a run
+// is 1-2 POSTs carrying several events). The endpoint must have been called
+// with the run's event names and must never have answered 4xx/5xx (this
 // suite reads no D1 row here; the store itself is asserted on the API side).
 await page.waitForTimeout(800);
 const okEvents = siteEvents.filter((code) => code >= 200 && code < 300).length;
 const badEvents = siteEvents.filter((code) => code >= 400);
-mark("events reported", okEvents >= 3 && badEvents.length === 0, `statuses=${JSON.stringify(siteEvents)}`);
+const needed = ["task_start", "task_complete", "export"];
+const missing = needed.filter((n) => !siteEventNames.includes(n));
+mark("events reported", okEvents >= 1 && badEvents.length === 0 && missing.length === 0,
+  `statuses=${JSON.stringify(siteEvents)} names=${JSON.stringify(siteEventNames)}`);
 mark("result lands where the visitor looks", (await page.locator("#res .summary").boundingBox())?.y < 900);
 
 // adjust an input and recompute from the keyboard: 0 videos, 60 pdf -> Read Frog free covers
@@ -177,7 +186,7 @@ await page.waitForSelector("#res .summary");
 mark("first screen: result start", (await page.locator("#res .summary").boundingBox())?.y <= fold);
 
 // --- header nav drives to a page and back ---
-await click(page.locator(".nav a", { hasText: "隐私政策" }));
+await click(page.locator(".ss-footer a", { hasText: "隐私政策" }));
 await page.waitForURL("**/privacy/");
 mark("nav link navigates", page.url().includes("/privacy/"));
 await page.goBack();
