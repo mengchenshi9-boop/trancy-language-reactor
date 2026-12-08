@@ -10,7 +10,7 @@ export function MethodologyPage(props: PageProps) {
   return (
     <PageShell {...props}>
       <PageBody content={props.content} faqHeading={strings.faqHeading} />
-      <Closing href="/#calculator" label={strings.toolClose} />
+      <Closing href="/#calculator" label={strings.toolClose} text={strings.toolCloseBody} />
     </PageShell>
   );
 }

@@ -35,7 +35,7 @@ export function HomePage({ route, content, config }: PageProps) {
         <SectionBlock key={section.id} section={section} />
       ))}
       {content.faq?.length ? <FaqBlock faq={content.faq} heading={strings.faqHeading} /> : null}
-      <Closing href="#calculator" label={strings.toolClose} />
+      <Closing href="#calculator" label={strings.toolClose} text={strings.toolCloseBody} />
     </PageShell>
   );
 }

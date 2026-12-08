@@ -72,6 +72,7 @@ export type SiteStrings = {
   faqHeading: string;
   /** 页尾回到首页工具的链接文字。 */
   toolClose: string;
+  toolCloseBody: string;
   tool: ToolStrings;
   contact: ContactStrings;
 };
@@ -86,6 +87,7 @@ const zh: SiteStrings = {
   brandAlt: "站标",
   faqHeading: "常见问题",
   toolClose: "回首页，用额度换算器算一算我的成本",
+  toolCloseBody: "选好扩展之后，回到首页的额度换算器，按你自己的用量算一算每月成本。",
   tool: {
     videosLabel: "每周要看几条无字幕视频",
     minutesLabel: "每条视频大约多少分钟",
