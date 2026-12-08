@@ -1,7 +1,7 @@
 {
   "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor｜双语字幕插件对比与额度换算",
   "description": "8 款主流双语字幕扩展的价格、免费额度与平台支持对比，每格标注核验日期；填入你每月观看的小时数，额度换算器算出每款扩展在你用量下的每月成本与每小时成本。无需注册。",
-  "h1": "双语字幕插件对比：8 款扩展价格与免费额度，算清你的成本",
+  "h1": "双语字幕/流媒体学习扩展选型（Trancy / Language Reactor）：8 款扩展价格与免费额度，算清你的成本",
   "heroText": "想用 YouTube 或 Netflix 的双语字幕学外语，却在 Trancy、Language Reactor 之间挑花了眼？这张对比表把 8 款主流扩展的价格、免费额度和平台支持放在同一屏。每一格都标着核验日期。下面的额度换算器再按你每月实际观看的小时数，算出买哪档才划算、哪个免费档已经够用。全站免费、无需注册。",
   "ctas": [
     {
@@ -26,7 +26,7 @@
           "body": "只看 YouTube 的，[Dualsub](/kuozhan/) 和 BilingualTube 这类轻量款就够；还要看 Netflix、Disney+ 或在 TED、Coursera 上课的，选 Trancy 或 InterSub 覆盖面更广。"
         },
         {
-          "title": "ai 字幕转写",
+          "title": "AI 字幕转写",
           "body": "视频没有你的语言的字幕轨时，部分扩展能用语音识别现场生成字幕：Trancy 的 AI 字幕在 Premium 档，Language Reactor 的 Netflix 语音识别在 Pro 档，InterSub 则不支持。这两款怎么取舍，见 [Trancy 对比 Language Reactor](/trancy-vs-language-reactor/)。"
         },
         {
@@ -190,6 +190,34 @@
         {
           "title": "看结论",
           "body": "结果并排列出各款扩展在你用量下的每月成本与每小时成本，并标注哪些扩展的免费额度已经覆盖你的用量，不必付费。"
+        }
+      ]
+    },
+    {
+      "id": "pending-directory",
+      "title": "待核验目录：三款还未入表的扩展",
+      "body": "InterSub、Dualsub、BilingualTube 三款也被读者经常问到。本站还没完成对它们的逐格核验——平台支持、价格与额度都标为待核验，核验完成后收录进档案库（/kuozhan/），与表内扩展同一条流程。",
+      "directory": [
+        {
+          "name": "InterSub",
+          "icon": "▪",
+          "blurb": "在 YouTube、Netflix 等播放器里叠双语字幕，点词取义。",
+          "platforms": "平台支持：待核验",
+          "pricing": "价格与额度：待核验"
+        },
+        {
+          "name": "Dualsub",
+          "icon": "▪",
+          "blurb": "给在线视频并列原文与译文两条字幕，偏轻量。",
+          "platforms": "平台支持：待核验",
+          "pricing": "价格与额度：待核验"
+        },
+        {
+          "name": "BilingualTube",
+          "icon": "▪",
+          "blurb": "专注 YouTube 的双语字幕叠加扩展。",
+          "platforms": "平台支持：待核验",
+          "pricing": "价格与额度：待核验"
         }
       ]
     },

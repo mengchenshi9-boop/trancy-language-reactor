@@ -58,6 +58,10 @@ export type PageSection = {
   id: string;
   title: string;
   body: string;
+  /** 待核验 directory entries: what the extension does, every figure still marked 待核验. */
+  directory?: { name: string; icon: string; blurb: string; platforms: string; pricing: string }[];
+  /** One-line provenance stamp for archive cards (核验日期 · 复核状态). */
+  meta?: string;
   items?: { title: string; body: string }[];
   image?: PageImage;
   video?: PageVideo;

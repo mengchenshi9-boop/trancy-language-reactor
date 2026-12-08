@@ -194,7 +194,7 @@ async function storeAnalyticsEvent(request, env) {
   } catch {
     return jsonResponse({ ok: false, error: "invalid_json" }, 400);
   }
-  const entries = Array.isArray(payload) ? payload : [payload];
+  const entries = Array.isArray(payload) ? payload : Array.isArray(payload?.events) ? payload.events : [payload];
   if (entries.length > 20) {
     return jsonResponse({ ok: false, error: "too_many_events" }, 400);
   }

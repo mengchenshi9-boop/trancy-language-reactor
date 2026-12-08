@@ -1,5 +1,5 @@
 {
-  "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor｜Trancy 与 Language Reactor 怎么选：价格额度功能对比",
+  "title": "双语字幕扩展选型｜Trancy Language Reactor 对比：价格与额度",
   "description": "Trancy 和 Language Reactor 都是双语字幕插件，但价格、额度和支持的网站差别不小。逐项对比会员价格、免费额度、平台支持和学习功能，看完就能决定装哪款。",
   "h1": "Trancy 与 Language Reactor 怎么选：价格额度功能对比",
   "heroText": "两款都是给视频加双语字幕、边看边查词的浏览器插件，但它们不是同一类产品：Trancy 覆盖更多网站、也有手机 App；Language Reactor 深耕 Netflix 和 YouTube，配 Anki 更顺。这一页把两者的会员价格、免费额度、平台支持和学习功能逐项摆在一起，你按自己的观看习惯对号入座即可。价格数字以各官网当日页面为准，没能核验到的金额一律标注「以官网为准」，完整的数据来源见[核验方法](/methodology/)。",
@@ -19,7 +19,7 @@
     {
       "id": "verdict",
       "title": "先说结论",
-      "body": "先给一句可执行的判断，再看明细。",
+      "body": "先给一句可执行的判断，再看明细：需要 AI 字幕转写或双语 PDF 的，选 Trancy；只围绕 Netflix 和 YouTube 学，选 Language Reactor。",
       "items": [
         {
           "title": "主要看 Netflix，且已用 Anki",
@@ -165,12 +165,6 @@
       "id": "faq",
       "title": "常见问题",
       "body": "这里是上文没有覆盖到的问题；装好后怎么在 YouTube 上开双语字幕，见[YouTube 双语字幕怎么开](/youtube-shuangyu-zimu/)。",
-      "items": [
-        {
-          "title": "两款都是双语字幕插件，装一个就够吗？",
-          "body": "看你的习惯。只看 YouTube，轻量插件就够；两款主力里，Trancy 适合多平台多设备，Language Reactor 适合 Netflix 加 Anki。两款都装也可以，但字幕样式会互相覆盖，建议先装一款用一周。"
-        }
-      ]
     }
   ],
   "faq": [

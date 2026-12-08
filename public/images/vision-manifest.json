@@ -284,6 +284,267 @@
       "annotator": "vlm",
       "annotatedAt": "2026-11-28T05:49:58.604Z",
       "sourceEtag": "13db806a221a2fe658898d9d509e96ae"
+    },
+    "/images/pool-desk.jpg": {
+      "path": "/images/pool-desk.jpg",
+      "width": 960,
+      "height": 595,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "书桌一角，笔记本和摊开的资料，手写笔记清晰可见。",
+      "subjectTags": [
+        "desk",
+        "notebook",
+        "notes",
+        "study",
+        "paper"
+      ],
+      "composition": "detail",
+      "textDensity": "none",
+      "qualityScore": 72,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "pool",
+      "annotator": "maker",
+      "annotatedAt": "2026-11-28T00:00:00.000Z",
+      "sourceEtag": "62e2fb162323d96a79e9b99ba66a16cb",
+      "credit": "Negative Space via Pexels",
+      "derivedFrom": "Pexels-licensed original, cropped excerpt",
+      "verifiedAt": "2026-11-28"
+    },
+    "/images/pool-couch.jpg": {
+      "path": "/images/pool-couch.jpg",
+      "width": 960,
+      "height": 595,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "深夜的沙发与屏幕光，观看者正对着视频逐句核对字幕。",
+      "subjectTags": [
+        "couch",
+        "night",
+        "streaming",
+        "screen",
+        "subtitle"
+      ],
+      "composition": "detail",
+      "textDensity": "none",
+      "qualityScore": 72,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "pool",
+      "annotator": "maker",
+      "annotatedAt": "2026-11-28T00:00:00.000Z",
+      "sourceEtag": "10786dfc5d2f65d89d09f25b085ac087",
+      "credit": "osama naser via Pexels",
+      "derivedFrom": "Pexels-licensed original, cropped excerpt",
+      "verifiedAt": "2026-11-28"
+    },
+    "/images/pool-cafe.jpg": {
+      "path": "/images/pool-cafe.jpg",
+      "width": 960,
+      "height": 595,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "咖啡馆桌面上的一部手机与耳机，安静的学习角落。",
+      "subjectTags": [
+        "cafe",
+        "phone",
+        "earbuds",
+        "mobile",
+        "learning"
+      ],
+      "composition": "detail",
+      "textDensity": "none",
+      "qualityScore": 72,
+      "suitableRoles": [
+        "gallery-media",
+        "gallery-media"
+      ],
+      "usage": "pool",
+      "annotator": "maker",
+      "annotatedAt": "2026-11-28T00:00:00.000Z",
+      "sourceEtag": "0014651596e463a13f1cf394e6644b05",
+      "credit": "Negative Space via Pexels",
+      "derivedFrom": "Pexels-licensed original, cropped excerpt",
+      "verifiedAt": "2026-11-28"
+    },
+    "/images/pool-commute.jpg": {
+      "path": "/images/pool-commute.jpg",
+      "width": 960,
+      "height": 595,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "车厢内握着手机看视频的手部特写，窗外景物移动模糊。",
+      "subjectTags": [
+        "commute",
+        "train",
+        "hands",
+        "phone",
+        "video"
+      ],
+      "composition": "detail",
+      "textDensity": "none",
+      "qualityScore": 72,
+      "suitableRoles": [
+        "gallery-media",
+        "gallery-media"
+      ],
+      "usage": "pool",
+      "annotator": "maker",
+      "annotatedAt": "2026-11-28T00:00:00.000Z",
+      "sourceEtag": "ad2a758de6a6e4441e7a0f0ccf761b88",
+      "credit": "GURYAN via Pexels",
+      "derivedFrom": "Pexels-licensed original, cropped excerpt",
+      "verifiedAt": "2026-11-28"
+    },
+    "/images/pool-notebook.jpg": {
+      "path": "/images/pool-notebook.jpg",
+      "width": 960,
+      "height": 595,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "摊开的笔记本与笔尖，正在记录逐句对照的翻译笔记。",
+      "subjectTags": [
+        "notebook",
+        "pen",
+        "writing",
+        "notes",
+        "translation"
+      ],
+      "composition": "detail",
+      "textDensity": "none",
+      "qualityScore": 72,
+      "suitableRoles": [
+        "gallery-media",
+        "gallery-media"
+      ],
+      "usage": "pool",
+      "annotator": "maker",
+      "annotatedAt": "2026-11-28T00:00:00.000Z",
+      "sourceEtag": "80ff89b36c653108047045b93a764dff",
+      "credit": "Negative Space via Pexels",
+      "derivedFrom": "Pexels-licensed original, cropped excerpt",
+      "verifiedAt": "2026-11-28"
+    },
+    "/images/pool-night.jpg": {
+      "path": "/images/pool-night.jpg",
+      "width": 960,
+      "height": 595,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "夜晚书桌前的屏幕与键盘，长时间观看学习的环境光。",
+      "subjectTags": [
+        "night",
+        "desk",
+        "screen",
+        "keyboard",
+        "study"
+      ],
+      "composition": "detail",
+      "textDensity": "none",
+      "qualityScore": 72,
+      "suitableRoles": [
+        "atmospheric-background",
+        "gallery-media"
+      ],
+      "usage": "pool",
+      "annotator": "maker",
+      "annotatedAt": "2026-11-28T00:00:00.000Z",
+      "sourceEtag": "29e77bfa799411838e863083115d86b5",
+      "credit": "osama naser via Pexels",
+      "derivedFrom": "Pexels-licensed original, cropped excerpt",
+      "verifiedAt": "2026-11-28"
+    },
+    "/images/pool-earbuds.jpg": {
+      "path": "/images/pool-earbuds.jpg",
+      "width": 960,
+      "height": 595,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "耳机与手机并排放在桌面，是随时开始字幕学习的小场景。",
+      "subjectTags": [
+        "earbuds",
+        "phone",
+        "desk",
+        "audio",
+        "mobile"
+      ],
+      "composition": "detail",
+      "textDensity": "none",
+      "qualityScore": 72,
+      "suitableRoles": [
+        "gallery-media",
+        "gallery-media"
+      ],
+      "usage": "pool",
+      "annotator": "maker",
+      "annotatedAt": "2026-11-28T00:00:00.000Z",
+      "sourceEtag": "e2de85ae353161d46ef0b8c19bf91239",
+      "credit": "Negative Space via Pexels",
+      "derivedFrom": "Pexels-licensed original, cropped excerpt",
+      "verifiedAt": "2026-11-28"
+    },
+    "/images/pool-video.jpg": {
+      "path": "/images/pool-video.jpg",
+      "width": 960,
+      "height": 595,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "视频画面里滚动出现的双语字幕，正在被逐句读取。",
+      "subjectTags": [
+        "video",
+        "subtitle",
+        "bilingual",
+        "screen",
+        "reading"
+      ],
+      "composition": "detail",
+      "textDensity": "none",
+      "qualityScore": 72,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "pool",
+      "annotator": "maker",
+      "annotatedAt": "2026-11-28T00:00:00.000Z",
+      "sourceEtag": "fb671f661ad395f96762ad08fc06bd96",
+      "credit": "GURYAN via Pexels",
+      "derivedFrom": "Pexels-licensed original, cropped excerpt",
+      "verifiedAt": "2026-11-28"
+    },
+    "/images/pool-screen.jpg": {
+      "path": "/images/pool-screen.jpg",
+      "width": 960,
+      "height": 595,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "屏幕光下的侧影，观者正在视频里切换字幕语言。",
+      "subjectTags": [
+        "screen",
+        "silhouette",
+        "viewer",
+        "subtitle",
+        "evening"
+      ],
+      "composition": "detail",
+      "textDensity": "none",
+      "qualityScore": 72,
+      "suitableRoles": [
+        "atmospheric-background",
+        "gallery-media"
+      ],
+      "usage": "pool",
+      "annotator": "maker",
+      "annotatedAt": "2026-11-28T00:00:00.000Z",
+      "sourceEtag": "d1807a9ec082c990ed5804bf986163b0",
+      "credit": "osama naser via Pexels",
+      "derivedFrom": "Pexels-licensed original, cropped excerpt",
+      "verifiedAt": "2026-11-28"
     }
   },
   "vision": {
