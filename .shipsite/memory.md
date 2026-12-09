@@ -24,6 +24,7 @@ _(none yet)_
 - 2026-11-29 · 站点的 D1 契约表是 shipsite_contact_messages（id "msg_"+16hex / path / payload JSON / created_at）与 shipsite_events（id "evt_"+16hex / name / path / payload / created_at）；worker.mjs 在每次 INSERT 前自己 CREATE TABLE IF NOT EXISTS（与 migr — why: 第 1 顺序修复的两处缺陷都源于 worker 写错表名：留言与事件在质检的真实浏览器里一条都查不到。旧表名若再被写回去，联系表单与统计会静默失效。 (from run_bc68012d-b26)
 
 ## Open issues
+- 2026-12-08 · 首页首屏渲染未完成：平台浏览器池两轮全部占用（no_free_browser）；首页草稿已保存且 h1/外链修正已应用，下一轮 render_draft 用空 edits 重发（states=ready,working,success）即可，成功后更新「首屏对比前三」的依据为真实 render。 — why: 避免下一轮重写草稿或改文档去绕过渲染；问题是资源占用，不是草稿缺陷。 (from run_bcb48d74-f64-design)
 - 2026-12-06 · QA keeps finding [owner-request.orq-r4l0dq5bsc]: qa-agent:/tuijian/: [launch owner] [done D05] Owner request orq_r4l0dq5bsc（推荐页重复文字去重，"每条事实只说一次，其余删掉"）只完成了一半：/tuijian/ 仍有一事实两处说——「每 30 天重核一轮+有错即改+更正记录在联系与更正」在正文「每个价格和额度都带核验 — why: it blocked 3 QA rounds; fix its cause, and check an earlier fix did not bring it back [seen 3×] (from run_6b3559b3-58d-infra-qa)
 - 2026-12-04 · 首页换算器已逐家按真实档位判档：QuotaCalculator.tsx 中 Linglass 与沉浸式翻译 covers 不再写死（有实际用量即判覆盖，注释写明官网档位依据），Read Frog 按 0/≤300/≤1000 判。m16ol1 旧问题已关闭。 — why: 2026-12-04 源码实测并经 build check + QA repro 确认；后续改动不得再把 covers 写回 true。 (from run_cfb8f70c-9ce)
 
