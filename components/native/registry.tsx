@@ -14,6 +14,7 @@ import { TermsPage } from "./TermsPage";
 import { TrancyVsPage } from "./TrancyVsPage";
 import { TuijianPage } from "./TuijianPage";
 import { UpdatesPage } from "./UpdatesPage";
+import { TrancyMianfeiEduPage } from "./TrancyMianfeiEduPage";
 import { YoutubeGuidePage } from "./YoutubeGuidePage";
 
 // AUTO-COMPOSED by the per-route native authoring pass — entries are
@@ -37,6 +38,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/trancy-vs-language-reactor/": TrancyVsPage,
   "/tuijian/": TuijianPage,
   "/updates/": UpdatesPage,
+  "/trancy-mianfei-edu/": TrancyMianfeiEduPage,
   "/youtube-shuangyu-zimu/": YoutubeGuidePage,
 };
 

@@ -323,6 +323,17 @@
       "verdict": "not_applicable",
       "publicExposure": true,
       "lastModified": "2026-12-08"
+    },
+    {
+      "path": "/trancy-mianfei-edu/",
+      "contentKey": "trancy-mianfei-edu",
+      "role": "guide",
+      "title": "Trancy 免费额度：免费档能做什么、够不够用、怎么省着用",
+      "description": "Trancy 免费额度清单（2026-11-28 核验）：双语字幕与划词翻译不限量，收藏 100 词/50 句，PDF 每月 50 页；三道坎、省着用的办法，以及什么情况该上会员。",
+      "index": true,
+      "navLabel": "Trancy 免费额度",
+      "lastModified": "2026-12-09",
+      "canonical": "/trancy-mianfei-edu/"
     }
   ],
   "nav": [
@@ -342,6 +353,10 @@
         {
           "label": "Trancy vs Language React",
           "href": "/trancy-vs-language-reactor/"
+        },
+        {
+          "label": "Trancy 免费额度",
+          "href": "/trancy-mianfei-edu/"
         },
         {
           "label": "扩展档案库",
@@ -2189,6 +2204,10 @@
           "href": "/trancy-vs-language-reactor/"
         },
         {
+          "label": "Trancy 免费额度",
+          "href": "/trancy-mianfei-edu/"
+        },
+        {
           "label": "扩展档案库",
           "href": "/kuozhan/"
         }
@@ -2200,6 +2219,10 @@
         {
           "label": "YouTube 双语字幕教程",
           "href": "/youtube-shuangyu-zimu/"
+        },
+        {
+          "label": "Trancy 免费额度",
+          "href": "/trancy-mianfei-edu/"
         },
         {
           "label": "数据核验方法",
