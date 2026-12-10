@@ -334,6 +334,17 @@
       "navLabel": "Trancy 免费额度",
       "lastModified": "2026-12-09",
       "canonical": "/trancy-mianfei-edu/"
+    },
+    {
+      "path": "/netflix-shuangyu-zimu/",
+      "contentKey": "netflix-shuangyu-zimu",
+      "role": "guide",
+      "title": "Netflix 双语字幕怎么开：8 款扩展支持对比",
+      "description": "Netflix 双语字幕怎么开：Language Reactor、Trancy 等双语字幕扩展的安装步骤，8 款插件对 Netflix 的支持情况对比，字幕语言设置配合要点，Edge 与手机端限制排查，免费档能用多久、何时值得付费。",
+      "index": true,
+      "navLabel": "Netflix 双语字幕",
+      "lastModified": "2026-12-10",
+      "canonical": "/netflix-shuangyu-zimu/"
     }
   ],
   "nav": [
@@ -365,6 +376,10 @@
         {
           "label": "YouTube 教程",
           "href": "/youtube-shuangyu-zimu/"
+        },
+        {
+          "label": "Netflix 双语字幕",
+          "href": "/netflix-shuangyu-zimu/"
         }
       ]
     }
