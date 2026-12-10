@@ -8,7 +8,7 @@
 .ss-h1{font-size:40px;margin:0 0 14px}
 .ss-h2{font-size:26px;margin:0 0 12px}
 .ss-h3{font-size:18px;margin:0 0 6px}
-.ss-lede{font-size:18px;color:var(--ink-soft);max-width:62ch;margin:0 0 20px}
+.ss-lede{font-size:18px;color:var(--ink-soft);max-width:880px;margin:0 0 20px;text-wrap:balance}
 .ss-body{max-width:75ch;margin:0 0 12px}
 .ss-small{font-size:13px;color:var(--ink-soft)}
 .ss-secgap{margin-top:28px}
