@@ -16,6 +16,7 @@ import { TuijianPage } from "./TuijianPage";
 import { UpdatesPage } from "./UpdatesPage";
 import { TrancyMianfeiEduPage } from "./TrancyMianfeiEduPage";
 import { YoutubeGuidePage } from "./YoutubeGuidePage";
+import { NetflixShuangyuZimuPage } from "./NetflixShuangyuZimuPage";
 
 // AUTO-COMPOSED by the per-route native authoring pass — entries are
 // merged per route from each accepted patch; hand edits are overwritten.
@@ -40,5 +41,6 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/updates/": UpdatesPage,
   "/trancy-mianfei-edu/": TrancyMianfeiEduPage,
   "/youtube-shuangyu-zimu/": YoutubeGuidePage,
+  "/netflix-shuangyu-zimu/": NetflixShuangyuZimuPage,
 };
 
