@@ -351,7 +351,7 @@
         },
         {
           "title": "用 Firefox 的，注意 Language Reactor 装不了",
-          "body": "Language Reactor 只有桌面版 Chrome。Firefox 上想边看边存词，按上表替代：Trancy、沉浸式翻译、Read Frog、InterSub、Dualsub、BilingualTube 都有 Firefox 版；两款头部产品的取舍另见[Trancy 与 Language Reactor 对比](/trancy-vs-language-reactor/)。"
+          "body": "Language Reactor 只有桌面版 Chrome。Firefox 上想边看边存词，按上表替代：Trancy、沉浸式翻译、Read Frog、InterSub、Dualsub、BilingualTube 都有 Firefox 版。"
         },
         {
           "title": "用 Safari 的，选择最少",
@@ -452,7 +452,7 @@
             "evidenceRefs": [
               "ev_041"
             ],
-            "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions",
+            "sourceUrl": "https://github.com/muzuiget/dualsub-support/blob/master/CHANGELOG.zh.md",
             "observedAt": "2026-12-08"
           },
           {

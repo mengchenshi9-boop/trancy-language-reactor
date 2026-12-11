@@ -27,7 +27,7 @@ const STATUS_LABEL: Record<string, string> = {
   expired: "已过期",
 };
 
-export function DataTable({ table }: { table: PageTable }) {
+export function DataTable({ table, dateFooter = true }: { table: PageTable; dateFooter?: boolean }) {
   return (
     <>
       <div className="ss-tablewrap">
@@ -50,16 +50,16 @@ export function DataTable({ table }: { table: PageTable }) {
           </tbody>
         </table>
       </div>
-      {table.lastCheckedAt ? (
+      {table.lastCheckedAt && dateFooter ? (
         <p className="ss-small ss-secgap">
-          本表数据核验于 <time dateTime={table.lastCheckedAt}>{table.lastCheckedAt}</time>，每 30 天重核一轮。
+          本表数据核验于 <time dateTime={table.lastCheckedAt}>{table.lastCheckedAt}</time>。
         </p>
       ) : null}
     </>
   );
 }
 
-export function SectionBlock({ section }: { section: PageSection }) {
+export function SectionBlock({ section, seenDates }: { section: PageSection; seenDates?: Set<string> }) {
   // Prose runs (heading, body, meta, items, steps) are grouped into .ss-measure
   // columns centred in the container; wide blocks (table, cards, figure) keep
   // the full content width. Child order follows the content file exactly.
@@ -76,7 +76,12 @@ export function SectionBlock({ section }: { section: PageSection }) {
   if (section.meta) prose.push(<p className="ss-small" key="meta">{section.meta}</p>);
   if (section.table) {
     flush();
-    blocks.push(<div className="ss-secgap" key="table"><DataTable table={section.table} /></div>);
+    const t = section.table;
+    // The verification-date footer states the check round once per page:
+    // when several tables share one lastCheckedAt, only the first renders it.
+    const showFooter = !t.lastCheckedAt ? false : seenDates ? !seenDates.has(t.lastCheckedAt) : true;
+    if (t.lastCheckedAt) seenDates?.add(t.lastCheckedAt);
+    blocks.push(<div className="ss-secgap" key="table"><DataTable table={t} dateFooter={showFooter} /></div>);
   }
   if (section.directory?.length) {
     flush();
@@ -166,11 +171,15 @@ export function PageBody({ content, faqHeading, before, after }: {
   after?: (section: PageSection) => ReactNode | null;
 }) {
   const first = content.sections[0];
+  const seenDates = new Set<string>();
   return (
     <>
       <section className="ss-hero">
         <h1 className="ss-h1">{content.h1}</h1>
         <p className="ss-lede"><Inline text={content.heroText} /></p>
+        {content.dateModified ? (
+          <p className="ss-small">最近更新：<time dateTime={content.dateModified}>{content.dateModified}</time></p>
+        ) : null}
         {content.ctas.length ? (
           <div className="ss-hero-ctas">
             {content.ctas.map((cta) => (
@@ -182,7 +191,7 @@ export function PageBody({ content, faqHeading, before, after }: {
       {content.sections.map((section) => (
         <div key={section.id}>
           {before ? before(section) : null}
-          <SectionBlock section={section} />
+          <SectionBlock section={section} seenDates={seenDates} />
           {after ? after(section) : null}
         </div>
       ))}

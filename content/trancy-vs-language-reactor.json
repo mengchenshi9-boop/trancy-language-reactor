@@ -72,7 +72,7 @@
           {
             "cells": [
               "AI 字幕转写",
-              "Premium 每天 40 个视频；Premium + Advanced AI 每天 60 个",
+              "Premium 每天 40 个视频；Advanced AI 档每天 60 个（档位全名 Premium + Advanced AI）",
               "Pro 可对 Netflix 音轨做语音识别，YouTube 可做增强语音识别字幕"
             ],
             "status": "working",
@@ -143,7 +143,7 @@
       "items": [
         {
           "title": "Trancy：AI 字幕转写在付费档",
-          "body": "没有字幕的 YouTube 视频可以用 AI 字幕转写生成字幕再翻译，这项功能从 Premium 档起提供，免费档不含；免费档翻译的是平台已有的字幕。转写额度按档位每天计（Premium 每天 40 个视频，Premium + Advanced AI 每天 60 个）。"
+          "body": "没有字幕的 YouTube 视频可以用 AI 字幕转写生成字幕再翻译，这项功能从 Premium 档起提供，免费档不含；免费档翻译的是平台已有的字幕。转写额度按档位每天计：Premium 档每天 40 个视频，更高一档每天 60 个视频（档位全名 Premium + Advanced AI，以官网定价页为准）。"
         },
         {
           "title": "Language Reactor：语音识别绑定 Pro",
