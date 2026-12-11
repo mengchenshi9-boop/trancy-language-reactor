@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState, type FormEvent } from "react";
 import type { ToolStrings } from "../../lib/ui-strings";
 import { downloadResultPdf } from "../../lib/result-pdf";
-import { trackEvent, trackEventOnce } from "../site/EventBeacon";
+import { trackEvent } from "../site/EventBeacon";
 
 // 额度换算器 — the acceptance-first quota-calculator spec, implemented as
 // plain in-browser computation. The visitors' three usage numbers never
@@ -84,6 +84,11 @@ export default function QuotaCalculator({ strings: t }: { strings: ToolStrings }
   const minutesRef = useRef<HTMLInputElement>(null);
   const pdfRef = useRef<HTMLInputElement>(null);
   const jobRef = useRef<JobRecord | null>(null);
+  // Dedup guards for the funnel's use/result steps: one task_start and one
+  // task_complete per distinct input set per page load — pressing 算一算 again
+  // on the same numbers never double-counts, a changed input counts once more.
+  const usedInputs = useRef(new Set<string>());
+  const shownInputs = useRef(new Set<string>());
 
   // The next-action funnel fact: report tool_job once per job at the
   // visitor's first action after the result or the failure — a second press
@@ -270,25 +275,34 @@ export default function QuotaCalculator({ strings: t }: { strings: ToolStrings }
       jobRef.current.minutes = result.minutes;
       jobRef.current.pdf = result.pdf;
     }
+    // Use step fires once the conversion actually runs; result step once the
+    // verdict is set to show. Both deduped on the same input signature.
+    reportUse(signature);
+    reportResult(signature, result);
     setVerdict(result);
   }
 
-  // The site's own event record: a start the first time a visitor touches the
-  // tool (once per session), a completion when a verdict lands, an export when
-  // the PDF is handed over. Nothing here blocks or interrupts the tool.
-  function markStart() {
-    trackEventOnce("quota-calculator:start", "task_start", { tool: "quota-calculator" });
+  // The site's own event record, into the same pipeline as visit/export
+  // (POST /api/_site/events → D1): a use step (task_start, 换算器被使用) each
+  // time the visitor converts an input set, a result step (task_complete,
+  // 拿到结果) each time the verdict lands on screen, deduped per input. The
+  // names are the selling funnel's own steps — no new event vocabulary.
+  function reportUse(signature: string) {
+    if (usedInputs.current.has(signature)) return;
+    usedInputs.current.add(signature);
+    trackEvent("task_start", { tool: "quota-calculator", lane: "device" });
   }
 
-  useEffect(() => {
-    if (!verdict) return;
+  function reportResult(signature: string, result: Verdict) {
+    if (shownInputs.current.has(signature)) return;
+    shownInputs.current.add(signature);
     trackEvent("task_complete", {
       tool: "quota-calculator",
-      videos: verdict.videos,
-      minutes: verdict.minutes,
-      pdf: verdict.pdf,
+      videos: result.videos,
+      minutes: result.minutes,
+      pdf: result.pdf,
     });
-  }, [verdict]);
+  }
 
   function exportPdf() {
     if (!verdict) return;
@@ -327,15 +341,8 @@ export default function QuotaCalculator({ strings: t }: { strings: ToolStrings }
       data-capability="quota-calculator"
       data-operation="tool-spec"
       data-state={state}
-      onInput={markStart}
     >
-      <form
-        onSubmit={(event) => {
-          markStart();
-          onSubmit(event);
-        }}
-        noValidate
-      >
+      <form onSubmit={onSubmit} noValidate>
         <div className="tool-fields">
           <div className="field">
             <label htmlFor="qc-videos">{t.videosLabel}</label>
