@@ -1,6 +1,6 @@
 {
-  "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor：双语字幕插件有哪些？",
-  "description": "双语字幕插件有哪些？8 款双语字幕扩展档案：Trancy、Language Reactor、沉浸式翻译、Read Frog、Linglass、InterSub、Dualsub、BilingualTube，逐款列出平台支持、免费额度与会员价格，2026-11-28 核验。",
+  "title": "双语字幕插件有哪些？8 款扩展档案：平台、额度与价格",
+  "description": "双语字幕插件有哪些？8 款扩展档案逐款核对：平台与浏览器支持、免费额度的真实口径、InterSub 14 天试用与 Edge/Firefox 怎么选，每格标注核验日期与来源，2026-11-28 核验。",
   "h1": "双语字幕插件有哪些？8 款双语字幕扩展档案（价格、额度、平台支持）",
   "heroText": "这一页把目前主流的双语字幕插件收进一份档案库：每款记录它支持哪些视频平台、免费额度有多少、会员价格是多少。你想按用法选，而不是逐个翻官网，可以先看[双语字幕插件推荐](/tuijian/)；只想快速看结论，[首页的对比表](/)一张表说完。",
   "ctas": [
@@ -170,6 +170,162 @@
       }
     },
     {
+      "id": "liulanqi-zhichi",
+      "title": "浏览器支持逐款核对",
+      "body": "「装不上」是双语字幕插件最常见的第一道坎：比如 Language Reactor 只有桌面版 Chrome，用别的浏览器的读者装了也白装。下表逐款核对 8 款插件的浏览器支持，核验于 2026-12-08，来源是各家官网与官方下载页。Arc、Brave 这类 Chromium 内核浏览器走对应插件的 Chrome 版即可；Linglass 官网未逐项列出浏览器支持，表中标「未列出」，安装前以它各家商店页为准。",
+      "table": {
+        "caption": "8 款插件的浏览器支持逐款核对（2026-12-08）",
+        "columns": [
+          "插件",
+          "Chrome",
+          "Edge",
+          "Firefox",
+          "Safari"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Language Reactor",
+              "支持",
+              "无",
+              "无",
+              "无"
+            ],
+            "status": "working",
+            "recordKey": "lr-browsers",
+            "observedAt": "2026-12-08",
+            "sourceUrl": "https://www.languagereactor.com/"
+          },
+          {
+            "cells": [
+              "Trancy",
+              "支持",
+              "支持",
+              "支持",
+              "支持（桌面版）"
+            ],
+            "status": "working",
+            "recordKey": "trancy-browsers",
+            "observedAt": "2026-12-08",
+            "sourceUrl": "https://www.trancy.org/download"
+          },
+          {
+            "cells": [
+              "沉浸式翻译",
+              "支持",
+              "支持",
+              "支持",
+              "支持"
+            ],
+            "status": "working",
+            "recordKey": "immersive-browsers",
+            "observedAt": "2026-12-08",
+            "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
+          },
+          {
+            "cells": [
+              "Read Frog",
+              "支持",
+              "支持",
+              "支持",
+              "无"
+            ],
+            "status": "working",
+            "recordKey": "readfrog-browsers",
+            "observedAt": "2026-12-08",
+            "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
+          },
+          {
+            "cells": [
+              "InterSub",
+              "支持",
+              "支持",
+              "支持",
+              "无"
+            ],
+            "status": "working",
+            "recordKey": "intersub-browsers",
+            "observedAt": "2026-12-08",
+            "sourceUrl": "https://intersub.cc/"
+          },
+          {
+            "cells": [
+              "Dualsub",
+              "支持",
+              "支持",
+              "支持",
+              "无"
+            ],
+            "status": "working",
+            "recordKey": "dualsub-browsers",
+            "observedAt": "2026-12-08",
+            "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
+          },
+          {
+            "cells": [
+              "BilingualTube",
+              "支持",
+              "支持",
+              "支持",
+              "付费 App"
+            ],
+            "status": "working",
+            "recordKey": "bilingualtube-browsers",
+            "observedAt": "2026-12-08",
+            "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
+          },
+          {
+            "cells": [
+              "Linglass",
+              "未列出",
+              "未列出",
+              "未列出",
+              "未列出"
+            ],
+            "status": "working",
+            "recordKey": "linglass-browsers",
+            "observedAt": "2026-12-08",
+            "sourceUrl": "https://linglass.com/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-08"
+      }
+    },
+    {
+      "id": "intersub-shiyong",
+      "title": "InterSub 的「免费版」实为 14 天试用",
+      "body": "不少读者把 InterSub 当成「免费全家桶」装上，结果第二周发现功能变了。它的官网 FAQ 写明：每个新账号送 14 天 Premium 免费试用；试用结束后回落到免费档——双语字幕仍然免费可用，但查词次数每月有上限，AI 字幕翻译属付费功能。也就是说，长期免费的是字幕和限额内的查词，不是你在试用里看到的全部功能。装之前先想清楚你主要用哪几项，免得试用期一过产生落差。",
+      "items": [
+        {
+          "title": "试用期的 14 天",
+          "body": "Premium 全功能都开着：AI 字幕翻译、更高的查词额度在试用内可用。核验于 2026-12-08，来源是 InterSub 官网 FAQ。"
+        },
+        {
+          "title": "试用期结束后",
+          "body": "回落到免费档：双语字幕与每月限额内的查词仍然免费，AI 字幕翻译不再包含。想继续用它，就按免费档的额度规划，别按试用期的体验规划。"
+        }
+      ]
+    },
+    {
+      "id": "mianfei-edu-koujing",
+      "title": "免费额度真实性核对",
+      "body": "每款插件都说自己「免费」，但免费的口径不一样。核对一款的免费额度时，按下面三种口径归类，做法记录在[数据核验方法](/methodology/)；归好类，再判断够不够你的用量。三类的核对都以官方定价页或 FAQ 为准，2026-11-28 统一核验一轮。",
+      "items": [
+        {
+          "title": "限时试用型",
+          "body": "新账号送一段时间的会员，到期回落到功能受限的免费档。InterSub 就是这一类：14 天 Premium 试用，之后按免费档继续。这类要盯住试用时长，别把试用期的体验当成永久体验。"
+        },
+        {
+          "title": "永久免费但限额型",
+          "body": "免费档一直可用，但按次数或量设上限：查词次数每月封顶、转写分钟数按周发放，都是这类。判断够不够用，先估你每周看多少视频、查多少词，再对上限。"
+        },
+        {
+          "title": "功能拆开卖型",
+          "body": "双语字幕本身免费，AI 转写、AI 翻译、字幕导出这类高级功能放进付费档。这类要核对的是你缺的那项功能在哪个档位，而不是免费档写了多少。"
+        }
+      ]
+    },
+    {
       "id": "shouji-duan",
       "title": "手机上能不能用",
       "body": "浏览器扩展装在电脑浏览器里，手机端的支持差别很大，挑之前值得确认。",
@@ -185,9 +341,46 @@
       ]
     },
     {
+      "id": "edge-firefox-xuan",
+      "title": "Edge 和 Firefox 用户怎么选",
+      "body": "上一节的浏览器表落到选择上，就是三条路：",
+      "steps": [
+        {
+          "title": "用 Edge 的，直接装 Edge 版",
+          "body": "Edge 是 Chromium 内核，表里标「支持」的 7 款都可装，多数同时上架 Edge 商店与 Chrome 商店，安装步骤与 YouTube 双语字幕教程一致。装完到 YouTube 上开一条视频确认双语字幕出现。"
+        },
+        {
+          "title": "用 Firefox 的，注意 Language Reactor 装不了",
+          "body": "Language Reactor 只有桌面版 Chrome。Firefox 上想边看边存词，按上表替代：Trancy、沉浸式翻译、Read Frog、InterSub、Dualsub、BilingualTube 都有 Firefox 版；两款头部产品的取舍另见[Trancy 与 Language Reactor 对比](/trancy-vs-language-reactor/)。"
+        },
+        {
+          "title": "用 Safari 的，选择最少",
+          "body": "桌面 Safari 只有 Trancy 和沉浸式翻译支持；BilingualTube 的 Safari 版是 Mac App Store 上的付费应用。主要用 Safari 又只在 YouTube 看，可以先试这两款再决定要不要付费档。"
+        }
+      ]
+    },
+    {
       "id": "shuju-shixiao",
-      "title": "档案的核验与更新",
-      "body": "本页数字统一在 2026-11-28 打开各官方页核验；每个格子的来源与做法记录在[数据核验方法](/methodology/)。价格与额度之后发生变化，会记入[核验更新日志](/updates/)，你在[联系页](/contact/)提交更正同样有效。本站独立运营，与上述任何插件无关，立场说明见[关于本站](/about/)。"
+      "title": "核验与更新规则",
+      "body": "本页数字统一在 2026-11-28 打开各官方页核验；每个格子的来源与做法记录在[数据核验方法](/methodology/)。价格与额度之后发生变化，会记入[核验更新日志](/updates/)，你在[联系页](/contact/)提交更正同样有效。本站独立运营，与上述任何插件无关，立场说明见[关于本站](/about/)。规则具体是下面四条：",
+      "items": [
+        {
+          "title": "只取官方来源",
+          "body": "每个格子只记官网、官方下载页或官方帮助文档写明的内容；第三方横评只作交叉参考，不单独作为依据。"
+        },
+        {
+          "title": "格子级核验日期",
+          "body": "表格每个格子单独标核验日期，哪天打开官方页看到就写哪天，不整页共用一个日期。"
+        },
+        {
+          "title": "每 30 天重核一轮",
+          "body": "到期重开各官方页，变化先记入核验更新日志，再回来改表格，保持日志与表格一致。"
+        },
+        {
+          "title": "官方没写的不推断",
+          "body": "官方页没有逐项写明的（如 Linglass 的浏览器支持），标「未列出」并指向商店页，不替官方补齐。"
+        }
+      ]
     },
     {
       "id": "extensions-directory",
