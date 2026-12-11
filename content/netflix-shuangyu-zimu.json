@@ -41,23 +41,23 @@
     {
       "id": "duibi-biao",
       "title": "8 款扩展对 Netflix 的支持对比",
-      "body": "表格与首页对比表用同一套数据结构：每个格子标支持状态，核验日期与来源链接跟首页对应格子同步更新，本页不另编数字；本页未单独核验的格子一律写「以官网为准」。想看某款的完整档案（平台覆盖、功能清单），到[扩展档案卡库](/kuozhan/)查。",
+      "body": "表格与首页对比表用同一套数据结构：每个格子标支持状态，核验日期与来源链接跟[首页对比表](/)对应格子同步更新，本页不另编数字；本页未单独核验的格子一律写「以官网为准」。想看某款的完整档案（平台覆盖、功能清单），到[扩展档案卡库](/kuozhan/)查。",
       "items": [
         {
           "title": "Language Reactor",
-          "body": "可用。核验日期与来源见首页对比表对应格子。"
+          "body": "可用。核验于 2026-11-28，来源见 [Language Reactor 的 Chrome 网上应用店页](https://chromewebstore.google.com/detail/language-reactor/hoombieeljmmljlkjmnheibnpciblicm)。"
         },
         {
           "title": "Trancy",
-          "body": "可用。核验日期与来源见首页对比表对应格子。"
+          "body": "可用。核验于 2026-11-28，来源见 [Trancy 官网定价页](https://www.trancy.org/pricing)。"
         },
         {
           "title": "InterSub",
-          "body": "可用。核验日期与来源见首页对比表对应格子。"
+          "body": "可用。核验于 2026-11-28，来源见 [Read Frog 的双语字幕扩展横评](https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions)。"
         },
         {
           "title": "Dualsub",
-          "body": "可用。核验日期与来源见首页对比表对应格子。"
+          "body": "可用。核验于 2026-11-28，来源见 [Dualsub 的官方更新记录](https://github.com/muzuiget/dualsub-support/blob/master/CHANGELOG.zh.md)。"
         },
         {
           "title": "Dual Captions",
@@ -69,7 +69,7 @@
         },
         {
           "title": "eJOY",
-          "body": "覆盖情况本页未核验，以官网为准。"
+          "body": "覆盖情况本页未核验。判断办法：到它的官网或商店页，在支持站点列表里搜 netflix.com，列了再装。"
         },
         {
           "title": "BilingualTube",

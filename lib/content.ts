@@ -79,6 +79,8 @@ export type PageSection = {
 export type PageContent = {
   title?: string;
   description?: string;
+  /** The page's own last-checked date, rendered as a visible <time> under the h1. */
+  dateModified?: string;
   eyebrow?: string;
   h1: string;
   heroText: string;
