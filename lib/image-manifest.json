@@ -57,31 +57,6 @@
       }
     ]
   },
-  "/images/diagram-dual-subtitles.svg": {
-    "width": 320,
-    "height": 180,
-    "variants": []
-  },
-  "/images/diagram-free-vs-paid.svg": {
-    "width": 320,
-    "height": 180,
-    "variants": []
-  },
-  "/images/diagram-install-steps.svg": {
-    "width": 320,
-    "height": 180,
-    "variants": []
-  },
-  "/images/diagram-platform-matrix.svg": {
-    "width": 320,
-    "height": 180,
-    "variants": []
-  },
-  "/images/diagram-price-ladder.svg": {
-    "width": 320,
-    "height": 180,
-    "variants": []
-  },
   "/images/diagram-quota-calendar.svg": {
     "width": 320,
     "height": 180,
