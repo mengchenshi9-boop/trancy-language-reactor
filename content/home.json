@@ -1,35 +1,27 @@
 {
   "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor：扩展对比与额度换算",
   "description": "双语字幕扩展怎么选：Trancy、Language Reactor、Read Frog、Linglass 的平台支持、免费额度与价格对比表，加一个额度换算器，每个格子带核验日期。",
-  "h1": "双语字幕 / 流媒体学习扩展选型（Trancy / Language Reactor）：对比表 + 额度换算",
-  "heroText": "想用 YouTube 或 Netflix 学外语？装一个双语字幕扩展就够。装哪款、买不买会员，看这张表：四款扩展的平台支持、免费额度与价格，每格带核验日期；换算器把额度折成你的使用成本。全站免费，无需注册。",
+  "h1": "双语字幕插件怎么选：对比表 + 额度换算",
+  "heroText": "想用 YouTube 或 Netflix 学外语？装一个双语字幕扩展就够。但装哪款、买不买会员，得先看清各家的免费额度和价格。本站把 Trancy、Language Reactor、Read Frog、Linglass 放到一张表里。每个格子标着核验日期，换算器再把额度折成你自己的使用成本。全站免费，不需要注册。",
   "ctas": [
     {
       "label": "算算我的成本",
       "href": "/#calculator",
-      "primary": true
+      "primary": true,
+      "action": "link"
     },
     {
       "label": "看 8 款扩展档案",
       "href": "/kuozhan/",
-      "primary": false
+      "primary": false,
+      "action": "link"
     }
   ],
   "sections": [
     {
       "id": "comparison-table",
       "title": "双语字幕扩展对比表",
-      "body": "这张表按三件事对比每款扩展：平台支持、免费额度、付费价格。价格一栏只写核验到的数字，没核到的直接写以官网为准，不猜；每个数字怎么读出、何时复核，见下面的「这些数字怎么来、何时复核」。",
-      "items": [
-        {
-          "title": "平台支持决定你能不能用",
-          "body": "只用 YouTube 学，几乎每款都能装。要在 Netflix 上开双语字幕，就得从 Trancy、Language Reactor、InterSub、Linglass 里挑。各款支持的完整平台清单见扩展档案库。"
-        },
-        {
-          "title": "免费额度差距最大的是 AI 功能",
-          "body": "基础双语字幕各家免费档都给。差别在点词翻译次数、AI 转写和 PDF 翻译页数：Linglass 免费档每天限 15 词，Trancy 免费档收藏上限 100 词、PDF 每月 50 页。"
-        }
-      ],
+      "body": "这张表按三件事对比每款扩展：平台支持、免费额度、付费价格。全部数字在核验日期当天从官方页面读出。价格一栏只写核验到的数字，没核到的直接写以官网为准，不猜。",
       "table": {
         "caption": "双语字幕扩展平台支持、免费额度与付费价格（2026-11-28 核验）",
         "columns": [
@@ -78,7 +70,7 @@
               "Linglass",
               "YouTube、Netflix、Disney+、Prime Video 等 9 个平台，另有手机 App",
               "双语字幕与闪卡免费；点词翻译每天 15 词",
-              "Premium 7.99 美元/月，或年付 59.99 美元",
+              "Premium 7.99 美元/月，或按年付折算 2.92 美元/月",
               "2026-11-28"
             ],
             "status": "working",
@@ -103,7 +95,7 @@
               "ev_031"
             ],
             "observedAt": "2026-11-28",
-            "sourceUrl": "https://readfrog.ai/"
+            "sourceUrl": "https://readfrog.ai"
           },
           {
             "cells": [
@@ -154,8 +146,26 @@
             "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
           }
         ],
-        "lastCheckedAt": null
-      }
+        "lastCheckedAt": "2026-11-28"
+      },
+      "items": [
+        {
+          "title": "平台支持决定你能不能用",
+          "body": "只用 YouTube 学，几乎每款都能装。要在 Netflix 上开双语字幕，就得从 Trancy、Language Reactor、InterSub、Linglass 里挑。各款支持的完整平台清单见扩展档案库。"
+        },
+        {
+          "title": "免费额度差距最大的是 AI 功能",
+          "body": "基础双语字幕各家免费档都给。差别在点词翻译次数、AI 转写和 PDF 翻译页数：Linglass 免费档每天限 15 词，Trancy 免费档收藏上限 100 词、PDF 每月 50 页。"
+        },
+        {
+          "title": "付费价格只有核过的才写数字",
+          "body": "Linglass 7.99 美元/月是官网当日实抓。Trancy 定价页的价格数字由脚本渲染，无脚本状态显示 0，所以这格不写数字。Language Reactor 的 Pro 售价同样未核到。"
+        },
+        {
+          "title": "每格带日期，过期就重核",
+          "body": "价格和额度是最容易变的数据。本站每 30 天重核一轮，重核结果记进更新日志。旧数字直接替换，而不是和核验声明并排放着。"
+        }
+      ]
     },
     {
       "id": "calculator",
@@ -164,14 +174,14 @@
       "steps": [
         {
           "title": "算出付费档月成本",
-          "body": "对先撞墙的那款，用已核验的价格算出补足缺口时每月真实要花的钱；价格未核验的档位明确标出无法折算。换算口径详见[数据核验方法](/methodology/)；想直接看结论，[插件推荐](/tuijian/)按用途给出了三种典型学习者的选法。"
+          "body": "对先撞墙的那款，用已核验的价格算出补足缺口时每月真实要花的钱。价格未核验的档位明确标出无法折算。想直接看结论，[插件推荐](/tuijian/)按用途给出了三种典型学习者的选法；只想在两款里定一个的，看 [Trancy 与 Language Reactor 的对比](/trancy-vs-language-reactor/)。"
         }
       ]
     },
     {
       "id": "how-we-verify",
       "title": "这些数字怎么来、何时复核",
-      "body": "本站是站长独立运营的选型参考站，不开发扩展、不卖会员，与表里任何一款产品都没有合作关系。每个可变数字都在核验日期当天从产品自己的官方页面读出，读法记在[数据核验方法](/methodology/)页。",
+      "body": "本站是站长独立运营的选型参考站，不开发扩展、不卖会员，与表里任何一款产品都没有合作关系。每个可变数字在核验日期当天从产品自己的官方页面读出。读法记在数据核验方法页。",
       "items": [
         {
           "title": "30 天一轮",
@@ -185,35 +195,39 @@
           "title": "第三方扩展的平台条款如实转述",
           "body": "在 Netflix 等平台使用第三方双语字幕扩展属于非官方方式，各平台条款的态度不同。本站只如实转述、不教任何绕过限制的做法，站内也不存放受保护内容。"
         }
-      ],
-      "image": {
-        "src": "/images/diagram-verify-loop.svg",
-        "alt": "核验与复核循环的示意",
-        "caption": "核验循环：读官方页面 → 标注读日期 → 变化记进更新日志。"
-      }
+      ]
     },
     {
       "id": "faq",
       "title": "常见问题",
-      "body": "表里和换算器没直接回答的问题在这里说清；核验流程详见[数据核验方法](/methodology/)。"
+      "body": "表里和换算器没直接回答的问题，在这里一次说清。",
+      "items": []
     }
   ],
   "faq": [
     {
       "question": "Netflix 双语字幕怎么开？",
-      "answer": "装好支持 Netflix 的扩展（Trancy、Language Reactor、InterSub 都支持），播放页会出现第二行字幕。安装步骤与 YouTube 一致，先照 [YouTube 双语字幕教程](/youtube-shuangyu-zimu/)走一遍，再用对比表确认扩展支持 Netflix。"
+      "answer": "Netflix 的双语字幕要靠浏览器扩展打开。装好 Trancy、Language Reactor 或 InterSub 这类支持 Netflix 的扩展后，播放页会出现第二行字幕。安装步骤与 YouTube 一致，先照 [YouTube 双语字幕教程](/youtube-shuangyu-zimu/)走一遍，再用对比表确认你选的扩展支持 Netflix。"
     },
     {
       "question": "免费额度用完了怎么办？",
-      "answer": "先看用完的是哪一项：基础双语字幕各家免费档都不限量，先撞墙的通常是点词翻译、AI 转写或 PDF 页数。用换算器找出先超的是哪款的额度，再按已核验价格算补足缺口的每月成本。"
+      "answer": "先看用完的是哪一项：基础双语字幕在几款主流扩展的免费档都是不限量的。先撞墙的通常是点词翻译次数、AI 转写或 PDF 页数。用换算器找出你的使用量先超出哪款的额度，再按那一款的已核验价格算补足缺口要花多少钱。多数时候换一款免费档更宽的扩展比直接付费划算。"
     },
     {
       "question": "为什么 Trancy 的价格写以官网为准？",
       "answer": "2026-11-28 抓取 Trancy 官方定价页时，页面上的美元数字由脚本渲染，无脚本状态下显示为 0。也就是说当天的抓取读不到真实售价。本站只写核验到的数字，所以这格留白并请你以官网为准。下一轮重核核到后会直接填上。"
     },
     {
+      "question": "数据多久核验一次？",
+      "answer": "价格、额度这类易变数据每 30 天重核一轮。每次重核的日期标在表格最后一列，变化记进[核验更新日志](/updates/)，读法说明见[数据核验方法](/methodology/)。如果你发现某个格子过期了，欢迎通过联系页告诉我，我会优先复核。"
+    },
+    {
+      "question": "这个站和 Trancy、Language Reactor 是什么关系？",
+      "answer": "没有任何关系。本站是站长独立运营的选型参考站，不开发扩展，也不接受这些产品的赞助。表格立场中立，收入模式是广告位且排在核验之后，不存在因合作而偏袒某一款的情况。"
+    },
+    {
       "question": "只会用 YouTube，还需要看价格吗？",
-      "answer": "多数情况不用。只用 YouTube 且不需要 AI 转写，免费双语字幕基本够用；需要 AI 转写、PDF 翻译或撞上收藏上限时，价格才成为选型因素。"
+      "answer": "多数情况不用。只用 YouTube 学且不需要 AI 转写的话，几款扩展的免费双语字幕基本都够用，按扩展档案里的平台支持和功能挑顺手的即可。只有当你需要 AI 转写、PDF 翻译或撞上收藏上限时，价格才成为选型因素。"
     }
   ],
   "schema": {
