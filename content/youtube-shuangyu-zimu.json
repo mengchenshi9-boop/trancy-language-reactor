@@ -1,6 +1,6 @@
 {
-  "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor：YouTube 双语字幕怎么开",
-  "description": "YouTube 双语字幕怎么开：浏览器扩展安装四步走，五款常用扩展的平台支持对比，以及字幕不出现、不翻译时的排查办法。",
+  "title": "YouTube 双语字幕怎么开：4 步装好与设置检查",
+  "description": "在 YouTube 开双语字幕的完整步骤：官方商店安装、开启双语显示、翻译语言设中文，字幕不显示或只出原文的排查办法。",
   "h1": "YouTube 双语字幕教程：安装步骤与排查",
   "heroText": "想在看 YouTube 视频时同时显示原文字幕和中文翻译，装一个浏览器扩展就能做到：先选一款支持 YouTube 的双语字幕插件，在 Chrome 应用商店或扩展官网安装，再打开视频点一次开关。整个安装不超过五分钟，本文按步骤带你走完，并给出五款常用扩展在 YouTube 上的支持情况和常见故障的排查办法。",
   "ctas": [
@@ -23,7 +23,7 @@
       "steps": [
         {
           "title": "选一款支持 YouTube 的扩展",
-          "body": "不是每款双语字幕插件都覆盖 YouTube。Language Reactor、Trancy、InterSub、Dualsub、BilingualTube 这五款都支持；其余候选先到[双语字幕插件对比表](/)确认覆盖你常看的平台，再往下装。主要在 Netflix 上看剧的话，装法和支持矩阵都和 YouTube 不同，直接看 [Netflix 双语字幕怎么开](/netflix-shuangyu-zimu/)。"
+          "body": "不是每款双语字幕插件都覆盖 YouTube。Language Reactor、Trancy、InterSub、Dualsub、BilingualTube 这五款都支持；其余候选先到[双语字幕插件对比表](/)确认覆盖你常看的平台，再往下装。主要在 Netflix 上看剧的话，装法和支持矩阵都和 YouTube 不同，直接看 [netflix 双语字幕怎么开](/netflix-shuangyu-zimu/)。"
         },
         {
           "title": "从应用商店安装",
