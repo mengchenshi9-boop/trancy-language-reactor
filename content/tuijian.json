@@ -126,7 +126,7 @@
     {
       "id": "how-to-choose",
       "title": "三步筛选：平台、预算、学习功能",
-      "body": "五款都试一遍不现实，按这三步筛，通常两步内就能锁定一款。每一步都只用一个判断标准，避免装完又卸。",
+      "body": "五款都试一遍不现实，按这三步筛，通常两步内就能锁定一款。每一步都只用一个判断标准，避免装完又卸。预算敏感、想先用双语字幕插件免费档的，直接看[首页对比表](/)里的免费额度对比，不用逐个装来试。",
       "steps": [
         {
           "title": "第一步：按平台收窄到两三款",
@@ -205,6 +205,14 @@
     {
       "question": "这份推荐清单多久更新一次？",
       "answer": "价格与平台支持在每次核验后更新，最近一次是 2026-11-28。每次改了哪个格子、改成了什么，[核验更新日志](/updates/)逐条记录；核验的口径和判断规则见[数据核验方法](/methodology/)。发现某项数字过期，可通过[联系页](/contact/)提交更正。"
+    },
+    {
+      "question": "双语字幕插件哪个好？",
+      "answer": "没有唯一答案，按平台定：只看 YouTube 用 Language Reactor，看 Netflix 首选 Trancy 或 Language Reactor，多平台换着看选 Linglass；理由与完整筛选见[本页三步筛选节](/tuijian/#how-to-choose)。"
+    },
+    {
+      "question": "看美剧学英语用什么扩展？",
+      "answer": "看美剧主要在 Netflix：装 Trancy 或 Language Reactor 开双语字幕，逐词点查加生词本；只用 YouTube 看美剧视频的，Language Reactor 或轻量 Dualsub 就够，对应用法见[本页场景小节](/tuijian/#scenarios)，两款 Netflix 主力的逐项对比见 [Trancy vs Language Reactor 页](/trancy-vs-language-reactor/)。"
     },
     {
       "question": "装了插件但字幕不显示，是插件选错了吗？",
