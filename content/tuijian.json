@@ -2,7 +2,7 @@
   "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor：双语字幕插件推荐",
   "description": "不知道双语字幕插件该装哪款？按平台、预算和用法给出推荐：YouTube 选 Language Reactor 或 InterSub，Netflix 对比 Trancy 与 Linglass，免费额度与支持平台于 2026-11-28 逐项核验。",
   "h1": "双语字幕插件推荐：按你的用法选",
-  "heroText": "想边看剧边学语言，先确认你主要看哪个平台：只看 YouTube，装 [Language Reactor](https://www.languagereactor.com) 或 InterSub 就够用；要看 Netflix，Trancy、Language Reactor、InterSub 都支持；还要看 Disney+、爱奇艺、Viki 等平台，[Linglass](https://linglass.com) 覆盖最广。定下候选后，用[首页的对比表和额度换算](/)确认免费额度是否够你的用量。下面按平台、预算、学习功能三步给出完整推荐。",
+  "heroText": "想边看剧边学语言，先确认你主要看哪个平台：只看 YouTube，装 [Language Reactor](https://www.languagereactor.com) 或 InterSub 就够用；要看 Netflix，Trancy、Language Reactor、InterSub 都支持；还要看 Disney+、爱奇艺、Viki 等平台，[Linglass](https://linglass.com) 覆盖最广。定下候选后，用[首页的对比表和额度换算](/)确认免费额度是否够你的用量。下面按平台、预算、学习功能三步给出完整推荐。 下面先按用法给出结论，再按浏览器、免费试用和译文清晰度逐项展开。",
   "ctas": [
     {
       "label": "查看对比表和额度换算",
@@ -16,6 +16,118 @@
     }
   ],
   "sections": [
+    {
+      "id": "conclusion",
+      "title": "先给结论：三类用法三条推荐",
+      "body": "不想逐款比较十几款扩展的话，直接按用法对号入座：下面三条推荐各对应一类读者。决定体验的三个差别——浏览器支持、免费试用口径、字幕样式自定义——在后面三节逐项展开；每条的逐款细节都收在[扩展档案库](/kuozhan/)，本页只给结论。",
+      "items": [
+        {
+          "title": "用法一：只在 YouTube 学语言",
+          "body": "推荐 Language Reactor：逐词点查、句子重读和生词本在 YouTube 上最成熟；只要字幕对照、不要学习面板的，轻量的 Dualsub 或 BilingualTube 就够。装好之后按 [YouTube 双语字幕教程](/youtube-shuangyu-zimu/)开启。"
+        },
+        {
+          "title": "用法二：以 Netflix 追剧为主",
+          "body": "推荐 Trancy 或 Language Reactor，两款都完整支持 Netflix（2026-11-28 核验）；两款在 AI 额度与学习功能上的取舍见 [Trancy vs Language Reactor 页](/trancy-vs-language-reactor/)，想先用 Trancy 免费档过渡的看 [Trancy 免费额度](/trancy-mianfei-edu/)。"
+        },
+        {
+          "title": "用法三：多平台会员、平台常换",
+          "body": "推荐 Linglass：YouTube、Netflix 到爱奇艺、Viki 一款全包，还带手机应用。哪几款支持哪几个平台，逐格核对在下面的核验表和[档案库平台支持表](/kuozhan/#card-list)。"
+        }
+      ],
+      "image": {
+        "src": "/images/diagram-dual-subtitles.svg",
+        "alt": "双语字幕示意：视频画面上同时显示原文与译文两行字幕",
+        "caption": "三类用法最后都是同一件事：播放器里出现一行原文、一行译文。"
+      }
+    },
+    {
+      "id": "liulanqi",
+      "title": "Edge、Firefox 用户该装哪款",
+      "body": "双语字幕插件对浏览器的支持每款不同，装完才发现不支持是最常见的坑：Language Reactor 只有桌面版 Chrome，[Linglass](https://linglass.com) 则连 Edge、Firefox、Brave、Opera 都覆盖，是覆盖最广的一款（2026-11-28 读官网；逐款核对见[档案库浏览器支持表](/kuozhan/#liulanqi-zhichi)）。",
+      "steps": [
+        {
+          "title": "用 Edge 或 Firefox 的",
+          "body": "直接装 Linglass，它对这两款浏览器覆盖最广，装好即用。"
+        },
+        {
+          "title": "认定 Language Reactor 学习面板的",
+          "body": "装桌面版 Chrome 再装扩展；浏览器换不动、又必须留在 Edge 或 Firefox 的，回到结论里的 Linglass。"
+        }
+      ]
+    },
+    {
+      "id": "mianfei",
+      "title": "只想长期免费用的怎么避开 14 天试用",
+      "body": "InterSub 把「免费」放在最显眼的位置，但每个新账号送的是 14 天 Premium 试用，到期回落到限额免费档——双语字幕仍免费，AI 字幕翻译转付费（核验于 2026-12-08，逐条口径见[档案库的试用核对](/kuozhan/#intersub-shiyong)）。想长期免费，就把候选限定在免费档能一直用的两款上。",
+      "steps": [
+        {
+          "title": "长期免费的两款",
+          "body": "Read Frog 和 Linglass 的免费档都能一直用，按你的平台二选一；各自额度够不够，用[首页的额度换算](/)折成同一单位再比。"
+        },
+        {
+          "title": "想试 InterSub 的",
+          "body": "按 14 天试用来规划：试用里开着的 AI 字幕翻译到期会收走，之后按免费档的每月查词限额用，别把试用期体验当成永久体验。"
+        }
+      ]
+    },
+    {
+      "id": "qingxidu",
+      "title": "在意译文清晰度的怎么选",
+      "body": "译文清不清楚，一半取决于字幕样式能不能按你的习惯调：字号、双行上下排还是并排、译文怎么高亮。这些自定义项每款都不一样——有的免费档只用机翻、可以自选翻译服务，有的大模型译文要付费档才开——档案库给每款单独记了「字幕处理方式」（[扩展档案库](/kuozhan/#extensions-directory)），选之前对照你在意的那几项核对。",
+      "items": [
+        {
+          "title": "逐词精学为主的",
+          "body": "选学习面板最完整的 Language Reactor：点词、重读、生词本一条龙，字幕样式围绕学习设计。"
+        },
+        {
+          "title": "整句对照、想自己调样式的",
+          "body": "先看档案表的「字幕处理方式」一列再定：免费档用哪个翻译服务、大模型译文是否要付费，逐款都标了，比听宣传语可靠。"
+        }
+      ]
+    },
+    {
+      "id": "hedui-biao",
+      "title": "每条推荐附档案核验表",
+      "body": "上面每条推荐都对着这张核验表核对过；各款的具体数字——价格、额度、逐格平台支持——只在[扩展档案库](/kuozhan/)里记录，本页不重复，只标每条结论核对的是哪几格。",
+      "table": {
+        "caption": "三条推荐 × 档案核验记录",
+        "columns": [
+          "推荐",
+          "核对过的档案项",
+          "档案位置"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "用法一：Language Reactor（轻量替代 Dualsub / BilingualTube）",
+              "平台支持、字幕处理方式",
+              "扩展档案库「8 款双语字幕扩展档案」"
+            ],
+            "status": "working",
+            "recordKey": "language-reactor"
+          },
+          {
+            "cells": [
+              "用法二：Trancy / Language Reactor",
+              "Netflix 支持、AI 额度与试用口径",
+              "扩展档案库「InterSub 的免费版实为 14 天试用」"
+            ],
+            "status": "working",
+            "recordKey": "trancy"
+          },
+          {
+            "cells": [
+              "用法三：Linglass",
+              "浏览器覆盖、手机应用",
+              "扩展档案库「浏览器支持逐款核对」"
+            ],
+            "status": "working",
+            "recordKey": "linglass"
+          }
+        ],
+        "lastCheckedAt": "2026-11-28"
+      }
+    },
     {
       "id": "candidate-list",
       "title": "推荐清单：五款扩展先看支持平台",
@@ -182,11 +294,6 @@
         "alt": "播放器里一行原文一行译文的双语字幕示意",
         "caption": "五种场景最后都是同一件事：播放器里出现一行原文、一行译文。"
       }
-    },
-    {
-      "id": "faq",
-      "title": "推荐清单常见问题",
-      "body": "下面是本页没展开、但选型时会卡住的问题。价格与额度数字均以 2026-11-28 核验为准。"
     }
   ],
   "faq": [
