@@ -17,12 +17,24 @@ function flushWith(send: (payload: string) => boolean | void) {
   if (!queue.length) return;
   const batch = queue;
   queue = [];
-  const payload = JSON.stringify({ events: batch });
-  try {
-    const sent = send(payload);
-    if (sent === false) queue = batch.concat(queue);
-  } catch {
-    queue = batch.concat(queue);
+  // One POST per event, single-object shape: the route stores one row per
+  // { name, ... } body, and the measurement kit's own-report dedupe
+  // (lib/shipsite-events.ts noteOwnReport) parses the same body — a
+  // { events: [...] } batch lands as one unnamed row (the live bug: 176 ""
+  // rows) and hides the site's reports from the kit, so every step the kit
+  // also sees (a[download] exports) would count twice.
+  for (let i = 0; i < batch.length; i += 1) {
+    let sent: boolean | void;
+    try {
+      sent = send(JSON.stringify(batch[i]));
+    } catch {
+      queue = batch.slice(i).concat(queue);
+      return;
+    }
+    if (sent === false) {
+      queue = batch.slice(i + 1).concat(queue);
+      return;
+    }
   }
 }
 
