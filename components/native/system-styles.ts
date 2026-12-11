@@ -179,7 +179,7 @@ export const systemStyles: string = `
 @media(max-width:1099px){.ss-edgeband{display:none}}
 
 /* ---------- closing ---------- */
-.ss-closing{background:var(--surface);border-radius:var(--radius-card);padding:28px;display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.ss-closing{display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap}
 
 /* ---------- footer ---------- */
 .ss-footer{background:var(--text);color:#fff;margin-top:40px}
