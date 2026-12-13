@@ -11,7 +11,32 @@ type EventProps = Record<string, unknown>;
 const ENDPOINT = "/api/_site/events";
 
 let queue: { name: string; props: EventProps; path: string; ts: number }[] = [];
-let timer: ReturnType<typeof setTimeout> | null = null;
+let unloading = false;
+
+function fetchSend(payload: string): boolean {
+  try {
+    fetch(ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: payload,
+      keepalive: true,
+      credentials: "same-origin",
+    }).catch(() => {
+      /* a lost event is never the visitor's problem */
+    });
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+function beaconSend(payload: string): boolean {
+  try {
+    return navigator.sendBeacon(ENDPOINT, new Blob([payload], { type: "application/json" }));
+  } catch {
+    return false;
+  }
+}
 
 function flushWith(send: (payload: string) => boolean | void) {
   if (!queue.length) return;
@@ -38,25 +63,6 @@ function flushWith(send: (payload: string) => boolean | void) {
   }
 }
 
-function scheduleFlush() {
-  if (timer != null) return;
-  timer = setTimeout(() => {
-    timer = null;
-    flushWith((payload) => {
-      fetch(ENDPOINT, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: payload,
-        keepalive: true,
-        credentials: "same-origin",
-      }).catch(() => {
-        /* a lost event is never the visitor's problem */
-      });
-    });
-  }, 400);
-  if (typeof timer === "object" && timer && "unref" in timer) (timer as { unref: () => void }).unref?.();
-}
-
 function currentPath(): string {
   try {
     return window.location.pathname;
@@ -65,10 +71,19 @@ function currentPath(): string {
   }
 }
 
-function enqueue(name: string, props?: EventProps) {
+// Every event goes out the moment it happens — a page the visitor closes
+// right after (a download click, a tab shut at the result) must not wait on
+// a debounce timer that never fires. During unload a keepalive fetch can be
+// dropped, so the same body goes by sendBeacon instead.
+function enqueue(name: string, props?: EventProps, path?: string) {
   if (typeof window === "undefined") return;
-  queue.push({ name, props: props ?? {}, path: currentPath(), ts: Date.now() });
-  scheduleFlush();
+  const event = { name, props: props ?? {}, path: path ?? currentPath(), ts: Date.now() };
+  if (unloading) {
+    queue = queue.concat([event]);
+    flushWith(beaconSend);
+  } else {
+    fetchSend(JSON.stringify(event));
+  }
 }
 
 /** Report one site event: a visit, a tool stage, a download, an error. */
@@ -89,15 +104,49 @@ export function trackEventOnce(key: string, name: string, props?: EventProps) {
   enqueue(name, props);
 }
 
-// A page that unloads mid-wait still delivers its queued events.
+// A page that unloads mid-wait still delivers its queued events. The
+// capture listener runs before any component's own pagehide handler, so a
+// "leave" job enqueued during unload still goes by beacon.
 if (typeof window !== "undefined") {
-  window.addEventListener("pagehide", () => {
-    flushWith((payload) => {
-      try {
-        return navigator.sendBeacon(ENDPOINT, new Blob([payload], { type: "application/json" }));
-      } catch {
-        return false;
-      }
-    });
-  });
+  window.addEventListener(
+    "pagehide",
+    () => {
+      unloading = true;
+      flushWith(beaconSend);
+    },
+    true,
+  );
+}
+
+// The visit itself, reported by the site's own pipeline: a page_view whose
+// props carry entrance: true on the first view of the tab (an external or
+// direct arrival that is not a reload), like the measurement kit's pageView
+// does — but unmarked, so it counts as a real visit. Sent at the moment the
+// view happens, inside the kit's own-report window, so the kit drops its
+// duplicate and a visit is never counted twice.
+let pageViews = 0;
+
+export function reportPageView(pathname?: string) {
+  if (typeof window === "undefined") return;
+  pageViews += 1;
+  const props: EventProps = {};
+  let host = "";
+  try {
+    host = window.document?.referrer ? new URL(window.document.referrer).hostname : "";
+  } catch {
+    host = "";
+  }
+  let navType = "";
+  try {
+    navType = (window.performance?.getEntriesByType?.("navigation")?.[0] as { type?: string } | undefined)?.type ?? "";
+  } catch {
+    navType = "";
+  }
+  if (pageViews === 1 && host !== window.location.hostname && navType !== "reload") {
+    props.entrance = true;
+    if (host) props.referrer = host;
+    const utm = new URLSearchParams(window.location.search).get("utm_source");
+    if (utm && /^[A-Za-z0-9][A-Za-z0-9._-]{0,79}$/.test(utm)) props.utm_source = utm.toLowerCase();
+  }
+  enqueue("page_view", props, pathname);
 }
