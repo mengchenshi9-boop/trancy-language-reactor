@@ -10,6 +10,12 @@
 .ss-h3{font-size:18px;margin:0 0 6px}
 .ss-lede{font-size:18px;color:var(--ink-soft);max-width:880px;margin:0 0 20px;text-wrap:balance}
 .ss-body{max-width:75ch;margin:0 0 12px}
+/* frame.css lays .ss-body out as a grid with a group gap, so an Inline body
+   that carries a markdown link splits into one row per text run and its lines
+   drift apart (post-launch ver_fc4bbeb6-ca1: 2 blocks at 3.3× line height).
+   A body paragraph is one paragraph: normal flow, whatever its inline markup.
+   The extra element keeps this ahead of the platform sheet's .ss-body rule. */
+p.ss-body{display:block}
 .ss-small{font-size:13px;color:var(--ink-soft)}
 .ss-secgap{margin-top:28px}
 /* One reading measure, centred in the container when nothing sits beside it */
