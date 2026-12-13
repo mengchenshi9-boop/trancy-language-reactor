@@ -187,8 +187,8 @@
     {
       "path": "/updates/",
       "contentKey": "updates",
-      "title": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor：核验更新日志",
-      "description": "双语字幕扩展的价格与额度会变。这里是本站的核验更新日志：每次复核了哪些官方页面、读到了什么变化，全部标明读取日期。",
+      "title": "数据更新日志：Trancy 与 Language Reactor 价格与额度核验",
+      "description": "双语字幕插件选型数据的核验更新记录：Trancy 与 Language Reactor 的价格、免费额度、平台支持每次核验的变更，逐条标注核验日期与来源。",
       "index": true,
       "canonical": "/updates/",
       "navLabel": "核验更新日志",
@@ -210,7 +210,7 @@
       "copyContractRef": "copy:a7f7a20ab92a25e60313fc0d3564ba9956d950b6991b6ec626c5e461f677610c",
       "verdict": "not_applicable",
       "publicExposure": true,
-      "lastModified": "2026-12-08"
+      "lastModified": "2026-12-13"
     },
     {
       "path": "/about/",
