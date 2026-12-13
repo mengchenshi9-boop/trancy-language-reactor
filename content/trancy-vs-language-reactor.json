@@ -238,6 +238,18 @@
   ],
   "faq": [
     {
+      "question": "无字幕视频的额度怎么算？",
+      "answer": "两家对没有字幕的视频都按「转写」计额度，不按字幕翻译计。Trancy 的 AI 字幕转写按天计：Premium 每天 40 个视频，Premium + Advanced AI 档每天 60 个；Language Reactor 的语音识别绑定 Pro 订阅，同样只对 Netflix 和 YouTube 生效。免费档两家都不能转写。"
+    },
+    {
+      "question": "浏览器支持的边界在哪？",
+      "answer": "Trancy 覆盖桌面版 Chrome、Edge、Firefox、Safari；Language Reactor 只有桌面版 Chrome。两款都是浏览器插件，手机和平板上都装不了，移动端只有 Trancy 另有 App。"
+    },
+    {
+      "question": "怎么快速算出自己该选哪一档？",
+      "answer": "按你的片源数量和用法，用[首页的额度换算器](/)输入每周看几个视频、要不要转写，直接算出对应的档位和月费，不用自己对着对比表逐行核。"
+    },
+    {
       "question": "手机或平板上能用这两款插件吗？",
       "answer": "浏览器插件只能装在电脑浏览器里，两款都一样。Trancy 另有手机应用，官方说明一个会员可在浏览器插件、手机应用和 Trancy Air 之间通用；Language Reactor 的视频双语字幕只在桌面版 Chrome 上提供。在手机上 Netflix 不提供原生双语字幕选项。"
     },
@@ -252,10 +264,6 @@
     {
       "question": "付费后可以取消或退款吗？",
       "answer": "两款都按订阅制收费：Trancy 付费档官方标注 3 天免费试用、可随时取消；Language Reactor 的 Pro 也可免费试用。取消后的退款细则以各自官网的支付条款为准，本站是独立对比站，不代为办理退款。"
-    },
-    {
-      "question": "价格信息多久核验一次？",
-      "answer": "本页表格核验于 2026-11-28，来源是 Trancy 官方定价页和 Language Reactor 官网，另以两篇 2026 年 12 月的第三方横评作交叉参考。价格或额度变动后，我们会在核验更新日志里记录变化，再同步改这张表。"
     }
   ],
   "schema": {
