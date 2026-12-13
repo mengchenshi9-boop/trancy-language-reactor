@@ -1,9 +1,9 @@
 {
   "title": "YouTube 双语字幕怎么开？插件设置步骤与排障",
-  "dateModified": "2026-11-28",
-  "description": "YouTube 视频没有双语字幕时怎么打开：插件怎么选、设置步骤、字幕不显示的排查清单，要点标注核验日期。",
-  "h1": "YouTube 双语字幕教程：安装步骤与排查",
-  "heroText": "想在看 YouTube 视频时同时显示原文字幕和中文翻译，装一个浏览器扩展就能做到：先选一款支持 YouTube 的双语字幕插件，在 Chrome 应用商店或扩展官网安装，再打开视频点一次开关。整个安装不超过五分钟，本文按步骤带你走完，并给出五款常用扩展在 YouTube 上的支持情况和常见故障的排查办法。",
+  "dateModified": "2026-12-13",
+  "description": "YouTube 视频没有双语字幕时怎么打开：先确认视频有可用字幕，四步装好双语字幕扩展，7 款插件对 YouTube 的支持对比（带核验日期），字幕不出、只出原文、翻译失真的排查清单，以及手机 App 与 Edge 的边界。",
+  "h1": "YouTube 双语字幕怎么开：浏览器扩展安装步骤与排查",
+  "heroText": "想在看 YouTube 视频时同时显示原文字幕和中文翻译，装一个浏览器扩展就能做到。但不是装上就完事：先确认视频有可用的字幕（自动字幕失真是最常见的坑），再选一款支持 YouTube 的扩展安装，字幕不出或译文不对时按本页清单排查。免费额度够不够，用首页的额度换算器按你自己的用量折算。",
   "ctas": [
     {
       "label": "回首页用额度换算",
@@ -18,56 +18,254 @@
   ],
   "sections": [
     {
-      "id": "steps-install",
-      "title": "四步装好双语字幕",
-      "body": "下面以 Chrome 或 Edge 浏览器为例，步骤本身通用，换一款扩展只是入口不同。",
-      "steps": [
+      "id": "zimu-queren",
+      "title": "先确认视频有可用字幕：自动字幕失真的坑",
+      "body": "双语字幕的第一行是原文字幕，扩展只是把它翻成第二行。原文字幕的质量直接决定译文质量，装扩展之前先花十秒确认视频有像样的字幕。",
+      "items": [
         {
-          "title": "选一款支持 YouTube 的扩展",
-          "body": "不是每款双语字幕插件都覆盖 YouTube。Language Reactor、Trancy、InterSub、Dualsub、BilingualTube 这五款都支持；其余候选先到[双语字幕插件对比表](/)确认覆盖你常看的平台，再往下装。主要在 Netflix 上看剧的话，装法和支持矩阵都和 YouTube 不同，直接看 [netflix 双语字幕怎么开](/netflix-shuangyu-zimu/)。"
+          "title": "点播放器右下角的 CC 图标",
+          "body": "播放器右下角有 CC 且点开有字幕，扩展才有翻译底稿。视频上传者没有提供任何字幕轨时，多数扩展无从翻译。"
         },
         {
-          "title": "从应用商店安装",
-          "body": "打开 Chrome 网上应用店（Edge 用加载项商店），搜索扩展名称，点「添加至 Chrome / Edge」并确认。只从官方商店或扩展官网安装，不要下载来路不明的安装包。"
+          "title": "优先选创作者上传的字幕",
+          "body": "手动字幕经过人工校对，错字少、断句准。把手动字幕当原文底的扩展，译文最稳。"
         },
         {
-          "title": "打开视频页并开启双语字幕",
-          "body": "装好后刷新 YouTube，播放任意带字幕的视频。扩展图标会出现在播放器下方或地址栏，点一下即可开启双语字幕；部分扩展需要在图标菜单里先点「启用」。"
+          "title": "自动字幕失真的坑",
+          "body": "CC 里标「自动生成」的字幕由语音识别产生：专有名词、口音、快语速、背景音乐都会造成错字漏词。扩展拿这份错底稿去翻，译文跟着失真——这不是扩展坏了。判断办法：换一个带手动字幕的视频再试，译文立刻变准就是底稿的问题。"
         },
         {
-          "title": "设置学习语言与翻译语言",
-          "body": "在扩展的设置里把翻译语言选成中文。之后字幕会一行原文一行译文；想调字号或字幕位置，也在同一处设置。"
+          "title": "实在没有字幕的视频",
+          "body": "部分扩展提供 AI 转写（如 Trancy），直接从音频生成文字。转写准确率首先取决于视频本身的音频：清晰人声效果好，嘈杂环境差。各款转写功能与额度见下方对比表和[扩展档案库](/kuozhan/)。"
         }
       ]
     },
     {
+      "id": "steps-install",
+      "title": "四步装好双语字幕（含语言设置配合）",
+      "body": "下面以 Chrome 或 Edge 浏览器为例，步骤本身通用，换一款扩展只是入口不同。",
+      "steps": [
+        {
+          "title": "选一款支持 YouTube 的扩展",
+          "body": "Language Reactor、Trancy、InterSub、Dualsub、BilingualTube 五款都支持，详见下面对比表。主要在 Netflix 看剧的装法不同，看 [netflix 双语字幕怎么开](/netflix-shuangyu-zimu/)。"
+        },
+        {
+          "title": "从官方商店安装",
+          "body": "打开 Chrome 网上应用店（Edge 用加载项商店），搜索扩展名称，点「添加至 Chrome / Edge」并确认。只从官方商店或扩展官网安装，不装来路不明的安装包。"
+        },
+        {
+          "title": "打开视频页并开启双语字幕",
+          "body": "装好后刷新 YouTube，播放一个带字幕的视频。扩展图标出现在播放器下方或地址栏，点一下即可开启双语字幕；部分扩展要先在图标菜单里点「启用」。"
+        },
+        {
+          "title": "语言设置配合",
+          "body": "两处要配合：YouTube 的 CC 选视频原语言，扩展设置里把翻译语言选中文；字号与字幕位置在同一处扩展设置里调。"
+        }
+      ]
+    },
+    {
+      "id": "youtube-duibi",
+      "title": "扩展对 YouTube 的支持差异与核验日期",
+      "body": "下面的表与[首页对比表](/)是同一套数据、同一个核验日期，本页不另编数字；官方页面读不出的格子写「以官网为准」。只用 YouTube 学，几乎每款都能装；要顺带覆盖 Netflix、Disney+ 等其他平台时差异就大了，逐格看支持列。",
+      "table": {
+        "caption": "7 款双语字幕扩展：平台支持、免费额度与付费价格（2026-11-28 核验）",
+        "columns": [
+          "扩展",
+          "平台支持",
+          "免费额度",
+          "付费价格",
+          "核验日期"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Trancy",
+              "YouTube、Netflix、Disney+ 等",
+              "双语字幕与划词翻译不限量；收藏上限 100 词 / 50 句；PDF 双语翻译 50 页/月",
+              "三档会员，带 3 天免费试用；具体售价以官网为准",
+              "2026-11-28"
+            ],
+            "status": "working",
+            "recordKey": "trancy",
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://www.trancy.org/pricing"
+          },
+          {
+            "cells": [
+              "Language Reactor",
+              "Netflix、YouTube",
+              "基础双语字幕功能免费使用",
+              "存在付费 Pro 档；售价本轮未核验，以官网为准",
+              "2026-11-28"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "language-reactor",
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://chromewebstore.google.com/detail/language-reactor/hoombieeljmmljlkjmnheibnpciblicm"
+          },
+          {
+            "cells": [
+              "Linglass",
+              "YouTube、Netflix、Disney+、Prime Video 等 9 个平台，另有手机 App",
+              "双语字幕与闪卡免费；点词翻译每天 15 词",
+              "Premium 7.99 美元/月，或按年付折算 5.00 美元/月",
+              "2026-11-28"
+            ],
+            "status": "working",
+            "recordKey": "linglass",
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://linglass.app/"
+          },
+          {
+            "cells": [
+              "Read Frog",
+              "网页双语翻译为主，支持 YouTube",
+              "自称 24 万次安装",
+              "Pro 约 2.50 美元/月（估算，本轮未复读原页）",
+              "2026-11-28"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "read-frog",
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://readfrog.ai"
+          },
+          {
+            "cells": [
+              "InterSub",
+              "YouTube，另支持 Netflix、Prime Video 等",
+              "以官网说明为准",
+              "以官网说明为准",
+              "2026-11-28"
+            ],
+            "status": "working",
+            "recordKey": "intersub",
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
+          },
+          {
+            "cells": [
+              "Dualsub",
+              "YouTube（无 Netflix）",
+              "以官网说明为准",
+              "以官网说明为准",
+              "2026-11-28"
+            ],
+            "status": "working",
+            "recordKey": "dualsub",
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
+          },
+          {
+            "cells": [
+              "BilingualTube",
+              "YouTube（无 Netflix）",
+              "以官网说明为准",
+              "以官网说明为准",
+              "2026-11-28"
+            ],
+            "status": "working",
+            "recordKey": "bilingualtube",
+            "observedAt": "2026-11-28",
+            "sourceUrl": "https://www.readfrog.app/zh/blog/youtube-dual-subtitle-extensions"
+          }
+        ],
+        "lastCheckedAt": "2026-11-28"
+      }
+    },
+    {
       "id": "paichu",
-      "title": "字幕不显示或不翻译的排查",
-      "body": "装了扩展却看不到第二行字幕，多半是下面几种情况之一，按顺序检查即可。",
+      "title": "字幕不出、只出原文、翻译失真的排查",
+      "body": "装了扩展却看不到第二行字幕，或译文不对，按下面三种症状对号排查。",
       "items": [
         {
-          "title": "视频本身没有字幕",
-          "body": "双语字幕是把原文字幕翻译成中文，视频没有上传任何字幕时扩展无从翻译。换一个带字幕的视频先验证扩展是否正常。"
+          "title": "字幕不出",
+          "body": "按顺序查四件事：视频本身有没有字幕轨（回[第一节](#zimu-queren)点 CC 确认）；扩展管理里是否允许插件在 youtube.com 运行；是否同时装了多款字幕类插件互相覆盖字幕层，只保留一款再试；换一个带字幕的视频验证扩展本身正常。"
         },
         {
-          "title": "扩展没有对当前站点启用",
-          "body": "浏览器的扩展管理里检查该插件是否被允许在 youtube.com 运行；有的扩展默认只在点亮的站点生效。"
+          "title": "只出原文不出译文",
+          "body": "译文多靠扩展的在线服务生成，额度用尽或服务波动时会只剩原文行。先在扩展设置里确认翻译语言选的是中文，再稍后重试；不需要重装。"
         },
         {
-          "title": "其他扩展或代理插件冲突",
-          "body": "同时装多款字幕类插件会互相覆盖字幕层。先只保留一款再试，确认是哪款在生效。"
+          "title": "翻译失真",
+          "body": "译文与原意对不上，多半是第一节说的自动字幕底稿错了：换一个带手动字幕的视频验证。底稿没问题还失真，再考虑扩展的翻译引擎——换一款或等它更新。"
+        }
+      ],
+      "image": {
+        "src": "/images/checklist-notebook.jpg",
+        "alt": "一只手在摊开的笔记本清单上逐项勾选复选框",
+        "caption": "排查像对清单：先视频、再权限、再冲突，逐项勾掉（Jakub Zerdzicki via Pexels）"
+      }
+    },
+    {
+      "id": "shouji-edge",
+      "title": "手机 YouTube App 与 Edge 的边界",
+      "body": "双语字幕扩展住在浏览器里，换设备前先想清楚这条边界。",
+      "items": [
+        {
+          "title": "手机 YouTube App：装不了扩展",
+          "body": "手机 App 里装不了浏览器扩展，真正的双行双语字幕在手机上做不到。过渡做法：App 播放器里点 CC 打开字幕，字幕设置如提供「自动翻译」可选中文，得到的是单行翻译而非双行对照；是否提供取决于视频与 App 版本，以 App 内实际选项为准。认真学还是回电脑或平板浏览器看。"
         },
         {
-          "title": "翻译额度或服务临时不可用",
-          "body": "部分扩展的译文靠在线服务生成，服务波动时只显示原文。稍后重试即可，不需要重装。"
+          "title": "Edge：可装，但逐款验证",
+          "body": "Edge 是 Chromium 内核，可从 Edge 加载项商店或 Chrome 网上应用店安装多数扩展，装上后兼容性要逐款试。个别扩展只有桌面版 Chrome（如 Language Reactor），Edge 上装不上就换一款支持 Edge 的。"
+        }
+      ],
+      "image": {
+        "src": "/images/commute-phone.jpg",
+        "alt": "行进的车厢内一双手横握手机观看视频",
+        "caption": "通勤手机上只能看单行字幕，双行双语要回浏览器（GURYAN via Pexels）"
+      }
+    },
+    {
+      "id": "mianfei-edu",
+      "title": "免费额度够不够：回首页换算",
+      "body": "只用双字幕行的话，几款主流扩展的免费档基本都够用；容易触顶的是按量计的功能——点词翻译次数、AI 转写、PDF 翻译页数（具体数字见上面对比表的免费额度栏）。你的用量够不够别靠猜：把每周看视频的节奏填进[首页额度换算器](/#calculator)，它把各家免费额度折成你自己的每月成本，先撞墙的是哪一款、补足缺口每月要花多少钱，当场看到。",
+      "items": [
+        {
+          "title": "轻度使用",
+          "body": "每周几条视频、只用双字幕行：免费档大概率够，先装上白用，不必急着订阅。"
+        },
+        {
+          "title": "重度使用",
+          "body": "天天刷、高频查词存生词：先撞额度墙的通常是按量计的功能。用换算器定位你的用量先超出哪一款的额度，再按那一款的已核验价格算补足缺口的钱；多数时候换一款免费档更宽的扩展比直接付费划算。"
         }
       ]
     }
   ],
+  "faq": [
+    {
+      "question": "手机上能给 YouTube 开双语字幕吗？",
+      "answer": "开不了真正的双行双语。手机 YouTube App 装不了浏览器扩展，只能用 App 自带字幕配合「自动翻译」（如有该选项）看单行中文翻译。要一行原文一行译文，用电脑或平板的浏览器装扩展，步骤见上面的四步安装。"
+    },
+    {
+      "question": "为什么开了扩展还是只有一行字幕？",
+      "answer": "最常见的三个原因：视频本身没有字幕轨；扩展没有获准在 youtube.com 运行；同时装了多款字幕插件互相覆盖。按[排查一节](#paichu)的顺序逐项检查即可。"
+    },
+    {
+      "question": "自动字幕错字多，译文也跟着错，怎么办？",
+      "answer": "这是原文底稿的问题，不是扩展坏了。换一个带创作者手动字幕的视频，译文会立刻变准；或者换一款支持 AI 转写的扩展（如 Trancy）直接从音频生成文字，转写效果取决于视频音频是否清晰。"
+    },
+    {
+      "question": "YouTube 双语字幕免费吗？",
+      "answer": "基础的双字幕行在几款主流扩展的免费档都能用，只看 YouTube 基本不花钱。容易触顶的是点词翻译、AI 转写、PDF 翻译这类按量计的功能。你的用量够不够，把每周节奏填进首页额度换算器折算成每月成本再决定。"
+    },
+    {
+      "question": "Edge 浏览器能装双语字幕扩展吗？",
+      "answer": "多数能装：Edge 是 Chromium 内核，从 Edge 加载项商店或 Chrome 网上应用店安装即可，但兼容性逐款试。个别扩展只有桌面版 Chrome（如 Language Reactor），装不上就换一款支持 Edge 的，见上面对比表。"
+    }
+  ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "YouTube 双语字幕教程",
+    "@type": "HowTo",
+    "name": "YouTube 双语字幕怎么开",
+    "description": "在 YouTube 上开出双语字幕的完整流程：确认视频有可用字幕，四步安装双语字幕浏览器扩展并配合语言设置。",
+    "totalTime": "PT5M",
+    "step": [
+      { "@type": "HowToStep", "name": "确认视频有可用字幕", "text": "点播放器右下角 CC 图标确认视频有字幕，优先选创作者上传的手动字幕，注意自动字幕失真的坑。" },
+      { "@type": "HowToStep", "name": "选一款支持 YouTube 的扩展", "text": "Language Reactor、Trancy、InterSub、Dualsub、BilingualTube 五款都支持 YouTube，用对比表核对覆盖你常看的平台。" },
+      { "@type": "HowToStep", "name": "从官方商店安装", "text": "在 Chrome 网上应用店或 Edge 加载项商店搜索扩展名称，点添加并确认，只从官方渠道安装。" },
+      { "@type": "HowToStep", "name": "开启双语并配合语言设置", "text": "刷新 YouTube 播放带字幕的视频，点扩展图标开启双语字幕；YouTube 的 CC 选视频原语言，扩展的翻译语言选中文。" }
+    ],
     "publisher": {
       "@type": "Organization",
       "name": "双语字幕 流媒体学习扩展选型 Trancy Language Reactor"
