@@ -16,6 +16,7 @@ export type ToolStrings = {
   numberError: string;
   readyLabel: string;
   notReadyLabel: string;
+  idleHint: string;
   resetLabel: string;
   exportLabel: string;
   pdfTitle: string;
@@ -101,6 +102,7 @@ const zh: SiteStrings = {
     numberError: "请填 0 以上的数字",
     readyLabel: "算一算，对比我的额度",
     notReadyLabel: "填好三个数字再算",
+    idleHint: "填好每周视频条数、每条时长和每月 PDF 页数，点「算一算」，各家免费额度折成你的每月成本，当场看到先撞墙的是哪一款。",
     resetLabel: "清空重算",
     exportLabel: "下载结论（PDF）",
     pdfTitle: "字幕额度对比结论",
