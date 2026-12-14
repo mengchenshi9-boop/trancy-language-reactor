@@ -139,16 +139,6 @@
         {
           "title": "沉浸式翻译：网页翻译加 ai 字幕转写",
           "body": "主打网页双语翻译，也提供视频双语字幕与 ai 字幕转写功能，适合读外文网页为主、偶尔给无字幕视频生成字幕的人（[沉浸式翻译官网](https://immersivetranslate.com)）。与逐词精学类扩展是两种用法，不必二选一。"
-        },
-        {
-          "title": "价格与额度去哪里查",
-          "body": "表中只列平台支持；每款的免费额度、会员价格和换算后的每小时成本，在[首页对比表](/)里逐项列出。八款扩展的完整档案，包括本页未展开的小众插件，见[扩展档案库](/kuozhan/)。"
-        }
-      ],
-      "steps": [
-        {
-          "title": "安装前确认两件事",
-          "body": "第一步，确认插件支持你的浏览器：Language Reactor、Trancy、Read Frog、沉浸式翻译都提供 Chrome 版，Linglass 另外覆盖 Edge、Firefox、Brave 和 Opera（[Linglass 官网，2026-11-28 读](https://linglass.com)）。第二步，确认你有对应平台的正式订阅：这类扩展在 Netflix、Disney+ 等平台上读取的是你自己账号播放页面上的字幕，不提供内容本身，没有订阅时对应功能用不了。"
         }
       ],
       "table": {
@@ -231,52 +221,116 @@
       }
     },
     {
+      "id": "anzhuang-qianti",
+      "title": "安装前确认两件事",
+      "body": "两件事各花一分钟确认，都满足再往下筛；浏览器版本信息见 [Linglass 官网，2026-11-28 读](https://linglass.com)。",
+      "table": {
+        "caption": "安装前提与确认办法",
+        "columns": ["前提", "怎么确认"],
+        "rows": [
+          {
+            "cells": ["浏览器有对应版本", "Language Reactor、Trancy、Read Frog、沉浸式翻译都提供 Chrome 版；Linglass 另覆盖 Edge、Firefox、Brave 和 Opera"]
+          },
+          {
+            "cells": ["有对应平台的正式订阅", "扩展在 Netflix、Disney+ 等平台读取的是你自己账号播放页面上的字幕，不提供内容本身；没有订阅，对应功能用不了"]
+          }
+        ],
+        "lastCheckedAt": null
+      }
+    },
+    {
+      "id": "jiage-e-du",
+      "title": "价格与额度去哪里查",
+      "body": "表中只列平台支持；每款的免费额度、会员价格和换算后的每小时成本，在[首页对比表](/)里逐项列出。八款扩展的完整档案，包括本页未展开的小众插件，见[扩展档案库](/kuozhan/)。"
+    },
+    {
       "id": "how-to-choose",
       "title": "三步筛选：平台、预算、学习功能",
-      "body": "五款都试一遍不现实，按这三步筛，通常两步内就能锁定一款。每一步都只用一个判断标准，避免装完又卸。筛选口径先说清：基础双语字幕各家免费档都有，差距集中在点词、AI 转写和 PDF。预算敏感、想先用双语字幕插件免费档的，直接看[首页对比表](/)里的免费额度对比，不用逐个装来试。",
+      "body": "五款都试一遍不现实，按这三步筛，通常两步内就能锁定一款。每一步都只用一个判断标准，避免装完又卸。筛选口径先说清：基础双语字幕各家免费档都有，差距集中在点词、AI 转写和 PDF。预算敏感、想先用双语字幕插件免费档的，直接看[首页对比表](/)里的免费额度对比，不用逐个装来试。每一步只看什么，先看速查表：",
+      "table": {
+        "caption": "每一步只看一件事（速查）",
+        "columns": ["步骤", "只看一件事", "别做什么"],
+        "rows": [
+          {
+            "cells": ["第一步 · 平台", "支持表里你常用平台的那几列", "五款全都装一遍"]
+          },
+          {
+            "cells": ["第二步 · 预算", "免费额度折成你的每周用量（按每句查一词估算够用几天）", "被官网广告语带走"]
+          },
+          {
+            "cells": ["第三步 · 学习功能", "要逐词点查加生词本、整句对照，还是 AI 字幕转写", "一步到位买最大档"]
+          },
+          {
+            "cells": ["第四步 · 试用", "装两款各用一周，看稳定性、点词速度、导出格式", "只看宣传页就付款"]
+          }
+        ],
+        "lastCheckedAt": null
+      },
       "steps": [
         {
           "title": "第一步：按平台收窄到两三款",
-          "body": "回到上面的支持表，划掉不支持你常用平台的候选。只看 YouTube 的，保留 Language Reactor、Dualsub、BilingualTube 任选其一再看下一层；看 Netflix 的，Trancy、Language Reactor、InterSub 三款都在场；有 Disney+、HBO Max、爱奇艺或 Viki 需求的，Linglass 几乎是唯一全覆盖的选择。这一步淘汰最多，别急着比价格。"
+          "body": "回到上面的支持表，划掉不支持你常用平台的候选：只看 YouTube 的三款任选其一，看 Netflix 的 Trancy、Language Reactor、InterSub 都在场，多平台需求里 Linglass 几乎是唯一全覆盖。这一步淘汰最多，别急着比价格。"
         },
         {
           "title": "第二步：按预算核对免费额度",
-          "body": "先把每款的免费档额度换算成你每周的使用量：按每句查一词估算够用几天，自己算一遍比看广告语直观，各家免费额度在[首页对比表](/)里逐项列出。Trancy 与 Language Reactor 的会员价格逐项对比放在 [Trancy vs Language Reactor 页](/trancy-vs-language-reactor/)，两款的定价口径不同，直接看换算结果更公平。额度接近的候选，留给第三步决定。"
+          "body": "自己把免费档额度换算成每周用量，比看广告语直观，各家数字在[首页对比表](/)里逐项列出。Trancy 与 Language Reactor 定价口径不同，直接看[换算对比](/trancy-vs-language-reactor/)更公平；额度接近的候选留给第三步。"
         },
         {
           "title": "第三步：按学习功能定型",
-          "body": "问自己想怎么学：要逐词点查、加生词本、回看句子，选语言学习功能最完整的那款；要整句对照翻译，逐词功能弱一点的轻量款也够；无字幕的搬运视频需要 ai 字幕转写来生成字幕，只有带 AI 转写的扩展能满足（[沉浸式翻译官网](https://immersivetranslate.com)）。学习功能越多通常越占额度，按真实用法取用，不必买最大档。"
+          "body": "无字幕的搬运视频需要 ai 字幕转写来生成字幕，只有带 AI 转写的扩展能满足（[沉浸式翻译官网](https://immersivetranslate.com)）。学习功能越多通常越占额度，按真实用法取用。"
         },
         {
           "title": "第四步：装两款试一周",
-          "body": "把筛剩的两款都装上，各用几天。判断标准很具体：字幕加载是否稳定、点词翻译速度、生词导出格式你是否会用。一周后卸掉不趁手的那款，浏览器扩展卸载干净，不留后台负担。正式使用中遇到字幕不显示，按 [YouTube 双语字幕教程](/youtube-shuangyu-zimu/)里的排查顺序处理。"
+          "body": "一周后卸掉不趁手的那款，浏览器扩展卸载干净，不留后台负担；正式使用中字幕不显示，按 [YouTube 双语字幕教程](/youtube-shuangyu-zimu/)的排查顺序处理。"
         }
       ]
     },
     {
       "id": "scenarios",
       "title": "五种用法，直接对号入座",
-      "body": "如果你不想逐步筛，直接找和你用法最像的那一段。每段给出推荐结果和理由，省下比较时间。",
+      "body": "如果你不想逐步筛，直接找和你用法最像的那一段。每段给出推荐结果和理由，省下比较时间。五种用法先对号入座：",
+      "table": {
+        "caption": "五种用法对号入座（推荐结果速查）",
+        "columns": ["你的用法", "推荐", "一句话理由"],
+        "rows": [
+          {
+            "cells": ["通勤刷 YouTube 学英语", "Language Reactor", "逐词点查和句子重读在 YouTube 上最成熟，配生词本形成复习闭环"]
+          },
+          {
+            "cells": ["Netflix 周末追剧", "Trancy 或 Language Reactor", "两款都完整支持 Netflix（核验于 2026-11-28），差别在额度与 AI 功能取舍"]
+          },
+          {
+            "cells": ["多平台会员，平台常换", "Linglass", "平台覆盖最广的一款，卸装麻烦也最少"]
+          },
+          {
+            "cells": ["外文网页阅读为主，视频为辅", "Read Frog 或沉浸式翻译", "以读为主，逐词精学用不上就不必为此付费"]
+          },
+          {
+            "cells": ["价格敏感，只想先免费用", "从免费档用起", "Read Frog 和 Linglass 的免费档都能长期用"]
+          }
+        ],
+        "lastCheckedAt": null
+      },
       "steps": [
         {
           "title": "场景一：通勤刷 YouTube 学英语",
-          "body": "推荐 Language Reactor。它的逐词点查和句子重读在 YouTube 上最成熟，配合生词本形成看剧到复习的闭环。若你只想要字幕对照、不需要学习面板，Dualsub 更轻。装好后按 [YouTube 教程](/youtube-shuangyu-zimu/)的步骤开启双语字幕，几分钟就能用起来。"
+          "body": "只想要字幕对照、不需要学习面板的，Dualsub 更轻。装好后按 [YouTube 教程](/youtube-shuangyu-zimu/)的步骤开启双语字幕，几分钟就能用起来。"
         },
         {
           "title": "场景二：Netflix 周末追剧",
-          "body": "推荐 Trancy 或 Language Reactor：两款都完整支持 Netflix（核验于 2026-11-28）。区别在额度和 AI 功能的取舍，逐项对比见 [Trancy vs Language Reactor 页](/trancy-vs-language-reactor/)。你已有订阅，只需装一款扩展，播放页会自动出现双语字幕。还没付费、想先用 Trancy 免费档过渡的，[Trancy 免费额度](/trancy-mianfei-edu/)一页列了每项限额与省着用的办法。"
+          "body": "你已有订阅，装一款扩展即可，播放页会自动出现双语字幕；逐项对比见 [Trancy vs Language Reactor 页](/trancy-vs-language-reactor/)。还没付费、想先用 Trancy 免费档过渡的，[Trancy 免费额度](/trancy-mianfei-edu/)一页列了每项限额与省着用的办法。"
         },
         {
           "title": "场景三：多平台会员，平台常换",
-          "body": "推荐 Linglass。YouTube、Netflix、HBO Max、Disney+、Prime Video、Crunchyroll、爱奇艺、Viki 一款全包，还有手机应用让平板和手机也能用（[Linglass 官网，2026-11-28 读](https://linglass.com)）。与其每个平台装一款扩展，不如统一用一款，生词也归在一个地方。"
+          "body": "YouTube、Netflix、HBO Max、Disney+、Prime Video、Crunchyroll、爱奇艺、Viki 一款全包，还有手机应用让平板手机也能用（[Linglass 官网，2026-11-28 读](https://linglass.com)）；与其每个平台装一款，不如统一用，生词归在一处。"
         },
         {
           "title": "场景四：外文网页阅读为主，视频为辅",
-          "body": "推荐 Read Frog 或沉浸式翻译：以读为主的人，逐词精学功能用不上，不必为此付费。Read Frog 能顺带看 YouTube、Netflix、Bilibili、Udemy 和 edX 的双语字幕，沉浸式翻译强在整页对照和 ai 字幕转写（[沉浸式翻译官网](https://immersivetranslate.com)）；两者的免费额度数字，在上面清单和[首页对比表](/)里都查得到。"
+          "body": "Read Frog 能顺带看 YouTube、Netflix、Bilibili、Udemy 和 edX 的双语字幕，沉浸式翻译强在整页对照和 ai 字幕转写（[沉浸式翻译官网](https://immersivetranslate.com)）；两者的免费额度数字，在上面清单和[首页对比表](/)里都查得到。"
         },
         {
           "title": "场景五：价格敏感，只想先免费用",
-          "body": "先从免费档用起：Read Frog 和 Linglass 的免费档都能长期用（各家免费范围以官网当前标注为准，[Language Reactor 官网，2026-11-28 读](https://www.languagereactor.com)）。把免费的用出习惯，再看额度是否逼你升级，[首页的额度换算](/)帮你把各家额度折成同一单位再比。付费前先读[数据核验方法](/methodology/)，确认价格是最近一次核验的数字。"
+          "body": "各家免费范围以官网当前标注为准（[Language Reactor 官网，2026-11-28 读](https://www.languagereactor.com)）。把免费的用出习惯，额度不够再升级，[首页的额度换算](/)把各家额度折成同一单位再比；付费前先读[数据核验方法](/methodology/)，确认价格是最近一次核验的数字。"
         }
       ]
     }
