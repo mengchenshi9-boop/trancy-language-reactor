@@ -4,7 +4,10 @@
 .ss-main{flex:1}
 .ss-container{max-width:1120px;margin:0 auto;padding:0 24px}
 .ss-section{padding:56px 0}
-.ss-section:first-of-type{padding-top:40px}
+/* One top rhythm for every section (QA ver_a9034d42: sections opened with
+     40/57/90px); a table block that opens a section adds its own 28px gap on
+     top of this padding — kill that first-child gap. */
+  .ss-section > .ss-secgap:first-child{margin-top:0}
 .ss-h1{font-size:40px;margin:0 0 14px}
 .ss-h2{font-size:26px;margin:0 0 12px}
 .ss-h3{font-size:18px;margin:0 0 6px}
@@ -73,6 +76,7 @@ p.ss-body{display:block}
 .tool-actions .btn-primary{min-width:220px}
 .tool-result{margin-top:20px}
 .tool-result[data-empty="1"]{margin-top:0}
+  .tool-idle{border:1.5px dashed var(--edge);border-radius:var(--radius-control);padding:18px 22px;color:var(--ink-soft,#5F7076);font-size:15px;margin:0}
 .alert{background:#FDF3F3;border:1px solid #A31621;color:#7A1018;border-radius:10px;padding:12px 16px;font-size:15px}
 .summary{font-size:17px;font-weight:700;margin:0 0 14px}
 .calc-steps{background:#F5F7F6;border-radius:10px;padding:14px 18px;margin-bottom:16px;font-size:14px;color:var(--ink-soft)}
@@ -100,6 +104,15 @@ p.ss-body{display:block}
 .ss-hero .ss-lede{margin-bottom:0}
 .ss-hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
 .ss-hero .quota-calculator{scroll-margin-top:80px}
+  @media (min-width:761px){
+    /* The tool is the page's subject: it grows into the first screen's room
+       (QA ver_a9034d42: 18% of 1440x900, aim ≥35%); its idle state keeps a
+       visible hint, never empty space. */
+    .ss-hero .quota-calculator{min-block-size:min(29rem,calc(100svh - 29rem));display:flex;flex-direction:column}
+    .ss-hero .quota-calculator form{flex:none}
+    .ss-hero .tool-result{flex:1}
+    .ss-hero .tool-idle{flex:1;display:flex;align-items:center;justify-content:center;text-align:center}
+  }
 @media (max-width:760px){
   /* phone: h1, then the tool, then the lede and CTAs — the tool on the first screen */
   .ss-hero{display:flex;flex-direction:column}

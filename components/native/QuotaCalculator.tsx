@@ -432,6 +432,7 @@ export default function QuotaCalculator({ strings: t }: { strings: ToolStrings }
         </div>
       </form>
       <div id="res" className="tool-result" data-tool-output="" aria-live="polite">
+        {!error && !verdict ? <p className="tool-idle">{t.idleHint}</p> : null}
         {error ? <p id="qc-error" className="alert" role="alert">{error}</p> : null}
         {verdict ? (
           <>
