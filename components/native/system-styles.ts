@@ -15,7 +15,7 @@ export const systemStyles: string = `
 .ss-h1{font-size:40px;margin:0 0 14px}
 .ss-h2{font-size:26px;margin:0 0 12px}
 .ss-h3{font-size:18px;margin:0 0 6px}
-.ss-lede{font-size:18px;color:var(--ink-soft);max-width:880px;margin:0 0 20px;text-wrap:balance}
+.ss-lede{font-size:18px;color:var(--ink-soft);max-width:min(880px,var(--ss-measure,75ch));margin:0 0 20px;text-wrap:balance}
 .ss-body{max-width:75ch;margin:0 0 12px}
 /* frame.css lays .ss-body out as a grid with a group gap, so an Inline body
    that carries a markdown link splits into one row per text run and its lines
@@ -110,9 +110,13 @@ p.ss-body{display:block}
 .ss-hero .quota-calculator{scroll-margin-top:80px}
   @media (min-width:761px){
     /* The tool is the page's subject: it grows into the first screen's room
-       (QA ver_a9034d42: 18% of 1440x900, aim ≥35%); its idle state keeps a
-       visible hint, never empty space. */
-    .ss-hero .quota-calculator{min-block-size:min(29rem,calc(100svh - 29rem));display:flex;flex-direction:column}
+       under the one-line h1 (QA ver_a9034d42: 18% of 1440x900, aim ≥35%;
+       post-launch ver_b1d5ef14-2e9: 999x436 = 34% because 100svh - 29rem left
+       it 436px tall). It now fills the first screen below the h1: up to
+       100svh - 12rem (708px at 900), so at y185 its bottom lands inside the
+       fold and the lede, CTAs and sections stay below it. Its idle state keeps
+       a visible hint, never empty space. */
+    .ss-hero .quota-calculator{min-block-size:min(46rem,calc(100svh - 12rem));display:flex;flex-direction:column}
     .ss-hero .quota-calculator form{flex:none}
     .ss-hero .tool-result{flex:1}
     .ss-hero .tool-idle{flex:1;display:flex;align-items:center;justify-content:center;text-align:center}
