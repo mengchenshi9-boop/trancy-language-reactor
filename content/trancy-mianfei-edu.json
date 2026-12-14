@@ -117,7 +117,25 @@
     {
       "id": "hengxiang-canzhao",
       "title": "横向参照：别家的免费档给多少",
-      "body": "单看 Trancy 没有参照系。同赛道两款常见扩展的免费档口径（同为 2026-11-28 核验）：Linglass 免费档每天可点词 15 个；Language Reactor 基础功能免费使用。可以看到各家免费档的开放维度完全不同——Trancy 把不限量给了字幕和查词、把限制放在收藏和 PDF，而 Linglass 的限制直接落在每日点词次数上。三种结构对应三种用法，孰优孰劣取决于你撞哪道墙更疼。完整的逐项对照见 [Trancy 与 Language Reactor 的对比页](/trancy-vs-language-reactor/)，想按自己的用法选工具，看 [推荐页](/tuijian/)，各家的档案卡都在 [扩展库](/kuozhan/) 里。"
+      "body": "单看 Trancy 没有参照系。把 Trancy 和同赛道两款常见扩展的免费档口径（同为 2026-11-28 核验）并排列出，可以看到各家免费档的开放维度完全不同——三种结构对应三种用法，孰优孰劣取决于你撞哪道墙更疼。",
+      "items": [
+        {
+          "title": "Trancy",
+          "body": "把不限量给了字幕和查词，把限制放在收藏和 PDF。"
+        },
+        {
+          "title": "Linglass",
+          "body": "免费档每天可点词 15 个，限制直接落在每日点词次数上。"
+        },
+        {
+          "title": "Language Reactor",
+          "body": "基础功能免费使用。"
+        },
+        {
+          "title": "想继续对照",
+          "body": "完整的逐项对照见 [Trancy 与 Language Reactor 的对比页](/trancy-vs-language-reactor/)；想按自己的用法选工具，看 [推荐页](/tuijian/)；各家的档案卡都在 [扩展库](/kuozhan/) 里。"
+        }
+      ]
     },
     {
       "id": "shuju-koujing",

@@ -8,7 +8,7 @@
     {
       "id": "data-categories-aggregate-usage-contact-email",
       "title": "我们收集哪些数据",
-      "body": "本站处理以下类别的数据：usage（来源：server；用途：aggregate page/interaction counts to decide which comparisons to refresh；保留：aggregate only; no device identifiers stored；法律依据：legitimate interest（处理这些数据的一方见下一节））；email（来源：form；用途：reply to visitor questions and data corrections；保留：reply then delete; archived at most 12 months；处理方：first party mailbox；法律依据：consent；需同意）；none（来源：browser；用途：quota converter computes locally; no upload or storage；保留：not retained；处理方：first party；法律依据：not_applicable）。超出所述范围的个人数据不会被收集。"
+      "body": "本站处理以下类别的数据：usage（来源：server；用途：aggregate page/interaction counts to decide which comparisons to refresh；保留：aggregate only; no device identifiers stored；法律依据：legitimate interest（处理这些数据的一方见下一节））；email（来源：form；用途：reply to visitor questions and data corrections；保留：reply then delete（保留期限见下文「数据保留」一节）；处理方：first party mailbox；法律依据：consent；需同意）；none（来源：browser；用途：quota converter computes locally; no upload or storage；保留：not retained；处理方：first party；法律依据：not_applicable）。超出所述范围的个人数据不会被收集。"
     },
     {
       "id": "processors-hosting-cdn",
