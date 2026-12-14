@@ -48,7 +48,7 @@
       "path": "/youtube-shuangyu-zimu/",
       "contentKey": "youtube-shuangyu-zimu",
       "title": "YouTube 双语字幕怎么开？插件设置步骤与排障",
-      "description": "YouTube 视频没有双语字幕时怎么打开：插件怎么选、设置步骤、字幕不显示的排查清单，要点标注核验日期。",
+      "description": "YouTube 双语字幕怎么开：先确认视频有可用字幕，四步装好双语字幕扩展；字幕不出、只出原文、翻译失真、译文看不清与改样式不生效，按症状逐项排查，附 7 款插件对比与核验日期。",
       "index": true,
       "canonical": "/youtube-shuangyu-zimu/",
       "navLabel": "YouTube 双语字幕教程",
