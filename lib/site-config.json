@@ -345,6 +345,17 @@
       "navLabel": "Netflix 双语字幕",
       "lastModified": "2026-12-10",
       "canonical": "/netflix-shuangyu-zimu/"
+    },
+    {
+      "path": "/kuozhan/intersub/",
+      "contentKey": "kuozhan-intersub",
+      "role": "detail",
+      "title": "InterSub 怎么样：真实短板、额度与适用人群判定",
+      "description": "InterSub 免费版实为 14 天试用：试用后还剩什么、额度怎么算、短板在哪、和 Trancy / Language Reactor 比该选谁，全部格子带核验日期。",
+      "index": true,
+      "navLabel": "InterSub 怎么样",
+      "lastModified": "2026-12-15",
+      "canonical": "/kuozhan/intersub/"
     }
   ],
   "nav": [
@@ -372,6 +383,10 @@
         {
           "label": "扩展档案库",
           "href": "/kuozhan/"
+        },
+        {
+          "label": "InterSub 怎么样",
+          "href": "/kuozhan/intersub/"
         },
         {
           "label": "YouTube 教程",
@@ -2225,6 +2240,10 @@
         {
           "label": "扩展档案库",
           "href": "/kuozhan/"
+        },
+        {
+          "label": "InterSub 怎么样",
+          "href": "/kuozhan/intersub/"
         }
       ]
     },
