@@ -5,6 +5,7 @@ import type { Route, SiteConfig } from "../../lib/site-config";
 import type { PageContent } from "../../lib/content";
 
 import { HomePage } from "./HomePage";
+import { InterSubPage } from "./InterSubPage";
 import { AboutPage } from "./AboutPage";
 import { ContactPage } from "./ContactPage";
 import { KuozhanPage } from "./KuozhanPage";
@@ -33,6 +34,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/about/": AboutPage,
   "/contact/": ContactPage,
   "/kuozhan/": KuozhanPage,
+  "/kuozhan/intersub/": InterSubPage,
   "/methodology/": MethodologyPage,
   "/privacy/": PrivacyPage,
   "/terms/": TermsPage,
