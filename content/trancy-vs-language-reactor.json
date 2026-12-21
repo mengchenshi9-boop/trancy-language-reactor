@@ -19,7 +19,7 @@
     {
       "id": "verdict",
       "title": "先给结论",
-      "body": "这不是两款同质的竞争产品，选错的成本是白付一年会员价格，所以先说差别在哪。两个都是给视频加双语字幕的浏览器插件，但 Trancy 把 AI 能力做成了分级的额度包，Language Reactor 把重点放在 Netflix 的学习体验和预整理内容库上。一句话结论：你的片源只有一个 Netflix、主要想边看边存词，选 Language Reactor；你在多个平台看视频、想要 AI 转写和翻译额度，选 Trancy。下面两节用表格和逐项数据支撑这个结论。"
+      "body": "这不是两款同质的竞争产品，选错的成本是白付一年会员价格，所以先说差别在哪。两个都是给视频加双语字幕的浏览器插件，但 Trancy 把 AI 能力做成了分级的额度包，Language Reactor 把重点放在 Netflix 的学习体验和预整理内容库上。一句话结论：你的片源只有一个 Netflix、主要想边看边存词，选 Language Reactor；你在多个平台看视频、想要 AI 转写和翻译额度，选 Trancy。下面按 trancy language reactor 对比的真实差别，用表格和逐项数据支撑这个结论。"
     },
     {
       "id": "price-quota-table",
@@ -229,11 +229,6 @@
           "body": "两家都有存词功能但形态不同：Language Reactor 的 PhrasePump 配合 Anki 导出要 Pro；Trancy 用悬停查词加闪卡，免费档能存 100 词。重度记忆导出需求优先算 Language Reactor 的年付账。"
         }
       ]
-    },
-    {
-      "id": "faq",
-      "title": "常见问题",
-      "body": "这里只收页面上文没有回答的问题，每个问题只答一次，答案不重复上面对比表里的数字；关于本站的独立立场，见关于本站与数据核验方法两页。"
     }
   ],
   "faq": [
