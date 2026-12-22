@@ -3,7 +3,6 @@ import type { Route, SiteConfig } from "../../lib/site-config";
 import type { PageContent } from "../../lib/content";
 import { SiteHeader, SiteFooter } from "../site/SiteChrome";
 import { SiteEvents } from "../SiteEvents";
-import { VisitReporter } from "../site/VisitReporter";
 import { uiStringsFor } from "../../lib/ui-strings";
 
 // One shared shell for every route: header (with the skip link), main,
@@ -30,7 +29,6 @@ export function PageShell({ route, config, children }: PageProps & { children: R
           no visit anywhere. The calculator reports its own task steps, and the
           kit's own-report dedupe keeps those single. */}
       <SiteEvents />
-      <VisitReporter />
     </div>
   );
 }
