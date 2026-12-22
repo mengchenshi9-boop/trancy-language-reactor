@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState, type FormEvent } from "react";
 import type { ToolStrings } from "../../lib/ui-strings";
 import { downloadResultPdf } from "../../lib/result-pdf";
-import { trackEvent } from "../site/EventBeacon";
+import { track as trackEvent } from "../../lib/shipsite-events";
 
 // 额度换算器 — the acceptance-first quota-calculator spec, implemented as
 // plain in-browser computation. The visitors' three usage numbers never

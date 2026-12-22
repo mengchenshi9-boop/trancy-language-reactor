@@ -2,7 +2,7 @@
 
 import { useState, type FormEvent } from "react";
 import type { ContactStrings } from "../../lib/ui-strings";
-import { trackEvent } from "../site/EventBeacon";
+import { track as trackEvent } from "../../lib/shipsite-events";
 
 // The contact form required on /contact/: posts to the site's own Worker,
 // which stores the message in D1 and answers; the status line reports it.
