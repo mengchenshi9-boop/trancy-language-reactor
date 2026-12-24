@@ -25,6 +25,11 @@ export type ToolStrings = {
   resultLabel: string;
   privacyNote: string;
   summaryTemplate: string;
+  summaryNoPick: string;
+  subtitlesInputNote: string;
+  transVsSubtitles: string;
+  resultSource: string;
+  yearlyNote: string;
   freeOk: string;
   proOk: string;
   ultraOk: string;
@@ -106,15 +111,20 @@ const zh: SiteStrings = {
     resetLabel: "清空重算",
     exportLabel: "下载结论（PDF）",
     pdfTitle: "字幕额度对比结论",
-    pdfMeta: "核验日期 2026-11-28 · 独立参考，本站不收费",
-    pdfFooter: "双语字幕扩展选型 · 三个用量数字只在浏览器里参与计算，未上传、未保存 · 各档额度与价格以各扩展官网当页为准",
+    pdfMeta: "核验日期 2026-12-24 · 独立参考，本站不收费",
+    pdfFooter: "双语字幕扩展选型 · 三个用量数字只在浏览器里参与计算，未上传、未保存 · Read Frog 价格以官网价格页 readfrog.app/en/pricing 为准，其余各档以各自官网当页为准",
     resultLabel: "换算结果",
     privacyNote: "三个数字只在这个浏览器里参与计算，不上传、不保存，刷新即清空。",
-    // Fixed format from the tool spec: 「你每月约 {minutes} 分钟字幕时长（{videos} 条视频、{pdf} 页 PDF）。已知价格里最省的是 {name}（{price}）。」
-    summaryTemplate: "你每月约 {minutes} 分钟字幕时长（{videos} 条视频、{pdf} 页 PDF）。已知价格里最省的是 {name}（{price}）。",
+    // Fixed format: 「你每月约 {minutes} 分钟字幕时长（{videos} 条视频、{pdf} 页 PDF）。在已核实可覆盖的档位里，月付最省的是 {name}（{price}）；其他家转写额度未核实，以官网为准。」
+    summaryTemplate: "你每月约 {minutes} 分钟字幕时长（{videos} 条视频、{pdf} 页 PDF）。在已核实可覆盖的档位里，月付最省的是 {name}（{price}）；其他家转写额度未核实，以官网为准。",
+    summaryNoPick: "你每月约 {minutes} 分钟字幕时长（{videos} 条视频、{pdf} 页 PDF）。已核实额度的档位都不够覆盖，最省方案需查各官网，本站不承诺覆盖。",
+    subtitlesInputNote: "只对无字幕视频计算：已有字幕的视频无需填入转写分钟",
+    transVsSubtitles: "这里的分钟是无字幕视频的 AI 语音转写额度，与已有字幕翻译不是同一种额度",
+    resultSource: "价格来源：Read Frog 官网价格页 readfrog.app/en/pricing，2026-12-24 核验，美元新订阅价；月付价 Pro 7 美元/月、Ultra 18 美元/月；年付总价 Pro 49 美元/年、Ultra 129 美元/年",
+    yearlyNote: "（年付 {n} 美元）",
     freeOk: "免费档够用",
-    proOk: "Pro 档够用",
-    ultraOk: "Ultra 档够用",
+    proOk: "Pro 档够用（每月 300 分钟转写内）",
+    ultraOk: "Ultra 档够用（每月 1000 分钟转写内）",
     overUltra: "超出 Ultra",
     trancyFreeBlocked: "免费档不含 AI 转写",
     trancyPdfShort: "免费档 PDF 额度不够",

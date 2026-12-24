@@ -86,16 +86,16 @@
               "Read Frog",
               "网页双语翻译为主，支持 YouTube",
               "自称 24 万次安装",
-              "Pro 约 2.50 美元/月（估算，本轮未复读原页）",
-              "2026-11-28"
+              "Pro 7 美元/月或年付 49 美元，Ultra 18 美元/月或年付 129 美元；AI 字幕转写 Pro 每月 300 分钟、Ultra 每月 1000 分钟",
+              "2026-12-24"
             ],
-            "status": "unconfirmed",
+            "status": "working",
             "recordKey": "read-frog",
             "evidenceRefs": [
               "ev_031"
             ],
-            "observedAt": "2026-11-28",
-            "sourceUrl": "https://readfrog.ai"
+            "observedAt": "2026-12-24",
+            "sourceUrl": "https://www.readfrog.app/en/pricing"
           },
           {
             "cells": [
