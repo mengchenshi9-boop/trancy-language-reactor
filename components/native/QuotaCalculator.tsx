@@ -8,9 +8,16 @@ import { track as trackEvent } from "../../lib/shipsite-events";
 // 额度换算器 — the acceptance-first quota-calculator spec, implemented as
 // plain in-browser computation. The visitors' three usage numbers never
 // leave the browser; the tier data below is the comparison table's published
-// numbers (checked 2026-11-28). Language Reactor and Trancy publish no
-// price on their pricing pages, so their tracks answer 以官网为准 and they
-// never enter the summary's cheapest-price pick.
+// published numbers (verified 2026-12-24, source: Read Frog's own pricing
+// page readfrog.app/en/pricing; owner-supplied origin
+// readfrog.app/en/blog/early-bird-pricing-ends, prices effective after
+// 2026-12-12, USD new subscriptions). Monthly price is the pay-monthly
+// price; yearlyTotal is shown separately as the yearly total, never as the
+// monthly price. The limits are the AI speech-transcription minutes per
+// month for subtitle-less videos only (videos that already have subtitles
+// need no transcription minutes). Language Reactor, Trancy, Linglass and
+// 沉浸式翻译 publish no verified transcription quota in this unit, so their
+// tracks stay but never enter the summary's cheapest pick.
 
 type Track = {
   name: string;
@@ -51,8 +58,8 @@ type JobRecord = {
 };
 
 const TIER = {
-  readFrogPro: { limit: 300, price: "2.50", monthly: 2.5 },
-  readFrogUltra: { limit: 1000, price: "5.83", monthly: 5.83 },
+  readFrogPro: { limit: 300, price: "7", monthly: 7, yearlyTotal: "49" },
+  readFrogUltra: { limit: 1000, price: "18", monthly: 18, yearlyTotal: "129" },
   trancyFreePdf: 50,
   linglass: { price: "7.99", monthly: 7.99 },
   immersive: { yearPrice: "119.88", monthly: 9.99 },
@@ -155,7 +162,7 @@ export default function QuotaCalculator({ strings: t }: { strings: ToolStrings }
       readFrog = {
         name: NAMES.readFrog,
         verdict: t.proOk,
-        cost: usdPerMonth(TIER.readFrogPro.price),
+        cost: `${usdPerMonth(TIER.readFrogPro.price)}${t.yearlyNote.replace("{n}", TIER.readFrogPro.yearlyTotal)}`,
         fill: Math.min(100, (monthlyMinutes / TIER.readFrogPro.limit) * 100),
         over: false,
       };
@@ -163,7 +170,7 @@ export default function QuotaCalculator({ strings: t }: { strings: ToolStrings }
       readFrog = {
         name: NAMES.readFrog,
         verdict: t.ultraOk,
-        cost: usdPerMonth(TIER.readFrogUltra.price),
+        cost: `${usdPerMonth(TIER.readFrogUltra.price)}${t.yearlyNote.replace("{n}", TIER.readFrogUltra.yearlyTotal)}`,
         fill: Math.min(100, (monthlyMinutes / TIER.readFrogUltra.limit) * 100),
         over: false,
       };
@@ -196,22 +203,40 @@ export default function QuotaCalculator({ strings: t }: { strings: ToolStrings }
       over: false,
     };
 
+    // 只有转写额度已核实的 Read Frog 档位参与"最省"比较；
+    // Linglass、沉浸式翻译等转写额度未核实，比较口径不同，不进候选。
+    const yearly = (n: string) => t.yearlyNote.replace("{n}", n);
     const candidates = [
       { name: `${NAMES.readFrog} 免费档`, price: t.costFree, monthly: 0, covers: monthlyMinutes === 0 },
-      { name: `${NAMES.readFrog} Pro`, price: usdPerMonth(TIER.readFrogPro.price), monthly: TIER.readFrogPro.monthly, covers: monthlyMinutes <= TIER.readFrogPro.limit },
-      { name: `${NAMES.readFrog} Ultra`, price: usdPerMonth(TIER.readFrogUltra.price), monthly: TIER.readFrogUltra.monthly, covers: monthlyMinutes <= TIER.readFrogUltra.limit },
-      { name: NAMES.linglass, price: usdPerMonth(TIER.linglass.price), monthly: TIER.linglass.monthly, covers: true },
-      { name: NAMES.immersive, price: t.usdPerYear.replace("{n}", TIER.immersive.yearPrice), monthly: TIER.immersive.monthly, covers: true },
+      {
+        name: `${NAMES.readFrog} Pro`,
+        price: `${usdPerMonth(TIER.readFrogPro.price)}${yearly(TIER.readFrogPro.yearlyTotal)}`,
+        monthly: TIER.readFrogPro.monthly,
+        covers: monthlyMinutes <= TIER.readFrogPro.limit,
+      },
+      {
+        name: `${NAMES.readFrog} Ultra`,
+        price: `${usdPerMonth(TIER.readFrogUltra.price)}${yearly(TIER.readFrogUltra.yearlyTotal)}`,
+        monthly: TIER.readFrogUltra.monthly,
+        covers: monthlyMinutes <= TIER.readFrogUltra.limit,
+      },
     ];
     const covering = candidates.filter((candidate) => candidate.covers);
-    const cheapest = covering.reduce((best, candidate) => (candidate.monthly < best.monthly ? candidate : best), covering[0]);
+    const cheapest = covering.length
+      ? covering.reduce((best, candidate) => (candidate.monthly < best.monthly ? candidate : best), covering[0])
+      : null;
 
-    const summary = t.summaryTemplate
-      .replace("{minutes}", String(monthlyMinutes))
-      .replace("{videos}", String(monthlyVideos))
-      .replace("{pdf}", String(p))
-      .replace("{name}", cheapest.name)
-      .replace("{price}", cheapest.price);
+    const summary = cheapest
+      ? t.summaryTemplate
+          .replace("{minutes}", String(monthlyMinutes))
+          .replace("{videos}", String(monthlyVideos))
+          .replace("{pdf}", String(p))
+          .replace("{name}", cheapest.name)
+          .replace("{price}", cheapest.price)
+      : t.summaryNoPick
+          .replace("{minutes}", String(monthlyMinutes))
+          .replace("{videos}", String(monthlyVideos))
+          .replace("{pdf}", String(p));
 
     return {
       run: ++runCounter.current,
@@ -420,6 +445,7 @@ export default function QuotaCalculator({ strings: t }: { strings: ToolStrings }
             />
           </div>
         </div>
+        <p className="field-note" data-tool-note="subtitles">{t.subtitlesInputNote}</p>
         <div className="tool-actions capability-actions">
           <button
             className={ready ? "btn btn-primary" : "btn btn-primary is-notready"}
@@ -437,6 +463,8 @@ export default function QuotaCalculator({ strings: t }: { strings: ToolStrings }
         {verdict ? (
           <>
             <p className="summary">{verdict.summary}</p>
+            <p className="result-note" data-tool-note="trans-vs-subtitles">{t.transVsSubtitles}</p>
+            <p className="result-note result-source" data-tool-note="source">{t.resultSource}</p>
             <div className="calc-steps">
               <h3>{t.calcHeading}</h3>
               <ul>
