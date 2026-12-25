@@ -19,7 +19,7 @@
     {
       "id": "card-list",
       "title": "8 款双语字幕扩展档案",
-      "body": "每张卡片记录这款插件在双语字幕之外多给什么、免费档给多少、会员价格是多少；它支持哪些平台放在[下方平台支持表](#pingtai-zhichi)里统一看。两款头部产品的取舍另有一篇：[Trancy 与 Language Reactor 对比](/trancy-vs-language-reactor/)。主要在 Netflix 上看剧的，安装步骤与 8 款扩展对 Netflix 的支持另有一篇：[netflix 双语字幕怎么开](/netflix-shuangyu-zimu/)。",
+      "body": "每张卡片记录这款插件在双语字幕之外多给什么、免费档给多少、会员价格是多少；它支持哪些平台放在[下方平台支持表](#pingtai-zhichi)里统一看。两款头部产品的取舍另有一篇：[Trancy 与 Language Reactor 对比](/trancy-vs-language-reactor/)。主要在 Netflix 上看剧的，安装步骤与各款扩展对 Netflix 的支持另有一篇：[netflix 双语字幕怎么开](/netflix-shuangyu-zimu/)。",
       "items": [
         {
           "title": "Trancy",
@@ -55,7 +55,7 @@
         }
       ],
       "table": {
-        "caption": "平台支持：8 款插件分别在哪里能开双语字幕（2026-11-28 核验）",
+        "caption": "平台支持：各款插件分别在哪里能开双语字幕（2026-11-28 核验）",
         "columns": [
           "插件",
           "YouTube",
@@ -172,9 +172,9 @@
     {
       "id": "liulanqi-zhichi",
       "title": "浏览器支持逐款核对",
-      "body": "「装不上」是双语字幕插件最常见的第一道坎：装完才发现浏览器不支持，时间就白花了。下表逐款核对 8 款插件的浏览器支持，核验于 2026-12-08，来源是各家官网与官方下载页。Arc、Brave 这类 Chromium 内核浏览器走对应插件的 Chrome 版即可；Linglass 官网未逐项列出浏览器支持，表中标「未列出」，安装前以它各家商店页为准。",
+      "body": "「装不上」是双语字幕插件最常见的第一道坎：装完才发现浏览器不支持，时间就白花了。下表逐款核对每款插件的浏览器支持，核验于 2026-12-08，来源是各家官网与官方下载页。Arc、Brave 这类 Chromium 内核浏览器走对应插件的 Chrome 版即可；Linglass 官网未逐项列出浏览器支持，表中标「未列出」，安装前以它各家商店页为准。",
       "table": {
-        "caption": "8 款插件的浏览器支持逐款核对（2026-12-08）",
+        "caption": "各款插件的浏览器支持逐款核对（2026-12-08）",
         "columns": [
           "插件",
           "Chrome",
@@ -313,11 +313,11 @@
       "items": [
         {
           "title": "读网页、抓长文，选它",
-          "body": "把一篇英文报道、文档或课程页整页对照翻译，是它的主打用法；免费档的网页双语翻译与 YouTube 支持就能开始用。你的主力场景是「读」而不是「看剧」，它在 8 款里是最对口的。"
+          "body": "把一篇英文报道、文档或课程页整页对照翻译，是它的主打用法；免费档的网页双语翻译与 YouTube 支持就能开始用。你的主力场景是「读」而不是「看剧」，它是这份档案里最对口的一款。"
         },
         {
           "title": "主力在 Netflix 看剧，选别家",
-          "body": "Netflix 双语字幕体验与逐句学习功能，Trancy 和 Language Reactor 更成熟（支持范围见[上方 8 款扩展档案](#card-list)）。Read Frog 的字幕覆盖里 Netflix 只是其中一项，不是它的核心场景。"
+          "body": "Netflix 双语字幕体验与逐句学习功能，Trancy 和 Language Reactor 更成熟（支持范围见[上方扩展档案](#card-list)）。Read Frog 的字幕覆盖里 Netflix 只是其中一项，不是它的核心场景。"
         },
         {
           "title": "转写和翻译是两种额度，别混算",
