@@ -1,7 +1,7 @@
 "use client";
 
-import { useState } from "react";
 import { usePathname } from "next/navigation";
+import { Brand, Header } from "../Layout";
 import type { SiteConfig } from "../../lib/site-config";
 import type { SiteStrings } from "../../lib/ui-strings";
 import { systemStyles } from "../native/system-styles";
@@ -17,40 +17,19 @@ function isCurrent(href: string, path: string): boolean {
 }
 
 export function SiteHeader({ config, strings: t, currentPath }: { config: SiteConfig; strings: SiteStrings; currentPath?: string }) {
-  const [open, setOpen] = useState(false);
   const routePath = usePathname() ?? currentPath ?? "/";
   const groupItems = (config.navGroups ?? []).flatMap((group) => group.items);
+  const links = [...config.nav, ...groupItems].map((item) => (
+    <a key={item.href} href={item.href} aria-current={isCurrent(item.href, routePath) ? "page" : undefined}>
+      {item.label}
+    </a>
+  ));
   return (
-    <header className="ss-header">
+    <>
       <a className="skip-link" href="#main">{t.skip}</a>
-      <div className="ss-container ss-header-row">
-        <a className="ss-brand" href="/" aria-label={t.brandName}>
-          {config.brandLogo ? (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img src={config.brandLogo} alt={t.brandAlt} width={26} height={26} />
-          ) : (
-            <span className="ss-mark" aria-hidden="true"><i className="o" /><i className="t" /></span>
-          )}
-          <span>{t.brandShort}</span>
-        </a>
-        <nav className="ss-nav" aria-label={t.navLabel}>
-          {config.nav.map((item) => (
-            <a key={item.href} href={item.href} aria-current={isCurrent(item.href, routePath) ? "page" : undefined}>{item.label}</a>
-          ))}
-          {groupItems.map((item) => (
-            <a key={item.href} href={item.href} aria-current={isCurrent(item.href, routePath) ? "page" : undefined}>{item.label}</a>
-          ))}
-        </nav>
-        <button type="button" className="ss-menu-btn" aria-expanded={open} aria-controls="ss-mobile-nav" onClick={() => setOpen(!open)}>
-          {t.menuLabel}
-        </button>
-      </div>
-      <nav id="ss-mobile-nav" className={open ? "ss-mobile-nav open" : "ss-mobile-nav"} aria-label={t.navLabel}>
-        {[...config.nav, ...groupItems].map((item) => (
-          <a key={item.href} href={item.href} aria-current={isCurrent(item.href, routePath) ? "page" : undefined} onClick={() => setOpen(false)}>{item.label}</a>
-        ))}
-      </nav>
-    </header>
+      {/* The kit's Header: it folds the links into one drawer menu as the row narrows, so the brand keeps its size. */}
+      <Header brand={<Brand name={t.brandShort} logo={config.brandLogo} />} links={links} menuLabel={t.menuLabel} />
+    </>
   );
 }
 
