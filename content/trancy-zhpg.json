@@ -1,0 +1,109 @@
+{
+  "title": "Trancy 怎么样：装不装的判定、免费额度与适用人群",
+  "description": "Trancy 怎么样：一句话判定装不装与适用人群；免费额度（2026-11-28 核验）双语字幕与划词翻译不限量、收藏 100 词/50 句、PDF 每月 50 页；平台与浏览器支持、与 Language Reactor 的差别、Read Frog / InterSub 替代关系与常见问题。",
+  "h1": "Trancy 怎么样：装不装的判定、免费额度与适用人群",
+  "heroText": "一句话判定：如果你在 YouTube、Netflix 等多个平台看视频，想边看边开双语字幕、点词查义，Trancy 值得装——它的免费档在这两件核心事上不限量；如果你的片源只有一个 Netflix、想用最深度的看剧学习功能，先看 [Trancy 与 Language Reactor 对比](/trancy-vs-language-reactor/) 再决定；如果你主要要读英文网页而不是看视频，替代关系见下文的 Read Frog 一节。本页所有额度数字均于 2026-11-28 在官网核验。",
+  "ctas": [
+    {
+      "label": "把额度换算成你的月成本",
+      "href": "/#calculator",
+      "primary": true
+    },
+    {
+      "label": "看 Trancy vs Language Reactor 对比",
+      "href": "/trancy-vs-language-reactor/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "panding",
+      "title": "先给判定：装还是不装，三类人对号入座",
+      "body": "Trancy 是学习向双语字幕扩展的代表之一：在支持的视频平台上开双语字幕、点词查义都免费且不限量，限制集中在收藏和 PDF 翻译两处。按你的用法选下面一类：",
+      "items": [
+        {
+          "title": "多平台看视频、边看边查词：装",
+          "body": "YouTube、Netflix、TED、Coursera、Udemy 等平台都在它的支持范围内，双语字幕与划词翻译免费档不限量，可以先长期用免费档，不够再考虑付费。"
+        },
+        {
+          "title": "只看 Netflix、要最深的看剧学习功能：先对比再决定",
+          "body": "这种用法 Language Reactor 也很对口，两者的取舍写在 [Trancy 与 Language Reactor 对比](/trancy-vs-language-reactor/)页：Trancy 平台覆盖广、按额度分级，Language Reactor 内容库大但只认 Netflix 和 YouTube。"
+        },
+        {
+          "title": "重度收藏整句生词或翻 PDF：看额度再决定",
+          "body": "免费档收藏上限是 100 个词、50 个句，PDF 双语翻译每月 50 页——这两项是你最可能撞到的坎，撞得频繁再上会员，具体口径见下节。"
+        }
+      ]
+    },
+    {
+      "id": "edu-koujing",
+      "title": "免费额度与限制（2026-11-28 核验）",
+      "body": "以下数字均于 2026-11-28 在 Trancy 官网核验，之后如有调整以官网为准。免费档不限量的是两件事：双语字幕（YouTube、Netflix 等支持平台）和划词翻译（不限次数）。有上限的是两件事：生词本收藏 100 个词、50 个句；PDF 双语翻译每月 50 页，按月清零。档位结构是两档付费会员（Premium、Premium + Advanced AI）加免费档，付费档有 3 天免费试用。免费档每一项怎么省着用、够不够用的逐项判断，见 [Trancy 免费额度](/trancy-mianfei-edu/)专页，此处不重复展开。",
+      "items": [
+        {
+          "title": "不限量：双语字幕与划词翻译",
+          "body": "看剧学习的主场景没有额度焦虑：字幕想开多少条都行，点词查义不限次数。只查不收藏的人可以一直在免费档用下去。"
+        },
+        {
+          "title": "有上限：收藏 100 词 / 50 句、PDF 50 页/月",
+          "body": "点过的词句收进生词本时受总量上限约束；上传 PDF 做双语翻译每月可翻 50 页。不收藏、不翻 PDF 的话这两条与你无关。"
+        },
+        {
+          "title": "档位与试用",
+          "body": "两档付费会员（Premium、Premium + Advanced AI）加免费档；付费档有 3 天免费试用。AI 字幕转写与更高的 PDF 页数在付费档，具体额度见对比页的逐项表格。"
+        }
+      ]
+    },
+    {
+      "id": "pingtai-liulanqi",
+      "title": "平台支持与浏览器支持边界",
+      "body": "装之前先确认你的片源和浏览器在支持范围内，免得装完才发现用不上。",
+      "items": [
+        {
+          "title": "平台：YouTube、Netflix 等",
+          "body": "官网列出支持 YouTube、Netflix、HBO、Disney+、TED、Coursera、Udemy 等主流平台；免费档即可在这些平台上开智能双语字幕（2026-11-28 核验）。完整清单以官网当前说明为准。"
+        },
+        {
+          "title": "浏览器：桌面四大浏览器都有版",
+          "body": "桌面版 Chrome、Edge、Firefox、Safari 都有官方安装包（2026-12-08 核验官方下载页）；Arc、Brave 这类 Chromium 内核浏览器走 Chrome 版。边界在移动端：它是浏览器扩展，手机和平板上装不了，另有独立 App 承接移动场景。"
+        }
+      ]
+    },
+    {
+      "id": "lr-chabie",
+      "title": "与 Language Reactor 的关键差别",
+      "body": "两款最常被放在一起比，但卖的东西不一样：Trancy 平台覆盖广，把 AI 能力做成按档分级的额度包（AI 字幕转写、PDF 翻译、高级 AI 模型额度）；Language Reactor 只支持 Netflix 和 YouTube，重点放在看剧学习体验与预整理内容库，浏览器只有桌面版 Chrome。一句话：片源在多个平台选 Trancy，只看 Netflix 且要最深看剧体验选 Language Reactor。逐项的价格、额度与平台对比（核验于 2026-11-28）见 [Trancy 与 Language Reactor 对比](/trancy-vs-language-reactor/)页，此处不重复列数。"
+    },
+    {
+      "id": "tidai-guanxi",
+      "title": "与 Read Frog、InterSub 的替代关系",
+      "body": "两款常见替代品的定位与 Trancy 不同，适合不同场景：",
+      "items": [
+        {
+          "title": "Read Frog：读网页为主时的替代",
+          "body": "Read Frog（陪读蛙）以网页双语翻译为主，字幕覆盖里 Netflix 只是其中一项，不是核心场景。你的主力是「读英文网页、抓长文」而不是看剧，它更对口；主力看剧仍选 Trancy 或 Language Reactor。它在 [扩展档案库](/kuozhan/)里有单独的档案卡与判定小节。"
+        },
+        {
+          "title": "InterSub：接受试用结构时的替代",
+          "body": "InterSub 同样覆盖 YouTube 与 Netflix、Prime Video 等平台，但站内核验的结论是它的免费版实为 14 天 Premium 试用，到期回落到功能受限的免费档；想长期留在不限量的免费档，Trancy 的结构更宽松。完整判定见 [InterSub 怎么样](/kuozhan/intersub/)。"
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Trancy 的字幕不准怎么办？",
+      "answer": "先分清错在哪一层：如果原文字幕本身错乱（多见于自动生成的字幕或 AI 转写），译文会跟着失真，责任在上游识别，换翻译服务治不了；音质差、口音重、多人同时说话的视频更容易错。可做的三件事：优先选带人工字幕的视频；同一视频换一款插件对比原文字幕是否一致；确需转写的视频把音质好的片源排在前面。判断方法在对比页的转写质量小节有逐步说明。"
+    },
+    {
+      "question": "学生身份（edu 邮箱）怎么用？",
+      "answer": "Trancy 官网提供面向学生的优惠入口，具体折扣力度与认证方式以官网学生页当日说明为准，本站未对折扣数字单独核验，不在此猜测。一般流程是用学校 edu 邮箱完成学生认证后在付费档享受学生价；只用免费档的学生不需要认证，直接装扩展即可开始用。"
+    },
+    {
+      "question": "多设备之间怎么同步？",
+      "body": "",
+      "answer": "Trancy 的生词与学习记录存在账号里，官方说明会员可在浏览器插件、手机应用和 Trancy Air 之间通用；换电脑或换浏览器时登录同一账号即可同步生词本。具体同步范围（如收藏、复习进度是否全量同步）以官网当前说明为准，本站未逐项核验。"
+    }
+  ],
+  "closing": "算完额度再决定装不装：用[首页的额度换算器](/)输入你每周看的视频量和 PDF 页数，算出免费档够不够、哪档最省；装与不装之间仍拿不定，[Trancy 与 Language Reactor 对比](/trancy-vs-language-reactor/)一张表说完两家的取舍。"
+}
