@@ -18,6 +18,7 @@ import { UpdatesPage } from "./UpdatesPage";
 import { TrancyMianfeiEduPage } from "./TrancyMianfeiEduPage";
 import { YoutubeGuidePage } from "./YoutubeGuidePage";
 import { NetflixShuangyuZimuPage } from "./NetflixShuangyuZimuPage";
+import { TrancyZhpgPage } from "./TrancyZhpgPage";
 
 // AUTO-COMPOSED by the per-route native authoring pass — entries are
 // merged per route from each accepted patch; hand edits are overwritten.
@@ -35,6 +36,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/contact/": ContactPage,
   "/kuozhan/": KuozhanPage,
   "/kuozhan/intersub/": InterSubPage,
+  "/kuozhan/trancy/": TrancyZhpgPage,
   "/methodology/": MethodologyPage,
   "/privacy/": PrivacyPage,
   "/terms/": TermsPage,

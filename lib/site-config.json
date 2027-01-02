@@ -356,6 +356,19 @@
       "navLabel": "InterSub 怎么样",
       "lastModified": "2026-12-15",
       "canonical": "/kuozhan/intersub/"
+    },
+    {
+      "path": "/kuozhan/trancy/",
+      "contentKey": "trancy-zhpg",
+      "role": "detail",
+      "title": "Trancy 怎么样：装不装的判定、免费额度与适用人群",
+      "description": "Trancy 怎么样：一句话判定装不装与适用人群；免费额度（2026-11-28 核验）双语字幕与划词翻译不限量、收藏 100 词/50 句、PDF 每月 50 页；平台与浏览器支持、与 Language Reactor 的差别、Read Frog / InterSub 替代关系与常见问题。",
+      "index": true,
+      "navLabel": "Trancy 怎么样",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "lastModified": "2026-12-29",
+      "canonical": "/kuozhan/trancy/"
     }
   ],
   "nav": [
@@ -387,6 +400,10 @@
         {
           "label": "InterSub 怎么样",
           "href": "/kuozhan/intersub/"
+        },
+        {
+          "label": "Trancy 怎么样",
+          "href": "/kuozhan/trancy/"
         },
         {
           "label": "YouTube 教程",
